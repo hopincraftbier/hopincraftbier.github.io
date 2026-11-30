@@ -862,6 +862,38 @@
     <untappd_id>6905555</untappd_id>
   </item>
   <item>
+    <id>7659217</id>
+    <ecommerce_id>872636004</ecommerce_id>
+    <title>Oso - Fortaleza (collab Fauve)</title>
+    <url>https://hopincraftbier.be/products/oso-fortaleza</url>
+    <brewery_name>Oso Brew Co</brewery_name>
+    <price>7.34</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/872636004/6338752395.png</image>
+    <beer_description>Fortaleza is born from an alliance with Fauve's great friends: a DIPA with character and much to offer. Idaho-7, Citra, Strata CGX, and Motueka unfold notes of tropical fruit and lime over a full, silky body. A fine example of what we can build together with a hoppy twist. Oso Brew Co - Fortaleza</beer_description>
+    <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
+    <beer_abv>8.4%</beer_abv>
+    <beer_volume>440 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Spain</brewery_country>
+    <untappd_id>7659217</untappd_id>
+  </item>
+  <item>
+    <id>7659224</id>
+    <ecommerce_id>872636003</ecommerce_id>
+    <title>Oso - Choc-a-bloc (collab Pühaste)</title>
+    <url>https://hopincraftbier.be/products/oso-choc-a-bloc</url>
+    <brewery_name>Oso Brew Co</brewery_name>
+    <price>7.34</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/872636003/6338748399.png</image>
+    <beer_description>Choc-a-bloc is bursting with goodness – this Imperial Stout combines cacao nibs and Madagascar vanilla pods. Crafted with our friends at Pühaste, it blends rich chocolate, roasted notes, and a dense, silky texture, perfect for savoring at your leisure. Dessert is served, and this time it comes in a can. Oso Brew Co - Choc-a-bloc</beer_description>
+    <beer_style>Stout - Imperial / Double Pastry</beer_style>
+    <beer_abv>11.5%</beer_abv>
+    <beer_volume>440 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Spain</brewery_country>
+    <untappd_id>7659224</untappd_id>
+  </item>
+  <item>
     <id>9000000055</id>
     <ecommerce_id>871873258</ecommerce_id>
     <title>Engorile - Pair #1</title>
@@ -901,6 +933,22 @@
     <beer_package_count>4</beer_package_count>
     <beer_bundle>1</beer_bundle>
     <bundle_skus>6414860,6757124,6856227,6164819</bundle_skus>
+  </item>
+  <item>
+    <id>7614885</id>
+    <ecommerce_id>871242527</ecommerce_id>
+    <title>Snuffbox (collab Third Moon)</title>
+    <url>https://hopincraftbier.be/products/tuletorn-snuffbox</url>
+    <brewery_name>Tuletorn Brewing</brewery_name>
+    <price>7.79</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/871242527/6321358227.png</image>
+    <beer_description>A hazy triple IPA dry hopped with Freestyle Nectaron, Citra, and Kohia Nelson. Brewed with our friends at Third Moon Contains barley, oats, wheat Tuletorn Brewing - Snuffbox</beer_description>
+    <beer_style>IPA - Triple New England / Hazy</beer_style>
+    <beer_abv>10.5%</beer_abv>
+    <beer_volume>440 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Estonia</brewery_country>
+    <untappd_id>7614885</untappd_id>
   </item>
   <item>
     <id>6921877</id>
@@ -10102,6 +10150,6 @@
     <date_canned>2025-03-03</date_canned>
     <untappd_id>6180169</untappd_id>
   </item>
-  <timestamp>1796019409</timestamp>
-  <gen_date>30/11/30 07:16:49</gen_date>
+  <timestamp>1796029219</timestamp>
+  <gen_date>30/11/30 10:00:08</gen_date>
 </feed>
