@@ -19,6 +19,7 @@
     <beer_volume>500 ml</beer_volume>
     <beer_package>bottle</beer_package>
     <brewery_country>United States</brewery_country>
+    <date_canned>10/2025</date_canned>
     <untappd_id>6514841</untappd_id>
   </item>
   <item>
@@ -752,6 +753,7 @@
     <beer_volume>500 ml</beer_volume>
     <beer_package>can</beer_package>
     <brewery_country>Poland</brewery_country>
+    <date_best_before>2027-07-27</date_best_before>
     <untappd_id>6809248</untappd_id>
   </item>
   <item>
@@ -877,6 +879,7 @@
     <beer_volume>440 ml</beer_volume>
     <beer_package>can</beer_package>
     <brewery_country>Spain</brewery_country>
+    <date_canned>2026-10-26</date_canned>
     <untappd_id>7659217</untappd_id>
   </item>
   <item>
@@ -894,6 +897,7 @@
     <beer_volume>440 ml</beer_volume>
     <beer_package>can</beer_package>
     <brewery_country>Spain</brewery_country>
+    <date_canned>2026-10-28</date_canned>
     <untappd_id>7659224</untappd_id>
   </item>
   <item>
@@ -952,6 +956,7 @@
     <beer_volume>440 ml</beer_volume>
     <beer_package>can</beer_package>
     <brewery_country>Estonia</brewery_country>
+    <date_best_before>2027-10-31</date_best_before>
     <untappd_id>7614885</untappd_id>
   </item>
   <item>
@@ -969,6 +974,7 @@
     <beer_volume>440 ml</beer_volume>
     <beer_package>can</beer_package>
     <brewery_country>Spain</brewery_country>
+    <date_best_before>2027-10-14</date_best_before>
     <untappd_id>6921877</untappd_id>
   </item>
   <item>
@@ -986,6 +992,7 @@
     <beer_volume>440 ml</beer_volume>
     <beer_package>can</beer_package>
     <brewery_country>Spain</brewery_country>
+    <date_best_before>2027-10-15</date_best_before>
     <untappd_id>6921879</untappd_id>
   </item>
   <item>
@@ -2791,6 +2798,7 @@
     <beer_volume>440 ml</beer_volume>
     <beer_package>can</beer_package>
     <brewery_country>Spain</brewery_country>
+    <date_best_before>2027-11-03</date_best_before>
     <untappd_id>7662031</untappd_id>
   </item>
   <item>
@@ -10158,6 +10166,6 @@
     <date_canned>2025-03-03</date_canned>
     <untappd_id>6180169</untappd_id>
   </item>
-  <timestamp>1796043620</timestamp>
-  <gen_date>30/11/30 14:00:08</gen_date>
+  <timestamp>1796046318</timestamp>
+  <gen_date>30/11/30 14:45:08</gen_date>
 </feed>
