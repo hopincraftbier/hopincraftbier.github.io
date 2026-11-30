@@ -1456,6 +1456,7 @@
     <beer_volume>330 ml</beer_volume>
     <beer_package>can</beer_package>
     <brewery_country>Scotland</brewery_country>
+    <date_best_before>2028-10-08</date_best_before>
     <untappd_id>7628749</untappd_id>
   </item>
   <item>
@@ -1473,6 +1474,7 @@
     <beer_volume>330 ml</beer_volume>
     <beer_package>can</beer_package>
     <brewery_country>Scotland</brewery_country>
+    <date_best_before>2028-10-05</date_best_before>
     <untappd_id>7628753</untappd_id>
   </item>
   <item>
@@ -1490,6 +1492,7 @@
     <beer_volume>330 ml</beer_volume>
     <beer_package>can</beer_package>
     <brewery_country>Scotland</brewery_country>
+    <date_best_before>2028-10-12</date_best_before>
     <untappd_id>7628754</untappd_id>
   </item>
   <item>
@@ -10153,6 +10156,6 @@
     <date_canned>2025-03-03</date_canned>
     <untappd_id>6180169</untappd_id>
   </item>
-  <timestamp>1796031020</timestamp>
-  <gen_date>30/11/30 10:30:09</gen_date>
+  <timestamp>1796041820</timestamp>
+  <gen_date>30/11/30 13:30:07</gen_date>
 </feed>
