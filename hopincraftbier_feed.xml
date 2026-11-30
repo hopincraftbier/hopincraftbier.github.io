@@ -769,6 +769,7 @@
     <beer_volume>500 ml</beer_volume>
     <beer_package>can</beer_package>
     <brewery_country>Poland</brewery_country>
+    <date_best_before>2027-10-13</date_best_before>
     <untappd_id>7650125</untappd_id>
   </item>
   <item>
@@ -10157,6 +10158,6 @@
     <date_canned>2025-03-03</date_canned>
     <untappd_id>6180169</untappd_id>
   </item>
-  <timestamp>1796042718</timestamp>
-  <gen_date>30/11/30 13:45:08</gen_date>
+  <timestamp>1796043620</timestamp>
+  <gen_date>30/11/30 14:00:08</gen_date>
 </feed>
