@@ -965,7 +965,7 @@
     <brewery_name>Caleya</brewery_name>
     <price>5.53</price>
     <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/870924020/6318659964.png</image>
-    <beer_description>West Coast IPA elaborada con adiciones multiples de Centennial, Columbus y Simcoe durante la cocción y rematada con un dry hopping de Columbus y Citra. Clasica pero moderna! A West Coast IPA brewed with multiple additions of Centennial, Columbus, and Simcoe during the boil, and finished with a dry-hop of Columbus and Citra. Classic yet modern! Caleya - Hoppy Horror Picture Show</beer_description>
+    <beer_description>A West Coast IPA brewed with multiple additions of Centennial, Columbus, and Simcoe during the boil, and finished with a dry-hop of Columbus and Citra. Classic yet modern! Caleya - Hoppy Horror Picture Show</beer_description>
     <beer_style>IPA - American</beer_style>
     <beer_abv>6.2%</beer_abv>
     <beer_volume>440 ml</beer_volume>
@@ -9747,6 +9747,6 @@
     <date_canned>2025-03-03</date_canned>
     <untappd_id>6180169</untappd_id>
   </item>
-  <timestamp>1796104816</timestamp>
-  <gen_date>01/12/01 07:00:07</gen_date>
+  <timestamp>1796105719</timestamp>
+  <gen_date>01/12/01 07:15:08</gen_date>
 </feed>
