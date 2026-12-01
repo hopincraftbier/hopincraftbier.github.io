@@ -4142,25 +4142,6 @@
     <untappd_id>6725293</untappd_id>
   </item>
   <item>
-    <id>6729656</id>
-    <ecommerce_id>841647951</ecommerce_id>
-    <title>Volando (collab Tripping Animals)</title>
-    <url>https://hopincraftbier.be/products/cloudwater-volando</url>
-    <brewery_name>Cloudwater Brew Co.</brewery_name>
-    <price>9.1</price>
-    <regular_price>10.7</regular_price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/841647951/6417188316.png</image>
-    <beer_description>We welcomed our friends Tripping Animals all the way from Miami into the brewery to collaborate on a style we both know and love, a big fruit-forward DIPA. The inspiration? To capture the sun-drenched spirit of Miami’s white beaches and tropical landscape. We’ve selected a blend of Motueka Cryo, Nelson Cryo and Strata T90 for luscious flavours of ripe guava, fresh strawberries, all complemented by refined hints of lychee and green grapes. Cloudwater Brew Co. - Volando</beer_description>
-    <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
-    <beer_abv>8%</beer_abv>
-    <beer_volume>440 ml</beer_volume>
-    <beer_package>can</beer_package>
-    <brewery_country>England</brewery_country>
-    <date_best_before>2026-12-17</date_best_before>
-    <date_canned>2026-06-17</date_canned>
-    <untappd_id>6729656</untappd_id>
-  </item>
-  <item>
     <id>6681760</id>
     <ecommerce_id>841647946</ecommerce_id>
     <title>Nexus</title>
@@ -8682,23 +8663,6 @@
     <untappd_id>6501889</untappd_id>
   </item>
   <item>
-    <id>6558377</id>
-    <ecommerce_id>798972867</ecommerce_id>
-    <title>Kiwi (2026)</title>
-    <url>https://hopincraftbier.be/products/badlands-kiwi-2026</url>
-    <brewery_name>Badlands Brewing Company</brewery_name>
-    <price>10.58</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/5409421850.png</image>
-    <beer_description>New Zealand produces some of the finest hops in the world. Their growing region has a character unlike any other in the hop world and we are exceptionally smitten by it. Some of our favorite varieties to blend with come from the region, which is why we wanted to brew a beer that was aggressively hopped with some of our favy mcfavorites, and the results are sublime. Dry hopped with the holy New Zealand trifecta of Nelson Sauvin, Riwaka, and Motueka all hand selected from our friends at Freestyle hops. We taste heaven… but also gooseberry, lime, tropical fruit and dank berries. Perennially one of our favorite beers of the year. Badlands - Kiwi (2026)</beer_description>
-    <beer_style>IPA - New Zealand</beer_style>
-    <beer_abv>6.5%</beer_abv>
-    <beer_volume>473 ml</beer_volume>
-    <beer_package>can</beer_package>
-    <brewery_country>Canada</brewery_country>
-    <date_canned>2026-01-07</date_canned>
-    <untappd_id>6558377</untappd_id>
-  </item>
-  <item>
     <id>6497918</id>
     <ecommerce_id>798975560</ecommerce_id>
     <title>Capitaine AMF - Le Ketch X All My Friends (collab All My Friends)</title>
@@ -8783,40 +8747,6 @@
     <beer_package>can</beer_package>
     <brewery_country>United States</brewery_country>
     <untappd_id>6222183</untappd_id>
-  </item>
-  <item>
-    <id>6497366</id>
-    <ecommerce_id>797998003</ecommerce_id>
-    <title>Towers</title>
-    <url>https://hopincraftbier.be/products/all-my-friends-towers</url>
-    <brewery_name>All My Friends Beer Co.</brewery_name>
-    <price>7.19</price>
-    <regular_price>9.58</regular_price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/5409074477.png</image>
-    <beer_description>Towers pours a hazy golden yellow with a light cap of fluffy foam. The nose hits with sticky tropical fruit and fresh strawberries. Strata, a hop variety we have rarely used in the past is quickly becoming one of our favourites. We get delicious flavours of cotton candy, fresh berries, pithy oranges, and mild pine. The sip is zippy and refreshing, with a clean bitterness that keeps everything balanced and easy to drink. All My Friends - Towers</beer_description>
-    <beer_style>IPA - New England / Hazy</beer_style>
-    <beer_abv>6.5%</beer_abv>
-    <beer_volume>473 ml</beer_volume>
-    <beer_package>can</beer_package>
-    <brewery_country>Canada</brewery_country>
-    <untappd_id>6497366</untappd_id>
-  </item>
-  <item>
-    <id>6497368</id>
-    <ecommerce_id>797997267</ecommerce_id>
-    <title>Surprise</title>
-    <url>https://hopincraftbier.be/products/all-my-friends-surprise</url>
-    <brewery_name>All My Friends Beer Co.</brewery_name>
-    <price>7.94</price>
-    <regular_price>10.58</regular_price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/5409084218.png</image>
-    <beer_description>Surprise pours a light straw yellow with tight, lingering bubbles. Dank, overripe fruit hits the nose as soon as you crack the can, with hints of white wine and pineapple. Nectaron has been impressing us this year, and in this beer it doesn’t disappoint. Combined with Nelson Sauvin from Freestyle hop farms and a Mosaic that brings that classic berry note, we get huge flavours of peach, blueberry, passionfruit, and guava. All of it coasting on a wonderfully soft and creamy mouthfeel that finishes super clean. Another banger in our books. All My Friends - Surprise</beer_description>
-    <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
-    <beer_abv>8.4%</beer_abv>
-    <beer_volume>473 ml</beer_volume>
-    <beer_package>can</beer_package>
-    <brewery_country>Canada</brewery_country>
-    <untappd_id>6497368</untappd_id>
   </item>
   <item>
     <id>6399165</id>
@@ -9018,24 +8948,6 @@
     <untappd_id>6430291</untappd_id>
   </item>
   <item>
-    <id>6517160</id>
-    <ecommerce_id>793369570</ecommerce_id>
-    <title>TDH Eviscerated Pathway of Beauty</title>
-    <url>https://hopincraftbier.be/products/tired-hands-tdh-eviscerated-pathway-of-beauty</url>
-    <brewery_name>Tired Hands Brewing Company</brewery_name>
-    <price>9.18</price>
-    <regular_price>12.24</regular_price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/793369570/5557294558.png</image>
-    <beer_description>Triple Dry Hopped Eviscerated Pathway of Beauty is a new take on one of our favorite Double IPAs. Like classic Eviscerated, this one starts with a base of 2 row, oat malt, and flaked oats. Hopped in the kettle with Citra, and then dry hopped again, and again, and AGAIN with EVEN MORE Citra for a bright and zesty flavor experience! Notes of tangerine gummies, lychee sorbet, and overripe honeydew. Tired Hands - TDH Eviscerated Pathway of Beauty</beer_description>
-    <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
-    <beer_abv>8.5%</beer_abv>
-    <beer_volume>473 ml</beer_volume>
-    <beer_package>can</beer_package>
-    <brewery_country>United States</brewery_country>
-    <date_canned>2025-11-13</date_canned>
-    <untappd_id>6517160</untappd_id>
-  </item>
-  <item>
     <id>1029314</id>
     <ecommerce_id>793369356</ecommerce_id>
     <title>Eviscerated Pathway of Beauty</title>
@@ -9052,60 +8964,6 @@
     <brewery_country>United States</brewery_country>
     <date_canned>2025-12-02</date_canned>
     <untappd_id>1029314</untappd_id>
-  </item>
-  <item>
-    <id>6531336</id>
-    <ecommerce_id>793373326</ecommerce_id>
-    <title>Evolve Or Die (2025)</title>
-    <url>https://hopincraftbier.be/products/badlands-evolve-or-die-2025</url>
-    <brewery_name>Badlands Brewing Company</brewery_name>
-    <price>9.84</price>
-    <regular_price>11.58</regular_price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/5330948949.png</image>
-    <beer_description>Our annual triple IPA where we push the hopping rates to their illogical extreme. The goal of this beer is to implement everything we’ve learned through our Dora and monthly DIPA series’. Each one is a different experiment that pushes our hoppy beer into distinctly different directions, always with the intent of making a more densely layered, and intense hop experience while still remaining soft, and endlessly drinkable. Stagnation, complacency and comfort are the enemy of progress and innovation. This is the culmination of everything we’ve learned over the past year about hoppy beer. Evolve, or die. Hopped with Citra, Mosaic, Motueka and Galaxy, this is a deeply hop saturated beer that is as undeniably cost prohibitive as it is delectably drinkable. We taste intense notes of pineapple, mango, tangerine, mojito lime, peach and tropical fruit. The hopping rate of this beer is approximately 26lbs/bbl (101g/L). Fun fact: there’s about $2.91 of hops in every can!!! Badlands - Evolve Or Die (2025)</beer_description>
-    <beer_style>IPA - Triple</beer_style>
-    <beer_abv>10%</beer_abv>
-    <beer_volume>473 ml</beer_volume>
-    <beer_package>can</beer_package>
-    <brewery_country>Canada</brewery_country>
-    <date_canned>2025-12-13</date_canned>
-    <untappd_id>6531336</untappd_id>
-  </item>
-  <item>
-    <id>5641114</id>
-    <ecommerce_id>793373328</ecommerce_id>
-    <title>Les Angles Morts</title>
-    <url>https://hopincraftbier.be/products/messorem-les-angles-morts</url>
-    <brewery_name>Messorem</brewery_name>
-    <price>8.43</price>
-    <regular_price>11.24</regular_price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/5330978638.png</image>
-    <beer_description>Triple IPA - Superdelic, Citra, Citra Incognito, Citra Lupomax. Many things are outside our field of vision and lurk in blind spots… In particular, the raw power of a beer that may seem relatively mild at first, but is in fact the complete opposite. This is what awaits you around the bend with this Triple IPA, featuring an explosive hopping of Superdelic, Citra, Citra Incognito, and Citra Lupomax. A new sensation from New Zealand, showcasing Citra in various forms. Messorem - Les Angles Morts</beer_description>
-    <beer_style>IPA - Triple New England / Hazy</beer_style>
-    <beer_abv>10%</beer_abv>
-    <beer_volume>473 ml</beer_volume>
-    <beer_package>can</beer_package>
-    <brewery_country>Canada</brewery_country>
-    <date_canned>2025-11-24</date_canned>
-    <untappd_id>5641114</untappd_id>
-  </item>
-  <item>
-    <id>6503011</id>
-    <ecommerce_id>793369355</ecommerce_id>
-    <title>Bad Moon Rising (2025) (collab Third Moon)</title>
-    <url>https://hopincraftbier.be/products/badlands-bad-moon-rising-2025</url>
-    <brewery_name>Badlands Brewing Company</brewery_name>
-    <price>8.18</price>
-    <regular_price>10.91</regular_price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/5330943701.png</image>
-    <beer_description>We got together with our friends at Third Moon to brew a DIPA! For our version we used Third Moons typical DIPA malt base, and then brewed the beer with our equipment and processes. This beer was brewed with Cascade hops grown in three different regions (Washington, Australia and Ontario), technically making this a Cascade single hop beer. However, every regions Cascade presents so differently. It’s incredibly cool to be able to open three different hop bags from three different growing regions, of the same hop cultivar, and get three totally different aromas, all of which are excellent in their own right. This is Cascade, in all its classic, timeless, and multi-faceted beauty. Badlands - Bad Moon Rising (2025)</beer_description>
-    <beer_style>IPA - Imperial / Double</beer_style>
-    <beer_abv>8.2%</beer_abv>
-    <beer_volume>473 ml</beer_volume>
-    <beer_package>can</beer_package>
-    <brewery_country>Canada</brewery_country>
-    <date_canned>2025-11-26</date_canned>
-    <untappd_id>6503011</untappd_id>
   </item>
   <item>
     <id>6423947</id>
@@ -9747,6 +9605,6 @@
     <date_canned>2025-03-03</date_canned>
     <untappd_id>6180169</untappd_id>
   </item>
-  <timestamp>1796105719</timestamp>
-  <gen_date>01/12/01 07:15:08</gen_date>
+  <timestamp>1796107661</timestamp>
+  <gen_date>01/12/01 07:47:31</gen_date>
 </feed>
