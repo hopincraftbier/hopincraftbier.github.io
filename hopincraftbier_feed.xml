@@ -1866,6 +1866,38 @@
     <untappd_id>3524113</untappd_id>
   </item>
   <item>
+    <id>6831490</id>
+    <ecommerce_id>865806925</ecommerce_id>
+    <title>Double Barrel 17th Anniversary – Barrel-Aged Golden Barleywine Ale (2026)</title>
+    <url>https://hopincraftbier.be/products/fremont-double-barrel-17th-anniversary-barrel-aged-golden-barleywine-ale-2026</url>
+    <brewery_name>Fremont Brewing</brewery_name>
+    <price>39.88</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/865806925/6263144075.png</image>
+    <beer_description>Barrel-Aged Golden Barleywine Ale Double Barrel 17th Anniversary Barleywine Ale is aged in Heaven Hill® bourbon barrels for 10 months then re-barreled into Woodford Reserve barrels for an additional 6 months of aging. Each sip is more special than its last. Thank you all for being a part of this journey of experimenting, pushing the limits with new recipes, and supporting our passions for our barrel-aged program. Cheers to 17 years and many more! Down &amp; Dirty: Maris Otter and Low Color Maris Otter malts with Columbus and US Goldings hops. ABV: 17.1% IBU: 25 Color: Clear brown Aroma: Rich caramel, molasses, toffee, brown sugar, and maple syrup notes, accompanied by strong whiskey character. Layers of dried fruit emerge alongside subtle cherry and oak. Flavor: No saltiness, mild sweetness, no sourness and slightly bitter. Medium body, alcohol, not spicy, a little carbonation, no astringency and mildly mouthwatering. Availability: Released August 15, 2026 in celebration of our 17th anniversary Fresh Range: Age this beer, or try one now...go on. Fremont Brewing - Double Barrel 17th Anniversary Barrel-Aged Golden Barleywine Ale (2026)</beer_description>
+    <beer_style>Barleywine - Other</beer_style>
+    <beer_abv>17.1%</beer_abv>
+    <beer_volume>375 ml</beer_volume>
+    <beer_package>bottle</beer_package>
+    <brewery_country>United States</brewery_country>
+    <untappd_id>6831490</untappd_id>
+  </item>
+  <item>
+    <id>6831488</id>
+    <ecommerce_id>865806924</ecommerce_id>
+    <title>17th Anniversary – Barrel-Aged Golden Barleywine Ale (2026)</title>
+    <url>https://hopincraftbier.be/products/fremont-17th-anniversary-barrel-aged-golden-barleywine-ale-2026</url>
+    <brewery_name>Fremont Brewing</brewery_name>
+    <price>40.03</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/865806924/6263144081.png</image>
+    <beer_description>Barrel-Aged Golden Barleywine Ale 17th Anniversary Barleywine Ale is a 16-month old barrel-aged barleywine ale aged in Heaven Hill® bourbon barrels. Each sip is more special than its last. Thank you all for being a part of this journey of experimenting, pushing the limits with new recipes, and supporting our passions for our barrel-aged program. Cheers to 17 years and many more! Down &amp; Dirty: Maris Otter and Low Color Maris Otter malts with Columbus and US Goldings hops. ABV: 15.6% IBU: 25 Color: Clear ruby brown Rich malt-forward profile featuring aromas and flavors of caramel, dried stone fruit, fig, sherry, oak, vanilla, and bourbon. Sweet malt character is balanced by warming alcohol, with woody barrel notes contributing complexity. The finish is smooth and warming with subtle carbonation. Availability: Released August 15, 2026 in celebration of our 17th anniversary Fresh Range: Age this beer, or try one now...go on. Fremont Brewing - 17th Anniversary Barrel-Aged Golden Barleywine Ale (2026)</beer_description>
+    <beer_style>Barleywine - Other</beer_style>
+    <beer_abv>15.6%</beer_abv>
+    <beer_volume>650 ml</beer_volume>
+    <beer_package>bottle</beer_package>
+    <brewery_country>United States</brewery_country>
+    <untappd_id>6831488</untappd_id>
+  </item>
+  <item>
     <id>6829678</id>
     <ecommerce_id>865679511</ecommerce_id>
     <title>Corey (collab 3 Sons)</title>
@@ -3615,6 +3647,38 @@
     <untappd_id>6816454</untappd_id>
   </item>
   <item>
+    <id>6727259</id>
+    <ecommerce_id>852296272</ecommerce_id>
+    <title>Ibi (2026)</title>
+    <url>https://hopincraftbier.be/products/tarin-cervejaria-ibi-2026</url>
+    <brewery_name>Tarin Cervejaria</brewery_name>
+    <price>13.58</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/852296272/6008599218.png</image>
+    <beer_description>Hops and terroir in a cup: floral and citrus aromas of IPA intertwine with the complex notes of high-scoring coffees selected collaboratively with the experts at Roast Cafés — a partnership between two Belo Horizonte-based obsessions with origin and quality. Tarin Cervejaria - Ibi (2026)</beer_description>
+    <beer_style>IPA - Other</beer_style>
+    <beer_abv>6.1%</beer_abv>
+    <beer_volume>473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Brazil</brewery_country>
+    <untappd_id>6727259</untappd_id>
+  </item>
+  <item>
+    <id>6830095</id>
+    <ecommerce_id>852296271</ecommerce_id>
+    <title>Ajoa (2026)</title>
+    <url>https://hopincraftbier.be/products/tarin-cervejaria-ajoa-2026</url>
+    <brewery_name>Tarin Cervejaria</brewery_name>
+    <price>13.58</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/852296271/6003528032.png</image>
+    <beer_description>Ajoa is an IPA with distinct aromas of coconut, milk biscuit, flowers, and peach, with a velvety mouthfeel. Its hop profile features the American hops Talus (a Neo-Mexican hop from Sabro's direct line) and Idaho 7. Ajoa's label and name are inspired by Marajoara art, originating from the indigenous tribes that inhabited Marajó Island in Pará, long before the arrival of the Portuguese. Their ceramic work is recognized worldwide for its sophistication. Tarin Cervejaria - Ajoa</beer_description>
+    <beer_style>IPA - American</beer_style>
+    <beer_abv>6.5%</beer_abv>
+    <beer_volume>473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Brazil</brewery_country>
+    <untappd_id>6830095</untappd_id>
+  </item>
+  <item>
     <id>3349056</id>
     <ecommerce_id>852296270</ecommerce_id>
     <title>Hydra | Boysenberry + Prickly Pear + Pineapple</title>
@@ -3629,6 +3693,38 @@
     <beer_package>can</beer_package>
     <brewery_country>United States</brewery_country>
     <untappd_id>3349056</untappd_id>
+  </item>
+  <item>
+    <id>6801378</id>
+    <ecommerce_id>852259718</ecommerce_id>
+    <title>Grau Celsius</title>
+    <url>https://hopincraftbier.be/products/cervejaria-fermi-grau-celsius</url>
+    <brewery_name>Cervejaria Fermi</brewery_name>
+    <price>11.92</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/852259718/6008599158.png</image>
+    <beer_description>With the addition of fresh cupuaçu cream, cashew nuts, banana puree, and a touch of Tahitian vanilla. Cervejaria Fermi - Grau Celsius</beer_description>
+    <beer_style>Sour - Smoothie / Pastry</beer_style>
+    <beer_abv>5.8%</beer_abv>
+    <beer_volume>473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Brazil</brewery_country>
+    <untappd_id>6801378</untappd_id>
+  </item>
+  <item>
+    <id>6801373</id>
+    <ecommerce_id>852259717</ecommerce_id>
+    <title>C. L. Mystery</title>
+    <url>https://hopincraftbier.be/products/cervejaria-fermi-c-l-mystery</url>
+    <brewery_name>Cervejaria Fermi</brewery_name>
+    <price>12.59</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/852259717/6008599152.png</image>
+    <beer_description>DDH made from Simcoe Cryo, Nelson, Cascade Deep Cut, and Mosaic Lupocore. Bright tropical, saturated hops, and a mysterious haze! Cervejaria Fermi - C. L. Mystery</beer_description>
+    <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
+    <beer_abv>8.1%</beer_abv>
+    <beer_volume>473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Brazil</brewery_country>
+    <untappd_id>6801373</untappd_id>
   </item>
   <item>
     <id>5569859</id>
@@ -10019,6 +10115,6 @@
     <date_canned>2025-03-03</date_canned>
     <untappd_id>6180169</untappd_id>
   </item>
-  <timestamp>1796216857</timestamp>
-  <gen_date>02/12/02 14:07:27</gen_date>
+  <timestamp>1796220638</timestamp>
+  <gen_date>02/12/02 15:10:28</gen_date>
 </feed>
