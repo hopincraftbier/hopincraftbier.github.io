@@ -1053,6 +1053,22 @@
     <untappd_id>7614885</untappd_id>
   </item>
   <item>
+    <id>7639137</id>
+    <ecommerce_id>871078282</ecommerce_id>
+    <title>Superstition</title>
+    <url>https://hopincraftbier.be/products/noctem-artisans-superstition</url>
+    <brewery_name>Noctem Artisans Brasseurs</brewery_name>
+    <price>11.26</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/871078282/6321960907.png</image>
+    <beer_description>Noctem Artisans Brasseurs - Superstition</beer_description>
+    <beer_style>Stout - Pastry</beer_style>
+    <beer_abv>11.9%</beer_abv>
+    <beer_volume>473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Canada</brewery_country>
+    <untappd_id>7639137</untappd_id>
+  </item>
+  <item>
     <id>5737771</id>
     <ecommerce_id>871085010</ecommerce_id>
     <title>Double Barrel Eternal Slumber</title>
@@ -1220,6 +1236,38 @@
     <beer_package>can</beer_package>
     <brewery_country>United States</brewery_country>
     <untappd_id>7649288</untappd_id>
+  </item>
+  <item>
+    <id>3532236</id>
+    <ecommerce_id>870522264</ecommerce_id>
+    <title>Double Dry Hopped Vicinity</title>
+    <url>https://hopincraftbier.be/products/trillium-double-dry-hopped-vicinity</url>
+    <brewery_name>Trillium Brewing Company</brewery_name>
+    <price>10.93</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/870522264/6317227306.png</image>
+    <beer_description>DDH Vicinity pours a glowing honey yellow color with a thick, creamy haze. Explosive aromas of mango nectar, pineapple sorbet, orange peel, and a touch of honeydew melon race across the palate. A velvety mouthfeel is greeted by a mild bitterness towards the end of each sip. Richly tropical, incredibly soft, and undeniably hop-saturated, Double Dry Hopped Vicinity is a thoroughly satisfying Double IPA. Trillium Brewing Company - Double Dry Hopped Vicinity</beer_description>
+    <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
+    <beer_abv>8%</beer_abv>
+    <beer_volume>473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>United States</brewery_country>
+    <untappd_id>3532236</untappd_id>
+  </item>
+  <item>
+    <id>2420332</id>
+    <ecommerce_id>870522263</ecommerce_id>
+    <title>Holy Icon</title>
+    <url>https://hopincraftbier.be/products/hudson-valley-holy-icon</url>
+    <brewery_name>Hudson Valley Brewery</brewery_name>
+    <price>11.92</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/870522263/6317227378.png</image>
+    <beer_description>Sour Double IPA with wheat and oat, milk sugar, passionfruit and vanilla; hopped with Citra and Nelson. Hudson Valley Brewery - Holy Icon</beer_description>
+    <beer_style>IPA - Sour</beer_style>
+    <beer_abv>8%</beer_abv>
+    <beer_volume>473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>United States</brewery_country>
+    <untappd_id>2420332</untappd_id>
   </item>
   <item>
     <id>7537090</id>
@@ -1568,6 +1616,86 @@
     <untappd_id>7660172</untappd_id>
   </item>
   <item>
+    <id>6965482</id>
+    <ecommerce_id>869010293</ecommerce_id>
+    <title>Néo #2</title>
+    <url>https://hopincraftbier.be/products/nano-cinco-neo-2</url>
+    <brewery_name>Nano Cinco</brewery_name>
+    <price>9.93</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/869010293/6300697077.png</image>
+    <beer_description>Each version of this new series features a base hopping of Citra and Motueka, two cultivars from carefully selected batches that showcase a citrusy profile. The distinction between each version lies in the addition of different hop concentrates during packaging. The goal is to consistently achieve a unique and even more potent result. For this version #2, we've incorporated Nectaron Hop Flakes, hop flakes produced using an innovative cone processing method that increases surface area and optimizes the extraction of aromatic compounds for an even more intense hop expression. Nano Cinco - Neo #2</beer_description>
+    <beer_style>IPA - New England / Hazy</beer_style>
+    <beer_abv>7.2%</beer_abv>
+    <beer_volume>473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Canada</brewery_country>
+    <untappd_id>6965482</untappd_id>
+  </item>
+  <item>
+    <id>6965475</id>
+    <ecommerce_id>868995155</ecommerce_id>
+    <title>Néo #1</title>
+    <url>https://hopincraftbier.be/products/nano-cinco-neo-1</url>
+    <brewery_name>Nano Cinco</brewery_name>
+    <price>9.93</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/868995155/6300699317.png</image>
+    <beer_description>Each version of this new series features a base hopping of Citra and Motueka, two cultivars from carefully selected batches that showcase a citrusy profile. The distinction between each version lies in the addition of different hop concentrates during bottling. The goal is to consistently achieve a unique and even more potent result. For this version #1, we've incorporated Waimea Sub Zero Hop Kief from Freestyle Hops and Nelson Sauvin Amplifire from NZ Hops, two concentrated hop oils. Nano Cinco - Neo #1</beer_description>
+    <beer_style>IPA - New England / Hazy</beer_style>
+    <beer_abv>7.2%</beer_abv>
+    <beer_volume>473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Canada</brewery_country>
+    <untappd_id>6965475</untappd_id>
+  </item>
+  <item>
+    <id>4909942</id>
+    <ecommerce_id>868995152</ecommerce_id>
+    <title>Just Fruit (Raspberry, Pineapple, Banana)</title>
+    <url>https://hopincraftbier.be/products/frequentem-just-fruit-raspberry-pineapple-banana</url>
+    <brewery_name>Frequentem Brewing Co.</brewery_name>
+    <price>11.26</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/868995152/6300697099.png</image>
+    <beer_description>Thick &amp; Tropical with large additions of Raspberry, Pineapple &amp; Banana. Frequentem Brewing Co. - Just Fruit (Raspberry, Pineapple, Banana)</beer_description>
+    <beer_style>Sour - Fruited</beer_style>
+    <beer_abv>5.1%</beer_abv>
+    <beer_volume>473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>United States</brewery_country>
+    <untappd_id>4909942</untappd_id>
+  </item>
+  <item>
+    <id>6920666</id>
+    <ecommerce_id>869010276</ecommerce_id>
+    <title>Dank Night Corfu</title>
+    <url>https://hopincraftbier.be/products/dankhouse-dank-night-corfu</url>
+    <brewery_name>DankHouse Brewing Company</brewery_name>
+    <price>10.59</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/869010276/6300699357.png</image>
+    <beer_description>We go together with our Greek Family from Corfu and made a Triple Hazy IPA with Seven Island Brewery! We had to come up with something heavy and loud for this one. So, we decided to hop this thing with Citra, Motueka, El Dorado, Superdelic, and finished off with some Pineapple Paradise Euphorics. DankHouse Brewing Company - Dank Night Corfu</beer_description>
+    <beer_style>IPA - Triple New England / Hazy</beer_style>
+    <beer_abv>9.9%</beer_abv>
+    <beer_volume>473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>United States</brewery_country>
+    <untappd_id>6920666</untappd_id>
+  </item>
+  <item>
+    <id>6490154</id>
+    <ecommerce_id>869010271</ecommerce_id>
+    <title>Monstre De La Mer (collab Lyric&amp; ill will brewing)</title>
+    <url>https://hopincraftbier.be/products/brasserie-du-bas-canada-monstre-de-la-mer</url>
+    <brewery_name>Brasserie du Bas-Canada</brewery_name>
+    <price>12.25</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/869010271/6300727036.png</image>
+    <beer_description>Collaboration avec Lyric Brewing &amp; Ill will brewing - Triple IPA aux houblons Nelson Sauvin, Eggers Special, Rakau &amp; Rakau &amp; Rakau Hop Kief Brasserie du Bas-Canada - Monstre De La Mer</beer_description>
+    <beer_style>IPA - Triple</beer_style>
+    <beer_abv>10%</beer_abv>
+    <beer_volume>473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Canada</brewery_country>
+    <untappd_id>6490154</untappd_id>
+  </item>
+  <item>
     <id>7198976</id>
     <ecommerce_id>868992394</ecommerce_id>
     <title>Demoliri 0041</title>
@@ -1664,6 +1792,38 @@
     <untappd_id>7629188</untappd_id>
   </item>
   <item>
+    <id>7628661</id>
+    <ecommerce_id>868995121</ecommerce_id>
+    <title>Soleil Soleil (collab Counterpart)</title>
+    <url>https://hopincraftbier.be/products/brasserie-du-bas-canada-soleil-soleil</url>
+    <brewery_name>Brasserie du Bas-Canada</brewery_name>
+    <price>11.26</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/868995121/6300680409.png</image>
+    <beer_description>Collaboration with Counterpart Brewin - Double IPA with Citra, Nelson Sauvin, Motueka, Tropical Fusion &amp; Nelson Sauvin &amp; Hop Kief hops Brasserie du Bas-Canada - Soleil Soleil</beer_description>
+    <beer_style>IPA - Imperial / Double</beer_style>
+    <beer_abv>8.2%</beer_abv>
+    <beer_volume>473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Canada</brewery_country>
+    <untappd_id>7628661</untappd_id>
+  </item>
+  <item>
+    <id>7615265</id>
+    <ecommerce_id>868995120</ecommerce_id>
+    <title>Meredis</title>
+    <url>https://hopincraftbier.be/products/brasserie-du-bas-canada-meredis</url>
+    <brewery_name>Brasserie du Bas-Canada</brewery_name>
+    <price>12.58</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/868995120/6300690872.png</image>
+    <beer_description>Quadruple IPA with Eggers Special, Rakau, Nelson Sauvin, Limequat &amp; Wakatu hops Brasserie du Bas-Canada - Meredis</beer_description>
+    <beer_style>IPA - Quadruple</beer_style>
+    <beer_abv>11.3%</beer_abv>
+    <beer_volume>473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Canada</brewery_country>
+    <untappd_id>7615265</untappd_id>
+  </item>
+  <item>
     <id>7609086</id>
     <ecommerce_id>868992389</ecommerce_id>
     <title>Gravity Chasm (collab Azvex)</title>
@@ -1678,6 +1838,70 @@
     <beer_package>can</beer_package>
     <brewery_country>United States</brewery_country>
     <untappd_id>7609086</untappd_id>
+  </item>
+  <item>
+    <id>7609800</id>
+    <ecommerce_id>868987993</ecommerce_id>
+    <title>Doppio Café Oromio</title>
+    <url>https://hopincraftbier.be/products/nano-cinco-doppio-cafe-oromio</url>
+    <brewery_name>Nano Cinco</brewery_name>
+    <price>11.59</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/868987993/6300680421.png</image>
+    <beer_description>Doppio is a cold-brewed imperial stout made with coffee from Cantook Microtorréfaction in Quebec City. For this new version, we've incorporated Oromio coffee from the Layo Teraga cooperative, which brings together several small producers in the Yirgacheffe region of Ethiopia. It develops notes reminiscent of dark chocolate and black tea. Nano Cinco - Doppio Cafe Oromio</beer_description>
+    <beer_style>Stout - Imperial / Double Coffee</beer_style>
+    <beer_abv>8.2%</beer_abv>
+    <beer_volume>473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Canada</brewery_country>
+    <untappd_id>7609800</untappd_id>
+  </item>
+  <item>
+    <id>7031955</id>
+    <ecommerce_id>868995104</ecommerce_id>
+    <title>Thinker (collab Badlands)</title>
+    <url>https://hopincraftbier.be/products/all-my-friends-thinker</url>
+    <brewery_name>All My Friends Beer Co.</brewery_name>
+    <price>9.93</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/868995104/6300725670.png</image>
+    <beer_description>Citra, Freestyle Nelson Sauvin, Freestyle Riwaka, Nelson Sauvin Fresh Hop Juice All My Friends Beer Co. - Thinker</beer_description>
+    <beer_style>IPA - New England / Hazy</beer_style>
+    <beer_abv>6.5%</beer_abv>
+    <beer_volume>473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Canada</brewery_country>
+    <untappd_id>7031955</untappd_id>
+  </item>
+  <item>
+    <id>7032151</id>
+    <ecommerce_id>868992384</ecommerce_id>
+    <title>Program (collab Off Script)</title>
+    <url>https://hopincraftbier.be/products/all-my-friends-program</url>
+    <brewery_name>All My Friends Beer Co.</brewery_name>
+    <price>10.92</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/868992384/6300725646.png</image>
+    <beer_description>Citra, Citra Cryo, Freestyle Nelson Sauvin, Freestyle Nectaron, Nelson Sauvin Amplifire Oil All My Friends Beer Co. - Program</beer_description>
+    <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
+    <beer_abv>8.5%</beer_abv>
+    <beer_volume>473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Canada</brewery_country>
+    <untappd_id>7032151</untappd_id>
+  </item>
+  <item>
+    <id>7032153</id>
+    <ecommerce_id>868987984</ecommerce_id>
+    <title>Ritual (collab Ārpus)</title>
+    <url>https://hopincraftbier.be/products/all-my-friends-ritual</url>
+    <brewery_name>All My Friends Beer Co.</brewery_name>
+    <price>11.59</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/868987984/6300727060.png</image>
+    <beer_description>Mosaic, Nelson Sauvin, Freestyle Riwaka, Freestyle Motueka, Nelson Sauvin Hop Kief All My Friends Beer Co. - Ritual</beer_description>
+    <beer_style>IPA - Triple New England / Hazy</beer_style>
+    <beer_abv>10%</beer_abv>
+    <beer_volume>473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Canada</brewery_country>
+    <untappd_id>7032153</untappd_id>
   </item>
   <item>
     <id>7628749</id>
@@ -1896,6 +2120,38 @@
     <beer_package>bottle</beer_package>
     <brewery_country>United States</brewery_country>
     <untappd_id>6831488</untappd_id>
+  </item>
+  <item>
+    <id>6581811</id>
+    <ecommerce_id>865838562</ecommerce_id>
+    <title>Parabola (2026)</title>
+    <url>https://hopincraftbier.be/products/firestone-walker-parabola-2026</url>
+    <brewery_name>Firestone Walker Brewing Company</brewery_name>
+    <price>15.66</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/865838562/6263142118.png</image>
+    <beer_description>Twelve months in bourbon barrels brings focus and depth to this year’s rendition of Parabola, balancing dark malt richness, oak, and restrained spirit presence. Firestone Walker Brewing Company - Parabola (2026)</beer_description>
+    <beer_style>Stout - Russian Imperial</beer_style>
+    <beer_abv>13.4%</beer_abv>
+    <beer_volume>355 ml</beer_volume>
+    <beer_package>bottle</beer_package>
+    <brewery_country>United States</brewery_country>
+    <untappd_id>6581811</untappd_id>
+  </item>
+  <item>
+    <id>6710362</id>
+    <ecommerce_id>865850764</ecommerce_id>
+    <title>Brewer's Reserve Bourbon Barrel Stout (2026)</title>
+    <url>https://hopincraftbier.be/products/central-waters-brewers-reserve-bourbon-barrel-stout-2026</url>
+    <brewery_name>Central Waters Brewing Company</brewery_name>
+    <price>9.59</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/865850764/6263142184.png</image>
+    <beer_description>The Art of Barrel-Aging Central Waters Brewer's Reserve Collection all began in the early 2000's, helping define an entirely new category of beer. Today, our barrel aging program is largely considered one of the best in the world. Central Waters Brewing Company - Brewer's Reserve Bourbon Barrel Stout (2026)</beer_description>
+    <beer_style>Stout - Imperial / Double</beer_style>
+    <beer_abv>n/a</beer_abv>
+    <beer_volume>355 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>United States</brewery_country>
+    <untappd_id>6710362</untappd_id>
   </item>
   <item>
     <id>6829678</id>
@@ -2606,6 +2862,22 @@
     <untappd_id>5111641</untappd_id>
   </item>
   <item>
+    <id>6800414</id>
+    <ecommerce_id>862187032</ecommerce_id>
+    <title>Tell Me I’m Dreaming (collab One Drop)</title>
+    <url>https://hopincraftbier.be/products/infected-tell-me-im-dreaming</url>
+    <brewery_name>Infected Brewing Co</brewery_name>
+    <price>14.91</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/862187032/6215964465.png</image>
+    <beer_description>Brazil x Australia in one of the most special collaborations of our 9 years. An Ice Cream Smoothie Sour with mango, banana, red dragon fruit and vanilla ice cream. Intensely fruity, incredibly creamy and with a surreal pink color. Infected Brewing Co - Tell Me Im Dreaming</beer_description>
+    <beer_style>Sour - Smoothie / Pastry</beer_style>
+    <beer_abv>5%</beer_abv>
+    <beer_volume>473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Brazil</brewery_country>
+    <untappd_id>6800414</untappd_id>
+  </item>
+  <item>
     <id>6714057</id>
     <ecommerce_id>862186073</ecommerce_id>
     <title>Ba Grazing On the Ordinary (2026)</title>
@@ -2620,6 +2892,22 @@
     <beer_package>bottle</beer_package>
     <brewery_country>United States</brewery_country>
     <untappd_id>6714057</untappd_id>
+  </item>
+  <item>
+    <id>3814821</id>
+    <ecommerce_id>862173616</ecommerce_id>
+    <title>Summertime Sipper</title>
+    <url>https://hopincraftbier.be/products/barrique-brewing-and-blending-summertime-sipper</url>
+    <brewery_name>Barrique Brewing and Blending</brewery_name>
+    <price>23.96</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/862173616/6215809605.png</image>
+    <beer_description>Blended sour ale with watermelons and peaches. 65% 14 month TN grain sour pale ale, 35% 24 month sour blonde ale with South Carolina Peaches. Barrique Brewing and Blending - Summertime Sipper</beer_description>
+    <beer_style>Sour - Fruited</beer_style>
+    <beer_abv>5.8%</beer_abv>
+    <beer_volume>500 ml</beer_volume>
+    <beer_package>bottle</beer_package>
+    <brewery_country>United States</brewery_country>
+    <untappd_id>3814821</untappd_id>
   </item>
   <item>
     <id>6829850</id>
@@ -2652,6 +2940,40 @@
     <beer_package>can</beer_package>
     <brewery_country>United States</brewery_country>
     <untappd_id>6853678</untappd_id>
+  </item>
+  <item>
+    <id>7611007</id>
+    <ecommerce_id>861435753</ecommerce_id>
+    <title>The Man in the Arena</title>
+    <url>https://hopincraftbier.be/products/spartacus-the-man-in-the-arena</url>
+    <brewery_name>Spartacus Brewing</brewery_name>
+    <price>10.4</price>
+    <regular_price>10.40</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/861435753/6317756672.png</image>
+    <beer_description>NECTARON | AZACCA | KRUSH | BRU-1 | SKYFARM MANGO The combination of Nectaron, Azacca, Krush, and BRU-1 creates successive layers of mango, pineapple, peach, passion fruit, and ripe tropical fruits, over a soft, dense base with controlled bitterness. To further enhance this perception, we added Skyfarm natural mango extract, integrated into the hop profile to intensify the sensation of ripe pulp and prolong the presence of the fruit without losing the identity of a Double Hazy IPA. Spartacus Brewing - The Man in the Arena</beer_description>
+    <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
+    <beer_abv>8%</beer_abv>
+    <beer_volume>473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Brazil</brewery_country>
+    <untappd_id>7611007</untappd_id>
+  </item>
+  <item>
+    <id>6897646</id>
+    <ecommerce_id>861421811</ecommerce_id>
+    <title>Ozymandias</title>
+    <url>https://hopincraftbier.be/products/spartacus-ozymandias</url>
+    <brewery_name>Spartacus Brewing</brewery_name>
+    <price>10.4</price>
+    <regular_price>10.40</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/861421811/6317762426.png</image>
+    <beer_description>TDH Double Hazy IPA with Vic Secret, Galaxy, Amarillo hops and Phantasm powder . Spartacus Brewing - Ozymandias</beer_description>
+    <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
+    <beer_abv>8%</beer_abv>
+    <beer_volume>473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Brazil</brewery_country>
+    <untappd_id>6897646</untappd_id>
   </item>
   <item>
     <id>6726422</id>
@@ -2998,6 +3320,134 @@
     <beer_volume>473 ml</beer_volume>
     <beer_package>can</beer_package>
     <untappd_id>6585168</untappd_id>
+  </item>
+  <item>
+    <id>6864459</id>
+    <ecommerce_id>856169839</ecommerce_id>
+    <title>Tomahawk Triple NE</title>
+    <url>https://hopincraftbier.be/products/salvador-triple-tomahawk</url>
+    <brewery_name>Salvador Brewing Co.</brewery_name>
+    <price>11.92</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/856169839/6231181777.png</image>
+    <beer_description>After the first hoppy explosion, the command demanded more firepower. Thus was born the reinforced version of the Tomahawk, with megatonnage raised to 10% vol and the same velvety body loaded with citrus and fruity flavor. The range is greater, and the sensory devastation comes in double dose. Salvador - Tomahawk Triple NE</beer_description>
+    <beer_style>IPA - Triple New England / Hazy</beer_style>
+    <beer_abv>10%</beer_abv>
+    <beer_volume>473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Brazil</brewery_country>
+    <untappd_id>6864459</untappd_id>
+  </item>
+  <item>
+    <id>6861424</id>
+    <ecommerce_id>856191027</ecommerce_id>
+    <title>Double Diving - Riwaka</title>
+    <url>https://hopincraftbier.be/products/locals-only-double-diving-riwaka</url>
+    <brewery_name>Locals Only Brewing Co.</brewery_name>
+    <price>13.25</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/856191027/6317780952.png</image>
+    <beer_description>Locals Only Brewing Co. - Double Diving - Riwaka</beer_description>
+    <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
+    <beer_abv>8.4%</beer_abv>
+    <beer_volume>473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Brazil</brewery_country>
+    <untappd_id>6861424</untappd_id>
+  </item>
+  <item>
+    <id>6861428</id>
+    <ecommerce_id>856169829</ecommerce_id>
+    <title>Sticky Icky</title>
+    <url>https://hopincraftbier.be/products/locals-only-sticky-icky</url>
+    <brewery_name>Locals Only Brewing Co.</brewery_name>
+    <price>14.58</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/856169829/6317781670.png</image>
+    <beer_description>Locals Only Brewing Co. - Sticky Icky</beer_description>
+    <beer_style>IPA - Quadruple</beer_style>
+    <beer_abv>12%</beer_abv>
+    <beer_volume>473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Brazil</brewery_country>
+    <untappd_id>6861428</untappd_id>
+  </item>
+  <item>
+    <id>6731254</id>
+    <ecommerce_id>856102996</ecommerce_id>
+    <title>The Quintessence</title>
+    <url>https://hopincraftbier.be/products/spartacus-the-quintessence</url>
+    <brewery_name>Spartacus Brewing</brewery_name>
+    <price>11.92</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/856102996/6112095910.png</image>
+    <beer_description>The essence lies in refinement. The Quintessence seeks ether, the fifth element that Aristotle and alchemists saw as the pure substance of the stars…. In this Double Hazy IPA, Nelson Sauvin brings crisp notes of white grape, dry white wine, currant, and lime. The base delivers a smooth body, stable haze, and silky texture, with a clean bitterness of 37 IBU. The TDH reinforces the aromatic load and preserves the vinous and mineral character of the New Zealand hops. A beer with a refined, juicy, and persistent profile. Spartacus Brewing - The Quintessence</beer_description>
+    <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
+    <beer_abv>7.7%</beer_abv>
+    <beer_volume>473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Brazil</brewery_country>
+    <untappd_id>6731254</untappd_id>
+  </item>
+  <item>
+    <id>6676518</id>
+    <ecommerce_id>856191011</ecommerce_id>
+    <title>Remembrance (2026)</title>
+    <url>https://hopincraftbier.be/products/spartacus-remembrance-2026</url>
+    <brewery_name>Spartacus Brewing</brewery_name>
+    <price>11.92</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/856191011/6228726230.png</image>
+    <beer_description>Double hazy IPA with Strata, Mosaic and Simcoe hops. Spartacus Brewing - Remembrance (2026)</beer_description>
+    <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
+    <beer_abv>8.5%</beer_abv>
+    <beer_volume>473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Brazil</brewery_country>
+    <untappd_id>6676518</untappd_id>
+  </item>
+  <item>
+    <id>6820065</id>
+    <ecommerce_id>856169827</ecommerce_id>
+    <title>Muddy Boots</title>
+    <url>https://hopincraftbier.be/products/salvador-muddy-boots</url>
+    <brewery_name>Salvador Brewing Co.</brewery_name>
+    <price>11.59</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/856169827/6112169595.png</image>
+    <beer_description>During World War II, long marches, cold, and dampness turned boots into a true test of endurance. A tribute to this silent courage with a Double NE IPA loaded with Citra and Strata: a landing of tropical and yellow fruits. March hard. Drink light. Salvador Brewing Co. - Muddy Boots</beer_description>
+    <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
+    <beer_abv>8%</beer_abv>
+    <beer_volume>473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Brazil</brewery_country>
+    <untappd_id>6820065</untappd_id>
+  </item>
+  <item>
+    <id>2908960</id>
+    <ecommerce_id>856169826</ecommerce_id>
+    <title>Cookie de Chocolate</title>
+    <url>https://hopincraftbier.be/products/salvador-cookie-de-chocolate</url>
+    <brewery_name>Salvador Brewing Co.</brewery_name>
+    <price>9.51</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/856169826/6112187564.png</image>
+    <beer_description>A coffee with a chocolate cookie? The harmony of these flavors can be felt in every sip of the Chocolate Cookie Pastry Stout. This recipe uses coffee, cocoa, vanilla, and hazelnut to achieve the characteristic cookie aroma. A complete dessert that certainly masterfully replaces the inspirational combination of coffee and cookies. Salvador Brewing Co. - Cookie de Chocolate</beer_description>
+    <beer_style>Stout - Imperial / Double Pastry</beer_style>
+    <beer_abv>10%</beer_abv>
+    <beer_volume>350 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Brazil</brewery_country>
+    <untappd_id>2908960</untappd_id>
+  </item>
+  <item>
+    <id>6426104</id>
+    <ecommerce_id>856191010</ecommerce_id>
+    <title>Praia Do Meio 2025 Blend 02</title>
+    <url>https://hopincraftbier.be/products/cervejaria-e-sidreria-cozalinda-praia-do-meio-2025-blend-02</url>
+    <brewery_name>Cervejaria e Sidreria Cozalinda</brewery_name>
+    <price>14.22</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/856191010/6112187652.png</image>
+    <beer_description>Mixed Culture Brett Beer fermented with microorganisms from Florianópolis. Fermentation took place in French oak barrels at room temperature in Greater Florianópolis for 11 months. This is blend 02 of the 2025 vintage. Cervejaria e Sidreria Cozalinda - Praia Do Meio 2025 Blend 02</beer_description>
+    <beer_style>Farmhouse Ale - Other</beer_style>
+    <beer_abv>5.8%</beer_abv>
+    <beer_volume>375 ml</beer_volume>
+    <beer_package>bottle</beer_package>
+    <brewery_country>Brazil</brewery_country>
+    <untappd_id>6426104</untappd_id>
   </item>
   <item>
     <id>7662031</id>
@@ -3581,6 +4031,22 @@
     <brewery_country>Spain</brewery_country>
     <date_canned>2026-08-04</date_canned>
     <untappd_id>6819962</untappd_id>
+  </item>
+  <item>
+    <id>6842048</id>
+    <ecommerce_id>852321523</ecommerce_id>
+    <title>Legend Point</title>
+    <url>https://hopincraftbier.be/products/cervejaria-equilibrew-legend-point</url>
+    <brewery_name>Cervejaria EquiliBrew</brewery_name>
+    <price>13.91</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/852321523/6003509450.png</image>
+    <beer_description>New Zealand Triple Hazy IPA with DDH from Riwaka and Nelson Sauvin. Cervejaria EquiliBrew - Legend Point</beer_description>
+    <beer_style>IPA - Triple / New England / Hazy</beer_style>
+    <beer_abv>10%</beer_abv>
+    <beer_volume>473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Brazil</brewery_country>
+    <untappd_id>6842048</untappd_id>
   </item>
   <item>
     <id>6827581</id>
@@ -10115,6 +10581,6 @@
     <date_canned>2025-03-03</date_canned>
     <untappd_id>6180169</untappd_id>
   </item>
-  <timestamp>1796220638</timestamp>
-  <gen_date>02/12/02 15:10:28</gen_date>
+  <timestamp>1796245216</timestamp>
+  <gen_date>02/12/02 22:00:07</gen_date>
 </feed>
