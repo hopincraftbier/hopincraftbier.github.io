@@ -1005,6 +1005,39 @@
     <untappd_id>7614885</untappd_id>
   </item>
   <item>
+    <id>5737771</id>
+    <ecommerce_id>871085010</ecommerce_id>
+    <title>Double Barrel Eternal Slumber</title>
+    <url>https://hopincraftbier.be/products/the-veil-double-barrel-eternal-slumber</url>
+    <brewery_name>The Veil Brewing Co.</brewery_name>
+    <price>47.2</price>
+    <regular_price>47.20</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/871085010/6329945350.png</image>
+    <beer_description>Double Barrel Aged Imperial Stout conditioned on Hazelnuts and Vanilla. Eternal Slumber is always a special blend of Sleeping Forever aged in different types of barrels and conditioned on whichever ingredients the blend calls for. In this case the blend consists of Buffalo Trace bourbon, French Cognac, Laird’s apple brandy, and BLiS maple syrup barrels aged for approx 18 months. That blend was then aged again in Buffalo Trace bourbon barrels for additional 24 months then conditioned roasted hazelnuts and vanilla from Uganda and Madagascar. This is the first release ever of Double Barrel Eternal Slumber! Aged for a total of 42 months between both rounds of barrel aging, the final product is incredibly complex with notes of Nutella with a smooth creamy vanilla finish. The Veil Brewing Co. - Double Barrel Eternal Slumber</beer_description>
+    <beer_style>Stout - Imperial / Double</beer_style>
+    <beer_abv>16%</beer_abv>
+    <beer_volume>500 ml</beer_volume>
+    <beer_package>bottle</beer_package>
+    <brewery_country>United States</brewery_country>
+    <untappd_id>5737771</untappd_id>
+  </item>
+  <item>
+    <id>7200115</id>
+    <ecommerce_id>871079536</ecommerce_id>
+    <title>Twoey (collab Xül)</title>
+    <url>https://hopincraftbier.be/products/belleflower-twoey</url>
+    <brewery_name>Belleflower Brewing</brewery_name>
+    <price>9.6</price>
+    <regular_price>9.60</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/871079536/6320351780.png</image>
+    <beer_description>Copper Canopy is the newest (and greatest?) addition to our seasonal rotation. She's bold, a little spicy, and dripping with tropical fruit. Dry hopped with a secret blend I'm not ready to give up. You'll have to taste your way to the answer..... Belleflower Brewing - Twoey</beer_description>
+    <beer_style>IPA - Imperial / Double</beer_style>
+    <beer_abv>8.5%</beer_abv>
+    <beer_volume>473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <untappd_id>7200115</untappd_id>
+  </item>
+  <item>
     <id>6921877</id>
     <ecommerce_id>870924021</ecommerce_id>
     <title>Hulk Hogan</title>
@@ -1122,6 +1155,23 @@
     <brewery_country>Norway</brewery_country>
     <date_best_before>2031-03-01</date_best_before>
     <untappd_id>6620448</untappd_id>
+  </item>
+  <item>
+    <id>7649288</id>
+    <ecommerce_id>870521771</ecommerce_id>
+    <title>Straight Jacket (2026)</title>
+    <url>https://hopincraftbier.be/products/revolution-straight-jacket-2026</url>
+    <brewery_name>Revolution Brewing</brewery_name>
+    <price>12.5</price>
+    <regular_price>12.50</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/870521771/6317227264.png</image>
+    <beer_description>The soul of Barleywine channeled through vivifying bourbon barrels and blended with an alchemist's touch. Summon notes of caramel, stone fruit, brown sugar, and vanilla with each generous swirl. Revolution Brewing - Straight Jacket (2026)</beer_description>
+    <beer_style>Barleywine - American</beer_style>
+    <beer_abv>15%</beer_abv>
+    <beer_volume>355 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>United States</brewery_country>
+    <untappd_id>7649288</untappd_id>
   </item>
   <item>
     <id>7537090</id>
@@ -1470,6 +1520,118 @@
     <untappd_id>7660172</untappd_id>
   </item>
   <item>
+    <id>7198976</id>
+    <ecommerce_id>868992394</ecommerce_id>
+    <title>Demoliri 0041</title>
+    <url>https://hopincraftbier.be/products/messorem-demoliri-0041</url>
+    <brewery_name>Messorem</brewery_name>
+    <price>10.26</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/868992394/6300680397.png</image>
+    <beer_description>IPA - Citra, NZ Cascade, Ella Liquid Lupulin Messorem - Demoliri 0041</beer_description>
+    <beer_style>IPA - New England / Hazy</beer_style>
+    <beer_abv>7%</beer_abv>
+    <beer_volume>473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Canada</brewery_country>
+    <untappd_id>7198976</untappd_id>
+  </item>
+  <item>
+    <id>7610979</id>
+    <ecommerce_id>869010254</ecommerce_id>
+    <title>Destructio 0019</title>
+    <url>https://hopincraftbier.be/products/messorem-destructio-0019</url>
+    <brewery_name>Messorem</brewery_name>
+    <price>11.26</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/869010254/6300725722.png</image>
+    <beer_description>Double IPA - Citra, Amarillo, Peacharine, Kohia Nelson Hop Kief XTRM TURBO Messorem - Destructio 0019</beer_description>
+    <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
+    <beer_abv>8.5%</beer_abv>
+    <beer_volume>473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Canada</brewery_country>
+    <untappd_id>7610979</untappd_id>
+  </item>
+  <item>
+    <id>7631656</id>
+    <ecommerce_id>868995123</ecommerce_id>
+    <title>Temporalis #0069</title>
+    <url>https://hopincraftbier.be/products/messorem-temporalis-0069</url>
+    <brewery_name>Messorem</brewery_name>
+    <price>11.92</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/868995123/6300725734.png</image>
+    <beer_description>Triple IPA - Motueka, Citra, Citra Dynaboost, Vic Secret Liquid Lupulin Messorem - Temporalis #0069</beer_description>
+    <beer_style>IPA - Triple New England / Hazy</beer_style>
+    <beer_abv>10%</beer_abv>
+    <beer_volume>473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Canada</brewery_country>
+    <untappd_id>7631656</untappd_id>
+  </item>
+  <item>
+    <id>7382726</id>
+    <ecommerce_id>869010251</ecommerce_id>
+    <title>Mint Golden</title>
+    <url>https://hopincraftbier.be/products/lolev-mint-golden</url>
+    <brewery_name>Lolev Beer</brewery_name>
+    <price>10.59</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/869010251/6320299939.png</image>
+    <beer_description>Hops: Freestyle Riwaka, Eggers ESHcapade, Freestyle NZ Cascade, Freestyle Southern Cross, Nectaron SubZero Hop Kief Lolev Beer - Mint Golden</beer_description>
+    <beer_style>IPA - Other</beer_style>
+    <beer_abv>8.7%</beer_abv>
+    <beer_volume>473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>United States</brewery_country>
+    <untappd_id>7382726</untappd_id>
+  </item>
+  <item>
+    <id>7022052</id>
+    <ecommerce_id>868988000</ecommerce_id>
+    <title>Blue Agate</title>
+    <url>https://hopincraftbier.be/products/lolev-blue-agate</url>
+    <brewery_name>Lolev Beer</brewery_name>
+    <price>11.59</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/868988000/6330210630.png</image>
+    <beer_description>Hops Eggers Riwaka, Eggers ESHcapade, Freestyle Limequat, Freestyle NZ Cascade, Freestyle Nelson Sauvin, Nectaron SubZero Hop Kief, Nelson Cold-Pressed Hop Juice Lolev Beer - Blue Agate</beer_description>
+    <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
+    <beer_abv>8.9%</beer_abv>
+    <beer_volume>473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>United States</brewery_country>
+    <untappd_id>7022052</untappd_id>
+  </item>
+  <item>
+    <id>7629188</id>
+    <ecommerce_id>868987999</ecommerce_id>
+    <title>Aquamarine</title>
+    <url>https://hopincraftbier.be/products/lolev-aquamarine</url>
+    <brewery_name>Lolev Beer</brewery_name>
+    <price>11.59</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/868987999/6375254221.png</image>
+    <beer_description>Freestyle Motueka, Freestyle Limequat, Freestyle NZ Cascade, Freestyle Nelson Sauvin Freestyle, Southern Cross, Freestyle Nectaron Hop Kief, Rakau SubZero Hop Kief Lolev Beer - Aquamarine</beer_description>
+    <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
+    <beer_abv>8.9%</beer_abv>
+    <beer_volume>473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>United States</brewery_country>
+    <untappd_id>7629188</untappd_id>
+  </item>
+  <item>
+    <id>7609086</id>
+    <ecommerce_id>868992389</ecommerce_id>
+    <title>Gravity Chasm (collab Azvex)</title>
+    <url>https://hopincraftbier.be/products/autodidact-gravity-chasm</url>
+    <brewery_name>Autodidact Beer</brewery_name>
+    <price>12.92</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/868992389/6375539212.png</image>
+    <beer_description>Hopped with Egger's Nelson Sauvin, Garston Motueka, Galaxy and Motueka Amplifire Oil Autodidact Beer - Gravity Chasm</beer_description>
+    <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
+    <beer_abv>8.6%</beer_abv>
+    <beer_volume>473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>United States</brewery_country>
+    <untappd_id>7609086</untappd_id>
+  </item>
+  <item>
     <id>7628749</id>
     <ecommerce_id>868992262</ecommerce_id>
     <title>Very Big Moose Black Forest Bourbon Edition (collab Tartarus)</title>
@@ -1535,6 +1697,22 @@
     <beer_package>bottle</beer_package>
     <brewery_country>United States</brewery_country>
     <untappd_id>5460401</untappd_id>
+  </item>
+  <item>
+    <id>6848416</id>
+    <ecommerce_id>868305006</ecommerce_id>
+    <title>Dark Craft</title>
+    <url>https://hopincraftbier.be/products/abomination-dark-craft</url>
+    <brewery_name>Abomination Brewing Company</brewery_name>
+    <price>43.55</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/868305006/6288364658.png</image>
+    <beer_description>Abomination Brewing Company - Dark Craft</beer_description>
+    <beer_style>Stout - Other</beer_style>
+    <beer_abv>16%</beer_abv>
+    <beer_volume>500 ml</beer_volume>
+    <beer_package>bottle</beer_package>
+    <brewery_country>United States</brewery_country>
+    <untappd_id>6848416</untappd_id>
   </item>
   <item>
     <id>2706030</id>
@@ -9793,6 +9971,6 @@
     <date_canned>2025-03-03</date_canned>
     <untappd_id>6180169</untappd_id>
   </item>
-  <timestamp>1796150716</timestamp>
-  <gen_date>01/12/01 19:45:07</gen_date>
+  <timestamp>1796214242</timestamp>
+  <gen_date>02/12/02 13:23:53</gen_date>
 </feed>
