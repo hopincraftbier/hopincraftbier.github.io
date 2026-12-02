@@ -947,6 +947,54 @@
     <untappd_id>7659224</untappd_id>
   </item>
   <item>
+    <id>7669486</id>
+    <ecommerce_id>871970753</ecommerce_id>
+    <title>Cinder (collab Revolution)</title>
+    <url>https://hopincraftbier.be/products/siren-craft-brew-cinder</url>
+    <brewery_name>Siren Craft Brew</brewery_name>
+    <price>7.74</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/871970753/6330507645.png</image>
+    <beer_description>Fairground flavours with Chicago's Revolution Brewing. Burnt sugar, toasted marshmallows and a wisp of flame with oak-aged wizardry. Siren Craft Brew - Cinder</beer_description>
+    <beer_style>Stout - Imperial / Double</beer_style>
+    <beer_abv>8.4%</beer_abv>
+    <beer_volume>330 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>England</brewery_country>
+    <untappd_id>7669486</untappd_id>
+  </item>
+  <item>
+    <id>7669489</id>
+    <ecommerce_id>871970752</ecommerce_id>
+    <title>Crucible (collab Phase Three)</title>
+    <url>https://hopincraftbier.be/products/siren-craft-brew-crucible</url>
+    <brewery_name>Siren Craft Brew</brewery_name>
+    <price>8.36</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/871970752/6330507651.png</image>
+    <beer_description>Charred pineapple meets rich, slow caramelised honey with Chicago's Phase Three. Huge rich flavour, generous with vanilla and cacao. Siren Craft Brew - Crucible</beer_description>
+    <beer_style>Stout - Imperial / Double</beer_style>
+    <beer_abv>10%</beer_abv>
+    <beer_volume>330 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>England</brewery_country>
+    <untappd_id>7669489</untappd_id>
+  </item>
+  <item>
+    <id>7669494</id>
+    <ecommerce_id>871974254</ecommerce_id>
+    <title>Chasm (collab Horus)</title>
+    <url>https://hopincraftbier.be/products/siren-craft-brew-chasm</url>
+    <brewery_name>Siren Craft Brew</brewery_name>
+    <price>8.75</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/871974254/6330378890.png</image>
+    <beer_description>A descent into deep earth with cult hero Horus Aged Ales. Moreish depth of fermentation, sweetness balanced with white miso and kombu. Siren Craft Brew - Chasm</beer_description>
+    <beer_style>Stout - Imperial / Double</beer_style>
+    <beer_abv>9%</beer_abv>
+    <beer_volume>330 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>England</brewery_country>
+    <untappd_id>7669494</untappd_id>
+  </item>
+  <item>
     <id>9000000055</id>
     <ecommerce_id>871873258</ecommerce_id>
     <title>Engorile - Pair #1</title>
@@ -9971,6 +10019,6 @@
     <date_canned>2025-03-03</date_canned>
     <untappd_id>6180169</untappd_id>
   </item>
-  <timestamp>1796214242</timestamp>
-  <gen_date>02/12/02 13:23:53</gen_date>
+  <timestamp>1796216857</timestamp>
+  <gen_date>02/12/02 14:07:27</gen_date>
 </feed>
