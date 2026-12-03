@@ -18,6 +18,7 @@
     <beer_volume>375 ml</beer_volume>
     <beer_package>bottle</beer_package>
     <brewery_country>Ukraine</brewery_country>
+    <date_canned>2026-11-06</date_canned>
     <untappd_id>7684497</untappd_id>
   </item>
   <item>
@@ -34,6 +35,7 @@
     <beer_volume>330 ml</beer_volume>
     <beer_package>can</beer_package>
     <brewery_country>Ukraine</brewery_country>
+    <date_canned>2026-10-23</date_canned>
     <untappd_id>6821132</untappd_id>
   </item>
   <item>
@@ -49,7 +51,9 @@
     <beer_abv>8%</beer_abv>
     <beer_volume>440 ml</beer_volume>
     <beer_package>can</beer_package>
+    <brewery_country>Spain</brewery_country>
     <date_best_before>2027-08-04</date_best_before>
+    <date_canned>2026-11-05</date_canned>
     <untappd_id>7673414</untappd_id>
   </item>
   <item>
@@ -65,7 +69,9 @@
     <beer_abv>8.5%</beer_abv>
     <beer_volume>440 ml</beer_volume>
     <beer_package>can</beer_package>
-    <date_best_before>2027-07-29</date_best_before>
+    <brewery_country>Spain</brewery_country>
+    <date_best_before>2027-07-30</date_best_before>
+    <date_canned>2026-10-30</date_canned>
     <untappd_id>7670049</untappd_id>
   </item>
   <item>
@@ -10581,6 +10587,6 @@
     <date_canned>2025-03-03</date_canned>
     <untappd_id>6180169</untappd_id>
   </item>
-  <timestamp>1796245216</timestamp>
-  <gen_date>02/12/02 22:00:07</gen_date>
+  <timestamp>1796292917</timestamp>
+  <gen_date>03/12/03 11:15:07</gen_date>
 </feed>
