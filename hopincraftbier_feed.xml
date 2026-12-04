@@ -8866,22 +8866,6 @@
     <untappd_id>6518499</untappd_id>
   </item>
   <item>
-    <id>5057004</id>
-    <ecommerce_id>814061317</ecommerce_id>
-    <title>Barrel Aged Written In the Stars (collab Mortalis)</title>
-    <url>https://hopincraftbier.be/products/imprint-barrel-aged-written-in-the-stars</url>
-    <brewery_name>Imprint Beer Co.</brewery_name>
-    <price>33.51</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/814061317/6329578112.png</image>
-    <beer_description>Bourbon barrel aged imperial stout conditioned on Jamaican Blue Mountain coffee, Ecuadorian cacao nibs, and 100+ pounds of toasted coconut. 13.5% ABV. Imprint - Barrel Aged Written In the Stars</beer_description>
-    <beer_style>Stout - Imperial / Double Coffee</beer_style>
-    <beer_abv>13.5%</beer_abv>
-    <beer_volume>500 ml</beer_volume>
-    <beer_package>bottle</beer_package>
-    <brewery_country>United States</brewery_country>
-    <untappd_id>5057004</untappd_id>
-  </item>
-  <item>
     <id>6575298</id>
     <ecommerce_id>814060050</ecommerce_id>
     <title>Brewer’s Reserve 7 Layer Stout (2025)</title>
@@ -10587,6 +10571,6 @@
     <date_canned>2025-03-03</date_canned>
     <untappd_id>6180169</untappd_id>
   </item>
-  <timestamp>1796292917</timestamp>
-  <gen_date>03/12/03 11:15:07</gen_date>
+  <timestamp>1796388316</timestamp>
+  <gen_date>04/12/04 13:45:07</gen_date>
 </feed>
