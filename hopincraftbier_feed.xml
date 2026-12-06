@@ -5,6 +5,327 @@
   <link>https://hopincraftbier.be</link>
   <description>Hop In Craftbier Products feed</description>
   <item>
+    <id>7644048</id>
+    <ecommerce_id>881382298</ecommerce_id>
+    <title>PURE Riwaka</title>
+    <url>https://hopincraftbier.be/products/track-pure-riwaka</url>
+    <brewery_name>Track Brewing Company</brewery_name>
+    <price>9.06</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/881382298/6496144778.png</image>
+    <beer_description>Our truest expression of a hop we hold dear to our hearts, tempered and coated in satin-smooth luxuriousness by a lick of lactose. Passionfruit, grapefruit, herb and flame, draped in pure gold and resting on a soft bed of barley, oats and wheat. Track Brewing Company - PURE Riwaka</beer_description>
+    <beer_style>IPA - Imperial / Double Milkshake</beer_style>
+    <beer_abv>8.4%</beer_abv>
+    <beer_volume>440 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>England</brewery_country>
+    <untappd_id>7644048</untappd_id>
+  </item>
+  <item>
+    <id>7615651</id>
+    <ecommerce_id>881382297</ecommerce_id>
+    <title>Winged Death (Dark Ages Series)</title>
+    <url>https://hopincraftbier.be/products/seven-island-winged-death-dark-ages-series</url>
+    <brewery_name>Seven Island Brewery</brewery_name>
+    <price>8.92</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/881382297/6496144790.png</image>
+    <beer_description>Imperial stout with Caramel ,speculoos and praline Seven Island Brewery - Winged Death (Dark Ages Series)</beer_description>
+    <beer_style>Stout - Imperial / Double Pastry</beer_style>
+    <beer_abv>11%</beer_abv>
+    <beer_volume>440 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Greece</brewery_country>
+    <untappd_id>7615651</untappd_id>
+  </item>
+  <item>
+    <id>7615653</id>
+    <ecommerce_id>881336173</ecommerce_id>
+    <title>Steel Fang (Dark Ages Series)</title>
+    <url>https://hopincraftbier.be/products/seven-island-steel-fang-dark-ages-series</url>
+    <brewery_name>Seven Island Brewery</brewery_name>
+    <price>8.92</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/881336173/6496174000.png</image>
+    <beer_description>Imperial stout with caramel ,toasted pecan and pastry cream Seven Island Brewery - Steel Fang (Dark Ages Series)</beer_description>
+    <beer_style>Stout - Imperial / Double Pastry</beer_style>
+    <beer_abv>11%</beer_abv>
+    <beer_volume>440 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Greece</brewery_country>
+    <untappd_id>7615653</untappd_id>
+  </item>
+  <item>
+    <id>6701991</id>
+    <ecommerce_id>881382296</ecommerce_id>
+    <title>Timeless Treasures (Cellar Series) (collab Frontaal)</title>
+    <url>https://hopincraftbier.be/products/pohjala-timeless-treasures-cellar-series</url>
+    <brewery_name>Põhjala</brewery_name>
+    <price>8.98</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/881382296/6496171535.png</image>
+    <beer_description>A formidable imperial rye stout aged in Scottish whisky casks. Brewed in collaboration with our friends from Frontaal. Pohjala - Timeless Treasures (Cellar Series)</beer_description>
+    <beer_style>Stout - Imperial / Double</beer_style>
+    <beer_abv>13.5%</beer_abv>
+    <beer_volume>330 ml</beer_volume>
+    <beer_package>bottle</beer_package>
+    <brewery_country>Estonia</brewery_country>
+    <untappd_id>6701991</untappd_id>
+  </item>
+  <item>
+    <id>6760057</id>
+    <ecommerce_id>881382295</ecommerce_id>
+    <title>Eight Bells</title>
+    <url>https://hopincraftbier.be/products/nogne-o-eight-bells</url>
+    <brewery_name>Nøgne Ø</brewery_name>
+    <price>10.02</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/881382295/6496174006.png</image>
+    <beer_description>Eight Bells is an imperial stout with an Italian temperament. Aged in brandy and grappa barrels, it develops a warming, elegant, and dry ﬁnish. The palate reveals dark berries such as wild berries and blackcurrants, carried by a rich, full-bodied malt proﬁle. The result is a robust yet surprisingly reﬁned beer with a distinct Italian character. Ngne - Eight Bells</beer_description>
+    <beer_style>Stout - Imperial / Double</beer_style>
+    <beer_abv>13.5%</beer_abv>
+    <beer_volume>330 ml</beer_volume>
+    <beer_package>bottle</beer_package>
+    <brewery_country>Norway</brewery_country>
+    <untappd_id>6760057</untappd_id>
+  </item>
+  <item>
+    <id>7656343</id>
+    <ecommerce_id>881336644</ecommerce_id>
+    <title>Picking On Series</title>
+    <url>https://hopincraftbier.be/products/fraugruber-picking-on-series</url>
+    <brewery_name>FrauGruber Brewing</brewery_name>
+    <price>6.55</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/881336644/6496171541.png</image>
+    <beer_description>Hops: Nectaron, Mosaic BBC FrauGruber Brewing - Picking On Series</beer_description>
+    <beer_style>IPA - Triple New England / Hazy</beer_style>
+    <beer_abv>9.8%</beer_abv>
+    <beer_volume>440 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Germany</brewery_country>
+    <untappd_id>7656343</untappd_id>
+  </item>
+  <item>
+    <id>6999037</id>
+    <ecommerce_id>881336643</ecommerce_id>
+    <title>Singularity #02</title>
+    <url>https://hopincraftbier.be/products/folkingebrew-singularity-02</url>
+    <brewery_name>Folkingebrew</brewery_name>
+    <price>7.55</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/881336643/6496171553.png</image>
+    <beer_description>The second edition of Singularity, our most hop-forward series we ever made. Hops: Galaxy, Rakau &amp; Citra Folkingebrew - Singularity #02</beer_description>
+    <beer_style>IPA - Triple New England / Hazy</beer_style>
+    <beer_abv>10%</beer_abv>
+    <beer_volume>440 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>The Netherlands</brewery_country>
+    <untappd_id>6999037</untappd_id>
+  </item>
+  <item>
+    <id>6905686</id>
+    <ecommerce_id>881336370</ecommerce_id>
+    <title>Blueprint (Sabro)</title>
+    <url>https://hopincraftbier.be/products/folkingebrew-blueprint-sabro</url>
+    <brewery_name>Folkingebrew</brewery_name>
+    <price>7.14</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/881336370/6496144802.png</image>
+    <beer_description>Folkingebrew - Blueprint (Sabro)</beer_description>
+    <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
+    <beer_abv>8.5%</beer_abv>
+    <beer_volume>440 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>The Netherlands</brewery_country>
+    <untappd_id>6905686</untappd_id>
+  </item>
+  <item>
+    <id>6905684</id>
+    <ecommerce_id>881336369</ecommerce_id>
+    <title>Blueprint (Idaho 7)</title>
+    <url>https://hopincraftbier.be/products/folkingebrew-blueprint-idaho-7</url>
+    <brewery_name>Folkingebrew</brewery_name>
+    <price>7.14</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/881336369/6496144814.png</image>
+    <beer_description>Folkingebrew - Blueprint (Idaho 7)</beer_description>
+    <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
+    <beer_abv>8.5%</beer_abv>
+    <beer_volume>440 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>The Netherlands</brewery_country>
+    <untappd_id>6905684</untappd_id>
+  </item>
+  <item>
+    <id>6819283</id>
+    <ecommerce_id>881336642</ecommerce_id>
+    <title>Homes</title>
+    <url>https://hopincraftbier.be/products/elmeleven-homes</url>
+    <brewery_name>Elmeleven</brewery_name>
+    <price>8.71</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/881336642/6496174024.png</image>
+    <beer_description>Double Vanilla Imperial Stout! Elmeleven - Homes</beer_description>
+    <beer_style>Stout - Imperial / Double</beer_style>
+    <beer_abv>11.5%</beer_abv>
+    <beer_volume>330 ml</beer_volume>
+    <beer_package>bottle</beer_package>
+    <brewery_country>Sweden</brewery_country>
+    <untappd_id>6819283</untappd_id>
+  </item>
+  <item>
+    <id>7029260</id>
+    <ecommerce_id>881336172</ecommerce_id>
+    <title>SIGOURNEY BEAVER</title>
+    <url>https://hopincraftbier.be/products/clandestin-sigourney-beaver</url>
+    <brewery_name>Clandestin Beer</brewery_name>
+    <price>6.01</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/881336172/6496144820.png</image>
+    <beer_description>Crispy heavily dry hopped Cold IPA Clandestin Beer - SIGOURNEY BEAVER</beer_description>
+    <beer_style>IPA - Cold</beer_style>
+    <beer_abv>6%</beer_abv>
+    <beer_volume>500 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Romania</brewery_country>
+    <untappd_id>7029260</untappd_id>
+  </item>
+  <item>
+    <id>7671090</id>
+    <ecommerce_id>881336171</ecommerce_id>
+    <title>SANTA CLAWS</title>
+    <url>https://hopincraftbier.be/products/clandestin-santa-claws</url>
+    <brewery_name>Clandestin Beer</brewery_name>
+    <price>7.17</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/881336171/6496174042.png</image>
+    <beer_description>Christmas Wee Heavy with raisins and cherry wood chips Clandestin Beer - SANTA CLAWS</beer_description>
+    <beer_style>Scotch Ale / Wee Heavy</beer_style>
+    <beer_abv>10%</beer_abv>
+    <beer_volume>500 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Romania</brewery_country>
+    <untappd_id>7671090</untappd_id>
+  </item>
+  <item>
+    <id>7671098</id>
+    <ecommerce_id>881382294</ecommerce_id>
+    <title>RUDE ELF</title>
+    <url>https://hopincraftbier.be/products/clandestin-rude-elf</url>
+    <brewery_name>Clandestin Beer</brewery_name>
+    <price>7.17</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/881382294/6496171559.png</image>
+    <beer_description>Christmas Cream Stout with caramel Clandestin Beer - RUDE ELF</beer_description>
+    <beer_style>Stout - Milk / Sweet</beer_style>
+    <beer_abv>10%</beer_abv>
+    <beer_volume>500 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Romania</brewery_country>
+    <untappd_id>7671098</untappd_id>
+  </item>
+  <item>
+    <id>7029059</id>
+    <ecommerce_id>881336641</ecommerce_id>
+    <title>BRUCE LIMBO</title>
+    <url>https://hopincraftbier.be/products/clandestin-bruce-limbo</url>
+    <brewery_name>Clandestin Beer</brewery_name>
+    <price>6.01</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/881336641/6496174048.png</image>
+    <beer_description>DDH DOUBLE NEIPA dry hopped with Tropical Fusion Hop Kief, Strata and Mosaic Clandestin Beer - BRUCE LIMBO</beer_description>
+    <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
+    <beer_abv>8%</beer_abv>
+    <beer_volume>500 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Romania</brewery_country>
+    <untappd_id>7029059</untappd_id>
+  </item>
+  <item>
+    <id>7029660</id>
+    <ecommerce_id>881336170</ecommerce_id>
+    <title>BEVERLY KILLS</title>
+    <url>https://hopincraftbier.be/products/clandestin-beverly-kills</url>
+    <brewery_name>Clandestin Beer</brewery_name>
+    <price>6.01</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/881336170/6496144832.png</image>
+    <beer_description>DDH DOUBLE NEIPA dry hopped with Limequat Hop Kief, Nelson Sauvin Hop Kief and Amarillo Clandestin Beer - BEVERLY KILLS</beer_description>
+    <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
+    <beer_abv>8%</beer_abv>
+    <beer_volume>500 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Romania</brewery_country>
+    <untappd_id>7029660</untappd_id>
+  </item>
+  <item>
+    <id>6834084</id>
+    <ecommerce_id>881336640</ecommerce_id>
+    <title>What's Another Night All Alone?</title>
+    <url>https://hopincraftbier.be/products/brambrass-whats-another-night-all-alone</url>
+    <brewery_name>BramBrass</brewery_name>
+    <price>7.51</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/881336640/6496174054.png</image>
+    <beer_description>Imperial stout aged on maple bourbon barrels with a subtle touch of vanilla. BramBrass - What's Another Night All Alone?</beer_description>
+    <beer_style>Stout - Russian Imperial</beer_style>
+    <beer_abv>11%</beer_abv>
+    <beer_volume>330 ml</beer_volume>
+    <beer_package>bottle</beer_package>
+    <brewery_country>Belgium</brewery_country>
+    <untappd_id>6834084</untappd_id>
+  </item>
+  <item>
+    <id>7639688</id>
+    <ecommerce_id>881382293</ecommerce_id>
+    <title>Violent Geometry - Rhum Agricole BA</title>
+    <url>https://hopincraftbier.be/products/blackout-violent-geometry-rhum-agricole-ba</url>
+    <brewery_name>Blackout Brewing</brewery_name>
+    <price>10.99</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/881382293/6496171565.webp</image>
+    <beer_description>Single Barrel release. Extra: caramel cream (vegan), vanilla beans. 590 bottles in existence. Blackout Brewing - Violent Geometry - Rhum Agricole BA</beer_description>
+    <beer_style>Stout - Imperial / Double Pastry</beer_style>
+    <beer_abv>11%</beer_abv>
+    <beer_volume>330 ml</beer_volume>
+    <beer_package>bottle</beer_package>
+    <brewery_country>Romania</brewery_country>
+    <untappd_id>7639688</untappd_id>
+  </item>
+  <item>
+    <id>7647135</id>
+    <ecommerce_id>881336639</ecommerce_id>
+    <title>Double Semantics</title>
+    <url>https://hopincraftbier.be/products/blackout-double-semantics</url>
+    <brewery_name>Blackout Brewing</brewery_name>
+    <price>6.45</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/881336639/6496171571.png</image>
+    <beer_description>Nelson | Tropical Fusion | Riwaka Amplifire | Quantum Motueka Blackout Brewing - Double Semantics</beer_description>
+    <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
+    <beer_abv>8%</beer_abv>
+    <beer_volume>440 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Romania</brewery_country>
+    <untappd_id>7647135</untappd_id>
+  </item>
+  <item>
+    <id>7230474</id>
+    <ecommerce_id>881336638</ecommerce_id>
+    <title>Dincolo (collab Ārpus)</title>
+    <url>https://hopincraftbier.be/products/blackout-dincolo</url>
+    <brewery_name>Blackout Brewing</brewery_name>
+    <price>8</price>
+    <regular_price>8.00</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/881336638/6496171577.png</image>
+    <beer_description>imperial stout with caramel and tobacco. Collab with our friends from Arpus. Blackout Brewing - Dincolo</beer_description>
+    <beer_style>Stout - Imperial / Double Pastry</beer_style>
+    <beer_abv>14%</beer_abv>
+    <beer_volume>330 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Romania</brewery_country>
+    <untappd_id>7230474</untappd_id>
+  </item>
+  <item>
+    <id>7647431</id>
+    <ecommerce_id>881336168</ecommerce_id>
+    <title>Crucify</title>
+    <url>https://hopincraftbier.be/products/bad-manners-crucify</url>
+    <brewery_name>Bad Manners Brewing Co.</brewery_name>
+    <price>5.39</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/881336168/6496174060.png</image>
+    <beer_description>West Coast IPA · 6.7% ABV West Coast IPA has always been one of our favourite styles, so we decided to take it a step further. Brewed with Citra, Peacharine and Riwaka, CRUCIFY brings bold citrus, ripe peach and punchy tropical hop character, backed by a clean malt backbone, balanced bitterness and a crisp finish. Named after Tori Amos’ “Crucify” — a nod to the music that sticks with you, and the styles you keep coming back to. More hops. More character. Bad Manners Brewing Co. - Crucify</beer_description>
+    <beer_style>IPA - American</beer_style>
+    <beer_abv>6.7%</beer_abv>
+    <beer_volume>500 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Bulgaria</brewery_country>
+    <untappd_id>7647431</untappd_id>
+  </item>
+  <item>
     <id>7684497</id>
     <ecommerce_id>880321021</ecommerce_id>
     <title>Highland Gate Barrel Aged Imperial Stout</title>
@@ -10571,6 +10892,6 @@
     <date_canned>2025-03-03</date_canned>
     <untappd_id>6180169</untappd_id>
   </item>
-  <timestamp>1796388316</timestamp>
-  <gen_date>04/12/04 13:45:07</gen_date>
+  <timestamp>1796562017</timestamp>
+  <gen_date>06/12/06 14:00:07</gen_date>
 </feed>
