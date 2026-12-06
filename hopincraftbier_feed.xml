@@ -5,6 +5,23 @@
   <link>https://hopincraftbier.be</link>
   <description>Hop In Craftbier Products feed</description>
   <item>
+    <id>5458534</id>
+    <ecommerce_id>881382298</ecommerce_id>
+    <title>Dreaming Of... DDH Riwaka</title>
+    <url>https://hopincraftbier.be/products/track-dreaming-of-ddh-riwaka</url>
+    <brewery_name>Track Brewing Company</brewery_name>
+    <price>9.06</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/881382298/6496337981.png</image>
+    <beer_description>A rebrew of one of our favourite entries into the Dreaming Of... series - it's Riwaka! We use it on its own, all throughout this IPA, so you can enjoy the serious depth of flavour this unique crop has to offer. We get plenty of passionfruit, pink grapefruit and lime, a mist of diesel, green fruit, dank herb and sizzling bacon smoke. Track Brewing Company - Dreaming Of... DDH Riwaka</beer_description>
+    <beer_style>IPA - New England / Hazy</beer_style>
+    <beer_abv>7%</beer_abv>
+    <beer_volume>440 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>England</brewery_country>
+    <date_best_before>2027-04-20</date_best_before>
+    <untappd_id>5458534</untappd_id>
+  </item>
+  <item>
     <id>7615651</id>
     <ecommerce_id>881382297</ecommerce_id>
     <title>Winged Death (Dark Ages Series)</title>
@@ -10895,6 +10912,6 @@
     <date_canned>2025-03-03</date_canned>
     <untappd_id>6180169</untappd_id>
   </item>
-  <timestamp>1796564718</timestamp>
-  <gen_date>06/12/06 14:45:08</gen_date>
+  <timestamp>1796565620</timestamp>
+  <gen_date>06/12/06 15:00:08</gen_date>
 </feed>
