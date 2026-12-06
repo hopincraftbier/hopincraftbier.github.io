@@ -5,22 +5,6 @@
   <link>https://hopincraftbier.be</link>
   <description>Hop In Craftbier Products feed</description>
   <item>
-    <id>7644048</id>
-    <ecommerce_id>881382298</ecommerce_id>
-    <title>PURE Riwaka</title>
-    <url>https://hopincraftbier.be/products/track-pure-riwaka</url>
-    <brewery_name>Track Brewing Company</brewery_name>
-    <price>9.06</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/881382298/6496144778.png</image>
-    <beer_description>Our truest expression of a hop we hold dear to our hearts, tempered and coated in satin-smooth luxuriousness by a lick of lactose. Passionfruit, grapefruit, herb and flame, draped in pure gold and resting on a soft bed of barley, oats and wheat. Track Brewing Company - PURE Riwaka</beer_description>
-    <beer_style>IPA - Imperial / Double Milkshake</beer_style>
-    <beer_abv>8.4%</beer_abv>
-    <beer_volume>440 ml</beer_volume>
-    <beer_package>can</beer_package>
-    <brewery_country>England</brewery_country>
-    <untappd_id>7644048</untappd_id>
-  </item>
-  <item>
     <id>7615651</id>
     <ecommerce_id>881382297</ecommerce_id>
     <title>Winged Death (Dark Ages Series)</title>
@@ -66,6 +50,8 @@
     <beer_volume>330 ml</beer_volume>
     <beer_package>bottle</beer_package>
     <brewery_country>Estonia</brewery_country>
+    <date_best_before>2030-05-12</date_best_before>
+    <date_canned>2026-05-12</date_canned>
     <untappd_id>6701991</untappd_id>
   </item>
   <item>
@@ -82,6 +68,7 @@
     <beer_volume>330 ml</beer_volume>
     <beer_package>bottle</beer_package>
     <brewery_country>Norway</brewery_country>
+    <date_best_before>2036-04-12</date_best_before>
     <untappd_id>6760057</untappd_id>
   </item>
   <item>
@@ -98,6 +85,7 @@
     <beer_volume>440 ml</beer_volume>
     <beer_package>can</beer_package>
     <brewery_country>Germany</brewery_country>
+    <date_best_before>08/2027</date_best_before>
     <untappd_id>7656343</untappd_id>
   </item>
   <item>
@@ -114,6 +102,7 @@
     <beer_volume>440 ml</beer_volume>
     <beer_package>can</beer_package>
     <brewery_country>The Netherlands</brewery_country>
+    <date_best_before>06/2027</date_best_before>
     <untappd_id>6999037</untappd_id>
   </item>
   <item>
@@ -130,6 +119,7 @@
     <beer_volume>440 ml</beer_volume>
     <beer_package>can</beer_package>
     <brewery_country>The Netherlands</brewery_country>
+    <date_best_before>06/2027</date_best_before>
     <untappd_id>6905686</untappd_id>
   </item>
   <item>
@@ -146,6 +136,7 @@
     <beer_volume>440 ml</beer_volume>
     <beer_package>can</beer_package>
     <brewery_country>The Netherlands</brewery_country>
+    <date_best_before>06/2027</date_best_before>
     <untappd_id>6905684</untappd_id>
   </item>
   <item>
@@ -162,6 +153,7 @@
     <beer_volume>330 ml</beer_volume>
     <beer_package>bottle</beer_package>
     <brewery_country>Sweden</brewery_country>
+    <date_best_before>2028-09-01</date_best_before>
     <untappd_id>6819283</untappd_id>
   </item>
   <item>
@@ -194,6 +186,7 @@
     <beer_volume>500 ml</beer_volume>
     <beer_package>can</beer_package>
     <brewery_country>Romania</brewery_country>
+    <date_best_before>2028-12-31</date_best_before>
     <untappd_id>7671090</untappd_id>
   </item>
   <item>
@@ -274,6 +267,7 @@
     <beer_volume>330 ml</beer_volume>
     <beer_package>bottle</beer_package>
     <brewery_country>Romania</brewery_country>
+    <date_best_before>2028-11-22</date_best_before>
     <untappd_id>7639688</untappd_id>
   </item>
   <item>
@@ -290,6 +284,7 @@
     <beer_volume>440 ml</beer_volume>
     <beer_package>can</beer_package>
     <brewery_country>Romania</brewery_country>
+    <date_best_before>2027-11-13</date_best_before>
     <untappd_id>7647135</untappd_id>
   </item>
   <item>
@@ -307,6 +302,7 @@
     <beer_volume>330 ml</beer_volume>
     <beer_package>can</beer_package>
     <brewery_country>Romania</brewery_country>
+    <date_best_before>2029-06-22</date_best_before>
     <untappd_id>7230474</untappd_id>
   </item>
   <item>
@@ -10892,6 +10888,6 @@
     <date_canned>2025-03-03</date_canned>
     <untappd_id>6180169</untappd_id>
   </item>
-  <timestamp>1796562017</timestamp>
-  <gen_date>06/12/06 14:00:07</gen_date>
+  <timestamp>1796563819</timestamp>
+  <gen_date>06/12/06 14:30:08</gen_date>
 </feed>
