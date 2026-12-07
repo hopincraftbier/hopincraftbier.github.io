@@ -5532,6 +5532,25 @@
     <untappd_id>6755351</untappd_id>
   </item>
   <item>
+    <id>6725271</id>
+    <ecommerce_id>840369781</ecommerce_id>
+    <title>Juice</title>
+    <url>https://hopincraftbier.be/products/soma-beer-juice</url>
+    <brewery_name>SOMA Beer</brewery_name>
+    <price>5.37</price>
+    <regular_price>7.16</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/840369781/5810037284.png</image>
+    <beer_description>Rakau, Citra &amp; Idaho 7 SOMA Beer - Juice</beer_description>
+    <beer_style>IPA - New England / Hazy</beer_style>
+    <beer_abv>6%</beer_abv>
+    <beer_volume>440 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Spain</brewery_country>
+    <date_best_before>2026-11-25</date_best_before>
+    <date_canned>2026-05-25</date_canned>
+    <untappd_id>6725271</untappd_id>
+  </item>
+  <item>
     <id>6756041</id>
     <ecommerce_id>839698843</ecommerce_id>
     <title>Élixir-IPA (collab Herman)</title>
@@ -6133,6 +6152,25 @@
     <date_best_before>02/2027</date_best_before>
     <date_canned>2026-04-14</date_canned>
     <untappd_id>6672848</untappd_id>
+  </item>
+  <item>
+    <id>6725364</id>
+    <ecommerce_id>836672605</ecommerce_id>
+    <title>Sunshake</title>
+    <url>https://hopincraftbier.be/products/doskiwis-sunshake</url>
+    <brewery_name>DosKiwis</brewery_name>
+    <price>5.44</price>
+    <regular_price>7.26</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/836672605/5817244838.png</image>
+    <beer_description>A smooth, hazy dip featuring CITRA, CITRA CRYO &amp; KRUSH. DosKiwis - Sunshake</beer_description>
+    <beer_style>IPA - English</beer_style>
+    <beer_abv>8%</beer_abv>
+    <beer_volume>440 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Spain</brewery_country>
+    <date_best_before>2026-12-03</date_best_before>
+    <date_canned>2026-06-03</date_canned>
+    <untappd_id>6725364</untappd_id>
   </item>
   <item>
     <id>6744274</id>
@@ -10891,6 +10929,6 @@
     <date_canned>2025-03-03</date_canned>
     <untappd_id>6180169</untappd_id>
   </item>
-  <timestamp>1796635819</timestamp>
-  <gen_date>07/12/07 10:30:08</gen_date>
+  <timestamp>1796643918</timestamp>
+  <gen_date>07/12/07 12:45:08</gen_date>
 </feed>
