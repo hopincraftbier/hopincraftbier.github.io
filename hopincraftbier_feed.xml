@@ -9924,6 +9924,23 @@
     <untappd_id>6479597</untappd_id>
   </item>
   <item>
+    <id>6524376</id>
+    <ecommerce_id>801936387</ecommerce_id>
+    <title>Didier Le Chihuaha (collab Messorem)</title>
+    <url>https://hopincraftbier.be/products/nano-cinco-didier-le-chihuaha</url>
+    <brewery_name>Nano Cinco</brewery_name>
+    <price>8.18</price>
+    <regular_price>10.91</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/801936387/6405459290.png</image>
+    <beer_description>Didier le Chihuaha (Didier the Chihuahua) is a New England Triple IPA brewed with Motueka (T90 and SubZero Hop Kief), Southern Cross, and Citra hops—undoubtedly one of Messorem's favorites. This beer is rich in texture and bursting with flavor, driven by intense aromas of tropical fruit and citrus that explode on the palate.</beer_description>
+    <beer_style>IPA - Triple New England / Hazy</beer_style>
+    <beer_abv>9.6%</beer_abv>
+    <beer_volume>473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Canada</brewery_country>
+    <untappd_id>6524376</untappd_id>
+  </item>
+  <item>
     <id>6523930</id>
     <ecommerce_id>801936388</ecommerce_id>
     <title>Robert Le Chat (collab Bad Bones)</title>
@@ -11092,6 +11109,6 @@
     <date_canned>2025-03-03</date_canned>
     <untappd_id>6180169</untappd_id>
   </item>
-  <timestamp>1796667608</timestamp>
-  <gen_date>07/12/07 19:20:02</gen_date>
+  <timestamp>1796724921</timestamp>
+  <gen_date>08/12/08 11:15:06</gen_date>
 </feed>
