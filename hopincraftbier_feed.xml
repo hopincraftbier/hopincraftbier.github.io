@@ -259,22 +259,6 @@
     <untappd_id>7029660</untappd_id>
   </item>
   <item>
-    <id>6834084</id>
-    <ecommerce_id>881336640</ecommerce_id>
-    <title>What's Another Night All Alone?</title>
-    <url>https://hopincraftbier.be/products/brambrass-whats-another-night-all-alone</url>
-    <brewery_name>BramBrass</brewery_name>
-    <price>7.51</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/881336640/6496174054.png</image>
-    <beer_description>Imperial stout aged on maple bourbon barrels with a subtle touch of vanilla.</beer_description>
-    <beer_style>Stout - Russian Imperial</beer_style>
-    <beer_abv>11%</beer_abv>
-    <beer_volume>330 ml</beer_volume>
-    <beer_package>bottle</beer_package>
-    <brewery_country>Belgium</brewery_country>
-    <untappd_id>6834084</untappd_id>
-  </item>
-  <item>
     <id>7639688</id>
     <ecommerce_id>881382293</ecommerce_id>
     <title>Violent Geometry - Rhum Agricole BA</title>
@@ -11109,6 +11093,6 @@
     <date_canned>2025-03-03</date_canned>
     <untappd_id>6180169</untappd_id>
   </item>
-  <timestamp>1796724921</timestamp>
-  <gen_date>08/12/08 11:15:06</gen_date>
+  <timestamp>1796731218</timestamp>
+  <gen_date>08/12/08 13:00:05</gen_date>
 </feed>
