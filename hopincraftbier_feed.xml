@@ -468,20 +468,21 @@
     <untappd_id>7697309</untappd_id>
   </item>
   <item>
-    <id>8000000274</id>
+    <id>7662465</id>
     <ecommerce_id>879335119</ecommerce_id>
     <title>Risalamande (collab Stepping Stone)</title>
-    <url>https://hopincraftbier.be/products/hop-hooligans-risalamande</url>
-    <brewery_name>Hop Hooligans</brewery_name>
+    <url>https://hopincraftbier.be/products/stepping-stone-risalamande</url>
+    <brewery_name>Stepping Stone Brewing Company</brewery_name>
     <price>8.07</price>
     <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/879335119/6440135398.png</image>
-    <beer_description>We got quite an interesting, supremely delicious project going on with Stepping Stone. 😋 Out of pure love for the classic Danish dessert, two ice cream smoothies have been created in equal quantities, meant to be brought together in perfect, gloopy harmony - RISALAMANDE and KIRSEBÆRSOVS. 🍮🤝🍒 One's simple, but intense, blasted with sweet and sour cherry in all its possible forms, including soft serve. The other one's fluffed up with rice pudding vibes, riddled with almond and white chocolate bits, smoothened with a bit of banana puree. Together - absolute dessert bliss. 🥳</beer_description>
-    <beer_style>Sour - Smoothie Sour</beer_style>
+    <beer_description>COLLAB WITH HOP HOOLIGANS Ice cream smoothie sour flavored with banana, white chocolate, almonds and vanilla ice cream powder. The classic Danish Christmas desert in liquid form.</beer_description>
+    <beer_style>Sour - Smoothie / Pastry</beer_style>
     <beer_abv>6%</beer_abv>
     <beer_volume>500 ml</beer_volume>
     <beer_package>can</beer_package>
     <brewery_country>Romania</brewery_country>
     <date_best_before>2028-10-28</date_best_before>
+    <untappd_id>7662465</untappd_id>
   </item>
   <item>
     <id>7671491</id>
@@ -11105,6 +11106,6 @@
     <date_canned>2025-03-03</date_canned>
     <untappd_id>6180169</untappd_id>
   </item>
-  <timestamp>1796751020</timestamp>
-  <gen_date>08/12/08 18:30:06</gen_date>
+  <timestamp>1796753375</timestamp>
+  <gen_date>08/12/08 19:09:29</gen_date>
 </feed>
