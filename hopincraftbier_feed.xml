@@ -242,23 +242,6 @@
     <untappd_id>7029660</untappd_id>
   </item>
   <item>
-    <id>7639688</id>
-    <ecommerce_id>881382293</ecommerce_id>
-    <title>Violent Geometry - Rhum Agricole BA</title>
-    <url>https://hopincraftbier.be/products/blackout-violent-geometry-rhum-agricole-ba</url>
-    <brewery_name>Blackout Brewing</brewery_name>
-    <price>10.99</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/881382293/6496171565.webp</image>
-    <beer_description>Single Barrel release. Extra: caramel cream (vegan), vanilla beans. 590 bottles in existence.</beer_description>
-    <beer_style>Stout - Imperial / Double Pastry</beer_style>
-    <beer_abv>11%</beer_abv>
-    <beer_volume>330 ml</beer_volume>
-    <beer_package>bottle</beer_package>
-    <brewery_country>Romania</brewery_country>
-    <date_best_before>2028-11-22</date_best_before>
-    <untappd_id>7639688</untappd_id>
-  </item>
-  <item>
     <id>7647135</id>
     <ecommerce_id>881336639</ecommerce_id>
     <title>Double Semantics</title>
@@ -6528,22 +6511,6 @@
     <untappd_id>6449464</untappd_id>
   </item>
   <item>
-    <id>6712336</id>
-    <ecommerce_id>834655785</ecommerce_id>
-    <title>Monument #5</title>
-    <url>https://hopincraftbier.be/products/brasserie-du-bas-canada-monument-5</url>
-    <brewery_name>Brasserie du Bas-Canada</brewery_name>
-    <price>32.15</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/834655785/6329578082.png</image>
-    <beer_description>A blend of Imperial Stout aged for an average of 30 months in Stagg Jr. &amp; Willett bourbon barrels</beer_description>
-    <beer_style>Stout - Imperial / Double</beer_style>
-    <beer_abv>11.9%</beer_abv>
-    <beer_volume>375 ml</beer_volume>
-    <beer_package>bottle</beer_package>
-    <brewery_country>Canada</brewery_country>
-    <untappd_id>6712336</untappd_id>
-  </item>
-  <item>
     <id>6710524</id>
     <ecommerce_id>834657763</ecommerce_id>
     <title>Cloudline</title>
@@ -11056,6 +11023,6 @@
     <date_canned>2025-03-03</date_canned>
     <untappd_id>6180169</untappd_id>
   </item>
-  <timestamp>1796809516</timestamp>
-  <gen_date>09/12/09 10:45:05</gen_date>
+  <timestamp>1796811319</timestamp>
+  <gen_date>09/12/09 11:15:05</gen_date>
 </feed>
