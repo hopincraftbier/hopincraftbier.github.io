@@ -5,6 +5,68 @@
   <link>https://hopincraftbier.be</link>
   <description>Hop In Craftbier Products feed</description>
   <item>
+    <id>7636041</id>
+    <ecommerce_id>882089928</ecommerce_id>
+    <title>KURAIA</title>
+    <url>https://hopincraftbier.be/products/laugar-kuraia</url>
+    <brewery_name>Laugar Brewery</brewery_name>
+    <price>7.2</price>
+    <regular_price>7.20</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/882089928/6506615750.png</image>
+    <beer_description>Imperial coffee cocoa orange breakfast stout. Black Friday 2026</beer_description>
+    <beer_style>Stout - Imperial / Double Coffee</beer_style>
+    <beer_abv>10.5%</beer_abv>
+    <beer_volume>330 ml</beer_volume>
+    <beer_package>bottle</beer_package>
+    <brewery_country>Spain</brewery_country>
+    <untappd_id>7636041</untappd_id>
+  </item>
+  <item>
+    <id>7614539</id>
+    <ecommerce_id>882085416</ecommerce_id>
+    <title>Pacific Haze Feat Yakima</title>
+    <url>https://hopincraftbier.be/products/cervesa-espiga-pacific-haze-feat-yakima</url>
+    <brewery_name>Cervesa Espiga</brewery_name>
+    <price>5.76</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/882085416/6506617820.png</image>
+    <beer_description>Collaboration with Yakima Chief Hops featuring NZH-106, Nectaron®, Nelson Sauvin™, and Dolcita® hops. An aromatic explosion of tropical fruit, nectarine, peach, white grape, and citrus. Silky and juicy body, restrained bitterness, and a fruity finish. Bursting with tropical fruit, nectarine, peach, white grape, and citrus aromas. Silky and juicy, with restrained bitterness and a fruity finish.</beer_description>
+    <beer_style>IPA - New England / Hazy</beer_style>
+    <beer_abv>6.5%</beer_abv>
+    <beer_volume>440 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <untappd_id>7614539</untappd_id>
+  </item>
+  <item>
+    <id>6960071</id>
+    <ecommerce_id>882089926</ecommerce_id>
+    <title>Moon Odissey</title>
+    <url>https://hopincraftbier.be/products/cervesa-espiga-moon-odissey</url>
+    <brewery_name>Cervesa Espiga</brewery_name>
+    <price>6.64</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/882089926/6506617814.png</image>
+    <beer_description>Triple Hazy IPA (10% ABV) 12th Anniversary. A supercharged tribute to Hyperactive (7%). Light yellow in color, with a silky body and warm tones. A tropical explosion of stone fruit, pineapple, and white grapes from the combination of Nectaron, Nelson Sauvin, and Citra Cryo. Powerful, juicy, and enveloping. Tropical explosion of stone fruit, pineapple, and white grape powered by Nectaron, Nelson Sauvin, and Citra Cryo. Bold, juicy, and smooth.</beer_description>
+    <beer_style>IPA - Triple New England / Hazy</beer_style>
+    <beer_abv>10%</beer_abv>
+    <beer_volume>440 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <untappd_id>6960071</untappd_id>
+  </item>
+  <item>
+    <id>7660583</id>
+    <ecommerce_id>882077209</ecommerce_id>
+    <title>Hazy Riot</title>
+    <url>https://hopincraftbier.be/products/cervesa-espiga-hazy-riot</url>
+    <brewery_name>Cervesa Espiga</brewery_name>
+    <price>5.94</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/882077209/6506614524.png</image>
+    <beer_description>Speakers ready and hops at full volume! Waimea brings mango, grapefruit, and papaya; Chinook Cryo, grape, apricot, and delicate hints of pine and juniper; and Citra Cryo completes the trio with citrus and tropical notes. Golden and hazy, with a silky texture and a soft resinous touch at the end. Put on your favorite song and let Hazy Riot set the rhythm! Hazy Riot · NEIPA · 6.5% ABV. ? Speakers ready, hops turned up! Waimea brings mango, grapefruit, and papaya; Chinook Cryo adds grape, apricot, and delicate pine and juniper notes; and Citra Cryo complete the trio with citrus and tropical character. Golden and hazy, with a silky texture and a gentle resinous finish. Play your favorite track and let Hazy Riot set the beat!</beer_description>
+    <beer_style>IPA - New England / Hazy</beer_style>
+    <beer_abv>6.5%</beer_abv>
+    <beer_volume>440 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <untappd_id>7660583</untappd_id>
+  </item>
+  <item>
     <id>5458534</id>
     <ecommerce_id>881382298</ecommerce_id>
     <title>Dreaming Of... DDH Riwaka</title>
@@ -981,6 +1043,39 @@
     <beer_package_count>4</beer_package_count>
     <beer_bundle>1</beer_bundle>
     <bundle_skus>6918978,6918048,7210956,7538751</bundle_skus>
+  </item>
+  <item>
+    <id>7694274</id>
+    <ecommerce_id>877263168</ecommerce_id>
+    <title>FLASHBLACK</title>
+    <url>https://hopincraftbier.be/products/laugar-flashblack</url>
+    <brewery_name>Laugar Brewery</brewery_name>
+    <price>7.2</price>
+    <regular_price>7.20</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/877263168/6400692394.png</image>
+    <beer_description>Imperial stout whisky barrel aged. Black Friday 2026</beer_description>
+    <beer_style>Stout - Imperial / Double</beer_style>
+    <beer_abv>11%</beer_abv>
+    <beer_volume>330 ml</beer_volume>
+    <beer_package>bottle</beer_package>
+    <brewery_country>Spain</brewery_country>
+    <untappd_id>7694274</untappd_id>
+  </item>
+  <item>
+    <id>7694273</id>
+    <ecommerce_id>877263851</ecommerce_id>
+    <title>SABBRA KADABRA</title>
+    <url>https://hopincraftbier.be/products/laugar-sabbra-kadabra</url>
+    <brewery_name>Laugar Brewery</brewery_name>
+    <price>7.28</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/877263851/6400695369.png</image>
+    <beer_description>Imperial stout Sherry barrel aged. Black Friday 2026</beer_description>
+    <beer_style>Stout - Imperial / Double</beer_style>
+    <beer_abv>12%</beer_abv>
+    <beer_volume>330 ml</beer_volume>
+    <beer_package>bottle</beer_package>
+    <brewery_country>Spain</brewery_country>
+    <untappd_id>7694273</untappd_id>
   </item>
   <item>
     <id>9000000068</id>
@@ -11023,6 +11118,6 @@
     <date_canned>2025-03-03</date_canned>
     <untappd_id>6180169</untappd_id>
   </item>
-  <timestamp>1796811319</timestamp>
-  <gen_date>09/12/09 11:15:05</gen_date>
+  <timestamp>1796823024</timestamp>
+  <gen_date>09/12/09 14:30:06</gen_date>
 </feed>
