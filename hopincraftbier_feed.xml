@@ -356,6 +356,22 @@
     <untappd_id>7647431</untappd_id>
   </item>
   <item>
+    <id>7703304</id>
+    <ecommerce_id>880612807</ecommerce_id>
+    <title>Vuurboetmeester 206 – Rum Agricole Aged Barleywine</title>
+    <url>https://hopincraftbier.be/products/bierbrouwerij-de-magistraat-vuurboetmeester-206-rum-agricole-aged-barleywine</url>
+    <brewery_name>Bierbrouwerij De Magistraat</brewery_name>
+    <price>8.43</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/880612807/6479114174.png</image>
+    <beer_description>Our Vuurboeter Barleywine has matured for 14 months in rum agricole barrels. The long maturation makes the Vuurboeter deliciously smooth, with the rum beautifully supporting the fruity notes of this beer. Discover the aromas of dried red fruit, caramel, oak, and vanilla, followed by a beautiful, long finish. It is the perfect beer to enjoy quietly.</beer_description>
+    <beer_style>Barleywine - Other</beer_style>
+    <beer_abv>12.5%</beer_abv>
+    <beer_volume>330 ml</beer_volume>
+    <beer_package>bottle</beer_package>
+    <brewery_country>The Netherlands</brewery_country>
+    <untappd_id>7703304</untappd_id>
+  </item>
+  <item>
     <id>7684497</id>
     <ecommerce_id>880321021</ecommerce_id>
     <title>Highland Gate Barrel Aged Imperial Stout</title>
@@ -460,6 +476,22 @@
     <beer_package_count>3</beer_package_count>
     <beer_bundle>1</beer_bundle>
     <bundle_skus>6921896,6921879,6921877</bundle_skus>
+  </item>
+  <item>
+    <id>7707878</id>
+    <ecommerce_id>879340562</ecommerce_id>
+    <title>Snake Oil (collab Norm&amp; Farsight)</title>
+    <url>https://hopincraftbier.be/products/baxbier-snake-oil</url>
+    <brewery_name>Baxbier</brewery_name>
+    <price>5.91</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/879340562/6440204926.png</image>
+    <beer_description>SNAKE OIL Baxbier x Farsight x NORM Absolutely loaded with Cryopop, Mosaic Cryo, Riwaka, Riwaka Cryo and Nectaron Hop Kief</beer_description>
+    <beer_style>IPA - Triple New England / Hazy</beer_style>
+    <beer_abv>10%</beer_abv>
+    <beer_volume>440 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>The Netherlands</brewery_country>
+    <untappd_id>7707878</untappd_id>
   </item>
   <item>
     <id>7697298</id>
@@ -983,6 +1015,22 @@
     <beer_package_count>3</beer_package_count>
     <beer_bundle>1</beer_bundle>
     <bundle_skus>6653102,6623327,6638463</bundle_skus>
+  </item>
+  <item>
+    <id>7616881</id>
+    <ecommerce_id>877499633</ecommerce_id>
+    <title>Ekstra God Jul (2026)</title>
+    <url>https://hopincraftbier.be/products/nogne-o-ekstra-god-jul-2026</url>
+    <brewery_name>Nøgne Ø</brewery_name>
+    <price>8.91</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/877499633/6403810991.png</image>
+    <beer_description>Nøgne Ø Ekstra God Jul is an ale within the broad style Belgian Strong Ale. It offers notes of coffee, brown sugar, almonds and dried fruit.</beer_description>
+    <beer_style>Belgian Strong Dark Ale</beer_style>
+    <beer_abv>15.5%</beer_abv>
+    <beer_volume>500 ml</beer_volume>
+    <beer_package>bottle</beer_package>
+    <brewery_country>Norway</brewery_country>
+    <untappd_id>7616881</untappd_id>
   </item>
   <item>
     <id>9000000077</id>
@@ -3067,6 +3115,22 @@
     <date_best_before>2027-02-07</date_best_before>
     <date_canned>2026-08-07</date_canned>
     <untappd_id>6820587</untappd_id>
+  </item>
+  <item>
+    <id>6844956</id>
+    <ecommerce_id>862582237</ecommerce_id>
+    <title>8th Anniversary</title>
+    <url>https://hopincraftbier.be/products/funky-fluid-8th-anniversary</url>
+    <brewery_name>Funky Fluid</brewery_name>
+    <price>20.99</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/862582237/6218687002.png</image>
+    <beer_description>Time for our anniversary beer! We carefully selected the finest bourbon and cognac barrels filled with Imperial Stouts and Barley Wines, then blended them together and infused the result with generous amounts of coconut, cacao nibs, pecans, maple syrup, and vanilla. 36blg</beer_description>
+    <beer_style>Strong Ale - Other</beer_style>
+    <beer_abv>15%</beer_abv>
+    <beer_volume>375 ml</beer_volume>
+    <beer_package>bottle</beer_package>
+    <brewery_country>Poland</brewery_country>
+    <untappd_id>6844956</untappd_id>
   </item>
   <item>
     <id>6843925</id>
@@ -11118,6 +11182,6 @@
     <date_canned>2025-03-03</date_canned>
     <untappd_id>6180169</untappd_id>
   </item>
-  <timestamp>1796823024</timestamp>
-  <gen_date>09/12/09 14:30:06</gen_date>
+  <timestamp>1796823921</timestamp>
+  <gen_date>09/12/09 14:45:06</gen_date>
 </feed>
