@@ -2445,22 +2445,6 @@
     <untappd_id>7628754</untappd_id>
   </item>
   <item>
-    <id>5460401</id>
-    <ecommerce_id>868826795</ecommerce_id>
-    <title>Bourbon County Brand Angel’s Envy 2-Year Cask Finish Stout (2023)</title>
-    <url>https://hopincraftbier.be/products/goose-island-bourbon-county-brand-angels-envy-2-year-cask-finish-stout-2023</url>
-    <brewery_name>Goose Island Beer Co.</brewery_name>
-    <price>41.77</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/868826795/6294640903.png</image>
-    <beer_description>Imperial Stout aged in Angel’s Envy Bourbon Barrels then Finished in Ruby Port Wine Barrels</beer_description>
-    <beer_style>Stout - Imperial / Double</beer_style>
-    <beer_abv>15.5%</beer_abv>
-    <beer_volume>500 ml</beer_volume>
-    <beer_package>bottle</beer_package>
-    <brewery_country>United States</brewery_country>
-    <untappd_id>5460401</untappd_id>
-  </item>
-  <item>
     <id>6848416</id>
     <ecommerce_id>868305006</ecommerce_id>
     <title>Dark Craft</title>
@@ -4060,23 +4044,6 @@
     <date_best_before>2027-06-11</date_best_before>
     <date_canned>2026-08-11</date_canned>
     <untappd_id>6826095</untappd_id>
-  </item>
-  <item>
-    <id>7626996</id>
-    <ecommerce_id>855726554</ecommerce_id>
-    <title>Bourbon County Brand Apple Crisp Stout 2026</title>
-    <url>https://hopincraftbier.be/products/goose-island-bourbon-county-brand-apple-crisp-stout-2026</url>
-    <brewery_name>Goose Island Beer Co.</brewery_name>
-    <price>19.45</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/855726554/6089246785.png</image>
-    <beer_description>Imperial stout aged in bourbon barrels with apple, cinnamon, nutmeg, clove, oats and panela This beer is not allowed to be sold before 27/11; so will be shipped at the earliest on 27/11</beer_description>
-    <beer_style>Stout - Imperial / Double</beer_style>
-    <beer_abv>13.9%</beer_abv>
-    <beer_volume>500 ml</beer_volume>
-    <beer_package>bottle</beer_package>
-    <brewery_country>United States</brewery_country>
-    <date_canned>2026-07-07</date_canned>
-    <untappd_id>7626996</untappd_id>
   </item>
   <item>
     <id>7629083</id>
@@ -11089,6 +11056,6 @@
     <date_canned>2025-03-03</date_canned>
     <untappd_id>6180169</untappd_id>
   </item>
-  <timestamp>1796803219</timestamp>
-  <gen_date>09/12/09 09:00:06</gen_date>
+  <timestamp>1796809516</timestamp>
+  <gen_date>09/12/09 10:45:05</gen_date>
 </feed>
