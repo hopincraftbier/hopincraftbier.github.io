@@ -153,38 +153,6 @@
     <untappd_id>6760057</untappd_id>
   </item>
   <item>
-    <id>6905686</id>
-    <ecommerce_id>881336370</ecommerce_id>
-    <title>Blueprint (Sabro)</title>
-    <url>https://hopincraftbier.be/products/folkingebrew-blueprint-sabro</url>
-    <brewery_name>Folkingebrew</brewery_name>
-    <price>7.14</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/881336370/6496144802.png</image>
-    <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
-    <beer_abv>8.5%</beer_abv>
-    <beer_volume>440 ml</beer_volume>
-    <beer_package>can</beer_package>
-    <brewery_country>The Netherlands</brewery_country>
-    <date_best_before>06/2027</date_best_before>
-    <untappd_id>6905686</untappd_id>
-  </item>
-  <item>
-    <id>6905684</id>
-    <ecommerce_id>881336369</ecommerce_id>
-    <title>Blueprint (Idaho 7)</title>
-    <url>https://hopincraftbier.be/products/folkingebrew-blueprint-idaho-7</url>
-    <brewery_name>Folkingebrew</brewery_name>
-    <price>7.14</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/881336369/6496144814.png</image>
-    <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
-    <beer_abv>8.5%</beer_abv>
-    <beer_volume>440 ml</beer_volume>
-    <beer_package>can</beer_package>
-    <brewery_country>The Netherlands</brewery_country>
-    <date_best_before>06/2027</date_best_before>
-    <untappd_id>6905684</untappd_id>
-  </item>
-  <item>
     <id>6819283</id>
     <ecommerce_id>881336642</ecommerce_id>
     <title>Homes</title>
@@ -202,23 +170,6 @@
     <untappd_id>6819283</untappd_id>
   </item>
   <item>
-    <id>7029260</id>
-    <ecommerce_id>881336172</ecommerce_id>
-    <title>SIGOURNEY BEAVER</title>
-    <url>https://hopincraftbier.be/products/clandestin-sigourney-beaver</url>
-    <brewery_name>Clandestin Beer</brewery_name>
-    <price>6.01</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/881336172/6496144820.png</image>
-    <beer_description>Crispy heavily dry hopped Cold IPA</beer_description>
-    <beer_style>IPA - Cold</beer_style>
-    <beer_abv>6%</beer_abv>
-    <beer_volume>500 ml</beer_volume>
-    <beer_package>can</beer_package>
-    <brewery_country>Romania</brewery_country>
-    <date_best_before>2027-10-31</date_best_before>
-    <untappd_id>7029260</untappd_id>
-  </item>
-  <item>
     <id>7671090</id>
     <ecommerce_id>881336171</ecommerce_id>
     <title>SANTA CLAWS</title>
@@ -234,23 +185,6 @@
     <brewery_country>Romania</brewery_country>
     <date_best_before>2028-12-31</date_best_before>
     <untappd_id>7671090</untappd_id>
-  </item>
-  <item>
-    <id>7029660</id>
-    <ecommerce_id>881336170</ecommerce_id>
-    <title>BEVERLY KILLS</title>
-    <url>https://hopincraftbier.be/products/clandestin-beverly-kills</url>
-    <brewery_name>Clandestin Beer</brewery_name>
-    <price>6.01</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/881336170/6496144832.png</image>
-    <beer_description>DDH DOUBLE NEIPA dry hopped with Limequat Hop Kief, Nelson Sauvin Hop Kief and Amarillo</beer_description>
-    <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
-    <beer_abv>8%</beer_abv>
-    <beer_volume>500 ml</beer_volume>
-    <beer_package>can</beer_package>
-    <brewery_country>Romania</brewery_country>
-    <date_best_before>2027-10-31</date_best_before>
-    <untappd_id>7029660</untappd_id>
   </item>
   <item>
     <id>7703304</id>
@@ -1851,23 +1785,6 @@
     <untappd_id>7649067</untappd_id>
   </item>
   <item>
-    <id>7649065</id>
-    <ecommerce_id>870518767</ecommerce_id>
-    <title>Les Intenables - Cosmic Series 2026 [1/4]</title>
-    <url>https://hopincraftbier.be/products/les-intenables-craft-beer-cosmic-series-2026-dolcita</url>
-    <brewery_name>Les Intenables - Craft Beer</brewery_name>
-    <price>6.75</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/870518767/6378166198.png</image>
-    <beer_description>Hop: Dolcita 1 recipe, 4 versions to discover the aroma of hops, catch them all! So, are you a hop pro or a hop tourist? The scratch-off panels conceale the hop names. Hop varieties: 1/4 - Red: Dolcita 2/4 - Green: Galaxy 3/4 - Purple: Simcoe 4/4 - Blue: Sorachi Ace</beer_description>
-    <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
-    <beer_abv>8%</beer_abv>
-    <beer_volume>440 ml</beer_volume>
-    <beer_package>can</beer_package>
-    <brewery_country>France</brewery_country>
-    <date_best_before>2027-11-01</date_best_before>
-    <untappd_id>7649065</untappd_id>
-  </item>
-  <item>
     <id>7649002</id>
     <ecommerce_id>870521767</ecommerce_id>
     <title>Les Intenables - Heavy Cream (collab Popihn)</title>
@@ -1919,24 +1836,6 @@
     <date_best_before>2027-10-05</date_best_before>
     <date_canned>2026-10-05</date_canned>
     <untappd_id>7018933</untappd_id>
-  </item>
-  <item>
-    <id>7018934</id>
-    <ecommerce_id>870522254</ecommerce_id>
-    <title>10th Anniversary Collab: No. 303 Squadron RAF (collab Palindrome)</title>
-    <url>https://hopincraftbier.be/products/ziemia-obiecana-10th-anniversary-collab-no-303-squadron-raf</url>
-    <brewery_name>Ziemia Obiecana</brewery_name>
-    <price>6.32</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/870522254/6382991958.png</image>
-    <beer_description>TIPA Citra, Nelson Sauvin, Motueka, Peacharine 21 Plato Palindrome Collab.</beer_description>
-    <beer_style>IPA - Triple</beer_style>
-    <beer_abv>9%</beer_abv>
-    <beer_volume>500 ml</beer_volume>
-    <beer_package>can</beer_package>
-    <brewery_country>Poland</brewery_country>
-    <date_best_before>2027-07-07</date_best_before>
-    <date_canned>2026-10-05</date_canned>
-    <untappd_id>7018934</untappd_id>
   </item>
   <item>
     <id>6914829</id>
@@ -4456,24 +4355,6 @@
     <date_best_before>2027-04-20</date_best_before>
     <date_canned>2026-07-20</date_canned>
     <untappd_id>6798314</untappd_id>
-  </item>
-  <item>
-    <id>6802791</id>
-    <ecommerce_id>853655356</ecommerce_id>
-    <title>Cataclysmic Haze</title>
-    <url>https://hopincraftbier.be/products/fuerst-wiacek-berlin-cataclysmic-haze</url>
-    <brewery_name>FUERST WIACEK Berlin</brewery_name>
-    <price>6.81</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/853655356/6038322319.png</image>
-    <beer_description>'Cataclysmic Haze' is an 8.0% vol Double Dry-Hopped Double India Pale Ale (DDH DIPA) brewed in Berlin as a collaboration between the Berlin-based craft brewery Fuerst Wiacek and the death metal band Carnal Tomb.</beer_description>
-    <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
-    <beer_abv>8%</beer_abv>
-    <beer_volume>440 ml</beer_volume>
-    <beer_package>can</beer_package>
-    <brewery_country>Germany</brewery_country>
-    <date_best_before>2027-04-24</date_best_before>
-    <date_canned>2026-07-24</date_canned>
-    <untappd_id>6802791</untappd_id>
   </item>
   <item>
     <id>6798399</id>
@@ -11010,6 +10891,6 @@
     <date_canned>2025-03-03</date_canned>
     <untappd_id>6180169</untappd_id>
   </item>
-  <timestamp>1796904917</timestamp>
-  <gen_date>10/12/10 13:15:05</gen_date>
+  <timestamp>1796912116</timestamp>
+  <gen_date>10/12/10 15:15:05</gen_date>
 </feed>
