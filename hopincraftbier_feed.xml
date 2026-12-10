@@ -253,24 +253,6 @@
     <untappd_id>7029660</untappd_id>
   </item>
   <item>
-    <id>7230474</id>
-    <ecommerce_id>881336638</ecommerce_id>
-    <title>Dincolo (collab Ārpus)</title>
-    <url>https://hopincraftbier.be/products/blackout-dincolo</url>
-    <brewery_name>Blackout Brewing</brewery_name>
-    <price>8</price>
-    <regular_price>8.00</regular_price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/881336638/6496171577.png</image>
-    <beer_description>imperial stout with caramel and tobacco. Collab with our friends from Arpus.</beer_description>
-    <beer_style>Stout - Imperial / Double Pastry</beer_style>
-    <beer_abv>14%</beer_abv>
-    <beer_volume>330 ml</beer_volume>
-    <beer_package>can</beer_package>
-    <brewery_country>Romania</brewery_country>
-    <date_best_before>2029-06-22</date_best_before>
-    <untappd_id>7230474</untappd_id>
-  </item>
-  <item>
     <id>7703304</id>
     <ecommerce_id>880612807</ecommerce_id>
     <title>Vuurboetmeester 206 – Rum Agricole Aged Barleywine</title>
@@ -5486,24 +5468,6 @@
     <brewery_country>Sweden</brewery_country>
     <date_best_before>2028-05-29</date_best_before>
     <untappd_id>6725274</untappd_id>
-  </item>
-  <item>
-    <id>6725293</id>
-    <ecommerce_id>841914815</ecommerce_id>
-    <title>Static Motion</title>
-    <url>https://hopincraftbier.be/products/factory-static-motion</url>
-    <brewery_name>Factory Brewing</brewery_name>
-    <price>7.93</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/841914815/5821479712.png</image>
-    <beer_description>A Hazy TIPA with Citra, Nelson Sauvin &amp; Motueka. 'Static Motion is a massively dry hopped Triple Hazy IPA with Citra, Nelson and Motueka. Expect notes of juicy mango, fresh lime, grapefruit and earthy notes of white wine and white pepper.' Head Brewer Jirka Ordén</beer_description>
-    <beer_style>IPA - Triple New England / Hazy</beer_style>
-    <beer_abv>10%</beer_abv>
-    <beer_volume>440 ml</beer_volume>
-    <beer_package>can</beer_package>
-    <brewery_country>Finland</brewery_country>
-    <date_best_before>2027-03-16</date_best_before>
-    <date_canned>2026-05-16</date_canned>
-    <untappd_id>6725293</untappd_id>
   </item>
   <item>
     <id>6729656</id>
@@ -11046,6 +11010,6 @@
     <date_canned>2025-03-03</date_canned>
     <untappd_id>6180169</untappd_id>
   </item>
-  <timestamp>1796901317</timestamp>
-  <gen_date>10/12/10 12:15:05</gen_date>
+  <timestamp>1796904917</timestamp>
+  <gen_date>10/12/10 13:15:05</gen_date>
 </feed>
