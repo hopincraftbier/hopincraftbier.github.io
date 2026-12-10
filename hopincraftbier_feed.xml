@@ -2493,6 +2493,7 @@
     <brewery_name>Abomination Brewing Company</brewery_name>
     <price>43.55</price>
     <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/868305006/6288364658.png</image>
+    <beer_description>DARK CRAFTS, een Imperial Stout met 16% alcohol, gerijpt in bourbonvaten, met cacaonibs, kokos, vanillebonen en marshmallows!</beer_description>
     <beer_style>Stout - Other</beer_style>
     <beer_abv>16%</beer_abv>
     <beer_volume>500 ml</beer_volume>
@@ -11045,6 +11046,6 @@
     <date_canned>2025-03-03</date_canned>
     <untappd_id>6180169</untappd_id>
   </item>
-  <timestamp>1796849119</timestamp>
-  <gen_date>09/12/09 21:45:06</gen_date>
+  <timestamp>1796901317</timestamp>
+  <gen_date>10/12/10 12:15:05</gen_date>
 </feed>
