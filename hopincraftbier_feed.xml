@@ -599,7 +599,7 @@
     <title>Cloudwater Brew Co. - DIPA Triplet</title>
     <url>https://hopincraftbier.be/products/cloudwater-brew-co-dipa-triplet</url>
     <brewery_name>Cloudwater Brew Co.</brewery_name>
-    <price>22.77</price>
+    <price>21.25</price>
     <regular_price>30.36</regular_price>
     <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/878549501/6417188574.png</image>
     <beer_description>The Cloudwater Brew Co. - DIPA Triplet contains: - Cloudwater - VolandoIPA - Imperial / Double New England / Hazy | 8% | 440 ml - Cloudwater - InnocenceIPA - Imperial / Double | 8% | 440 ml - Cloudwater - HauntedIPA - Imperial / Double | 8% | 440 ml</beer_description>
@@ -694,7 +694,7 @@
     <title>Nano Cinco - Triplet #1</title>
     <url>https://hopincraftbier.be/products/nano-cinco-triplet-1</url>
     <brewery_name>Nano Cinco</brewery_name>
-    <price>25.65</price>
+    <price>22.45</price>
     <regular_price>32.07</regular_price>
     <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/877724550/6405454365.png</image>
     <beer_description>The Nano Cinco - Triplet #1 contains: - Robert Le ChatIPA - Imperial / Double | 8,5% | 473 ml - Didier Le ChihuahaIPA - Triple New England / Hazy | 9,6% | 473 ml - George Le CrapaudStout - Imperial / Double Pastry | 10,5% | 473 ml</beer_description>
@@ -3483,7 +3483,8 @@
     <title>Simulation</title>
     <url>https://hopincraftbier.be/products/track-simulation</url>
     <brewery_name>Track Brewing Company</brewery_name>
-    <price>9.17</price>
+    <price>7.79</price>
+    <regular_price>9.17</regular_price>
     <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/859911351/6191174268.png</image>
     <beer_description>A Citra trifecta is supported by Simcoe and a smattering of Galaxy, bringing bucketloads of lime, passionfruit, grapefruit and pine to this DIPA, with delicate grassy notes and a satisfying allium quality that tempers the fruitiness and brings everything into balance.</beer_description>
     <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
@@ -5410,7 +5411,7 @@
     <title>Innocence</title>
     <url>https://hopincraftbier.be/products/cloudwater-innocence</url>
     <brewery_name>Cloudwater Brew Co.</brewery_name>
-    <price>8.35</price>
+    <price>7.36</price>
     <regular_price>9.82</regular_price>
     <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/841645950/6417188556.png</image>
     <beer_description>An exploration in elevated classics &amp; refined dankness. For this split batch West Coast DIPA, we’ve gone down a fruitier route, introducing luscious peach and tropical notes. By using Nectaron, a New Zealand hop that delivers vibrant, fruit-forward flavours, we have paired these sweeter notes with the traditional resinous and crisp characteristics of the style. A touch of Centennial is also added for a floral and earthy balance, creating a unique fusion of classic and modern.</beer_description>
@@ -5429,7 +5430,7 @@
     <title>Haunted</title>
     <url>https://hopincraftbier.be/products/cloudwater-haunted</url>
     <brewery_name>Cloudwater Brew Co.</brewery_name>
-    <price>8.36</price>
+    <price>7.38</price>
     <regular_price>9.84</regular_price>
     <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/841644679/6417188310.png</image>
     <beer_description>An exploration in elevated classics &amp; refined dankness. Taking cues from one of our favourite hop pairings, we’ve explored how dank, resinous varieties can be elevated within pine-forward profiles. In this split batch West Coast DIPA, we've leaned into a different fruit-forward expression, highlighting the delicate white wine and crushed gooseberry characteristics of Nelson Sauvin. These are then perfectly complemented by the soft mango, blueberry, and earthy pine notes of Mosaic</beer_description>
@@ -5603,7 +5604,7 @@
     <title>Juice</title>
     <url>https://hopincraftbier.be/products/soma-beer-juice</url>
     <brewery_name>SOMA Beer</brewery_name>
-    <price>5.37</price>
+    <price>3.58</price>
     <regular_price>7.16</regular_price>
     <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/840369781/5810037284.png</image>
     <beer_description>Rakau, Citra &amp; Idaho 7</beer_description>
@@ -7364,7 +7365,8 @@
     <title>VII-DIPA</title>
     <url>https://hopincraftbier.be/products/blackout-vii-dipa</url>
     <brewery_name>Blackout Brewing</brewery_name>
-    <price>6.39</price>
+    <price>5.43</price>
+    <regular_price>6.39</regular_price>
     <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/828426296/5697652849.png</image>
     <beer_description>Super Sauvin | Nelson Sauvin | Peacherine | Quantum Citra</beer_description>
     <beer_style>IPA - Imperial / Double</beer_style>
@@ -7957,7 +7959,7 @@
     <title>Hommage aux Cent Ponts (collab Stu Mostów)</title>
     <url>https://hopincraftbier.be/products/fauve-hommage-aux-cent-ponts</url>
     <brewery_name>Fauve</brewery_name>
-    <price>6.04</price>
+    <price>5.32</price>
     <regular_price>7.1</regular_price>
     <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/826600188/5683888157.png</image>
     <beer_description>This beer is the result of a collaboration with our Polish friends at Browar Stu Mostów. Its name, "Homage to the Hundred Bridges," is a nod to their city of Wrocław, the "Polish Venice." Brewed for the 2026 edition of Beer Geek Madness, this beer features three iconic hops: Nectaron, Galaxy, and Simcoe, which together develop delicious notes of juicy pineapple and passion fruit, with a wonderfully resinous finish.</beer_description>
@@ -9643,7 +9645,8 @@
     <title>Hydra | Raspberry + Strawberry + Pink Guava</title>
     <url>https://hopincraftbier.be/products/mortalis-hydra-raspberry-strawberry-pink-guava</url>
     <brewery_name>Mortalis Brewing Company</brewery_name>
-    <price>12.58</price>
+    <price>10.69</price>
+    <regular_price>12.58</regular_price>
     <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/5501239745.png</image>
     <beer_description>This Fruited Smoothie Sour blends raspberries, strawberry and pink guava together to form just one of this monster’s many heads. Keep your eyes peeled for even more flavor combinations.</beer_description>
     <beer_style>Sour - Smoothie / Pastry</beer_style>
@@ -9779,7 +9782,7 @@
     <title>Robert Le Chat (collab Bad Bones)</title>
     <url>https://hopincraftbier.be/products/nano-cinco-robert-le-chat</url>
     <brewery_name>Nano Cinco</brewery_name>
-    <price>7.69</price>
+    <price>5.12</price>
     <regular_price>10.25</regular_price>
     <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/801936388/6405460032.png</image>
     <beer_description>Robert Le Chat (Robert the Cat) is a New England Double IPA brewed with Southern Cross and Riwaka hops (T90 and SubZero Hop Kief) from Freestyle Hops in New Zealand. An ultra-silky and ultra-aromatic beer with pronounced notes of lemon zest, lime, and kumquat. An extra hoppy ale...?</beer_description>
@@ -9812,7 +9815,7 @@
     <title>Citadelle</title>
     <url>https://hopincraftbier.be/products/brasserie-du-bas-canada-citadelle</url>
     <brewery_name>Brasserie du Bas-Canada</brewery_name>
-    <price>9.55</price>
+    <price>8.43</price>
     <regular_price>11.24</regular_price>
     <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/5450245031.png</image>
     <beer_description>DIPA with houblons Nectaron, Galaxy, Mosaic and Simcoe</beer_description>
@@ -9846,7 +9849,7 @@
     <title>Gasping Dust</title>
     <url>https://hopincraftbier.be/products/autodidact-beer-gasping-dust</url>
     <brewery_name>Autodidact Beer</brewery_name>
-    <price>7.69</price>
+    <price>5.12</price>
     <regular_price>10.25</regular_price>
     <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/5447266765.png</image>
     <beer_description>A bed of white wheat and oats lay a lush foundation for two of our favorite hops to coalesce and intensify. Motueka and Nelson deliver waves of lime zest, tropical fruit mélange, and ambrosial orange sorbet.</beer_description>
@@ -9899,7 +9902,7 @@
     <title>Capitaine AMF - Le Ketch X All My Friends (collab All My Friends)</title>
     <url>https://hopincraftbier.be/products/le-ketch-capitaine-amf-le-ketch-x-all-my-friends</url>
     <brewery_name>Le Ketch</brewery_name>
-    <price>8.18</price>
+    <price>5.46</price>
     <regular_price>10.91</regular_price>
     <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/5409421832.png</image>
     <beer_description>We didn't have to do much persuading to convince our new friends in Prince Edward County to brew this double NEIPA with us. We hopped this beer in equal parts with Citra and Eggers Special, an extra-strong Riwaka. And of course, a generous amount of local honey.</beer_description>
@@ -10890,6 +10893,6 @@
     <date_canned>2025-03-03</date_canned>
     <untappd_id>6180169</untappd_id>
   </item>
-  <timestamp>1797239719</timestamp>
-  <gen_date>14/12/14 10:15:06</gen_date>
+  <timestamp>1797241516</timestamp>
+  <gen_date>14/12/14 10:45:05</gen_date>
 </feed>
