@@ -84,40 +84,6 @@
     <untappd_id>5458534</untappd_id>
   </item>
   <item>
-    <id>7615651</id>
-    <ecommerce_id>881382297</ecommerce_id>
-    <title>Winged Death (Dark Ages Series)</title>
-    <url>https://hopincraftbier.be/products/seven-island-winged-death-dark-ages-series</url>
-    <brewery_name>Seven Island Brewery</brewery_name>
-    <price>8.92</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/881382297/6496144790.png</image>
-    <beer_description>Imperial stout with Caramel ,speculoos and praline</beer_description>
-    <beer_style>Stout - Imperial / Double Pastry</beer_style>
-    <beer_abv>11%</beer_abv>
-    <beer_volume>440 ml</beer_volume>
-    <beer_package>can</beer_package>
-    <brewery_country>Greece</brewery_country>
-    <date_best_before>2028-12-31</date_best_before>
-    <untappd_id>7615651</untappd_id>
-  </item>
-  <item>
-    <id>7615653</id>
-    <ecommerce_id>881336173</ecommerce_id>
-    <title>Steel Fang (Dark Ages Series)</title>
-    <url>https://hopincraftbier.be/products/seven-island-steel-fang-dark-ages-series</url>
-    <brewery_name>Seven Island Brewery</brewery_name>
-    <price>8.92</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/881336173/6496174000.png</image>
-    <beer_description>Imperial stout with caramel ,toasted pecan and pastry cream</beer_description>
-    <beer_style>Stout - Imperial / Double Pastry</beer_style>
-    <beer_abv>11%</beer_abv>
-    <beer_volume>440 ml</beer_volume>
-    <beer_package>can</beer_package>
-    <brewery_country>Greece</brewery_country>
-    <date_best_before>2028-12-31</date_best_before>
-    <untappd_id>7615653</untappd_id>
-  </item>
-  <item>
     <id>6701991</id>
     <ecommerce_id>881382296</ecommerce_id>
     <title>Timeless Treasures (Cellar Series) (collab Frontaal)</title>
@@ -151,23 +117,6 @@
     <brewery_country>Norway</brewery_country>
     <date_best_before>2036-04-12</date_best_before>
     <untappd_id>6760057</untappd_id>
-  </item>
-  <item>
-    <id>6819283</id>
-    <ecommerce_id>881336642</ecommerce_id>
-    <title>Homes</title>
-    <url>https://hopincraftbier.be/products/elmeleven-homes</url>
-    <brewery_name>Elmeleven</brewery_name>
-    <price>8.71</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/881336642/6496174024.png</image>
-    <beer_description>Double Vanilla Imperial Stout!</beer_description>
-    <beer_style>Stout - Imperial / Double</beer_style>
-    <beer_abv>11.5%</beer_abv>
-    <beer_volume>330 ml</beer_volume>
-    <beer_package>bottle</beer_package>
-    <brewery_country>Sweden</brewery_country>
-    <date_best_before>2028-09-01</date_best_before>
-    <untappd_id>6819283</untappd_id>
   </item>
   <item>
     <id>7671090</id>
@@ -10259,7 +10208,7 @@
     <brewery_name>Badlands Brewing Company</brewery_name>
     <price>8.68</price>
     <regular_price>11.58</regular_price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/5330948949.png</image>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/793373326/5330948949.png</image>
     <beer_description>Our annual triple IPA where we push the hopping rates to their illogical extreme. The goal of this beer is to implement everything we’ve learned through our Dora and monthly DIPA series’. Each one is a different experiment that pushes our hoppy beer into distinctly different directions, always with the intent of making a more densely layered, and intense hop experience while still remaining soft, and endlessly drinkable. Stagnation, complacency and comfort are the enemy of progress and innovation. This is the culmination of everything we’ve learned over the past year about hoppy beer. Evolve, or die. Hopped with Citra, Mosaic, Motueka and Galaxy, this is a deeply hop saturated beer that is as undeniably cost prohibitive as it is delectably drinkable. We taste intense notes of pineapple, mango, tangerine, mojito lime, peach and tropical fruit. The hopping rate of this beer is approximately 26lbs/bbl (101g/L). Fun fact: there’s about $2.91 of hops in every can!!!</beer_description>
     <beer_style>IPA - Triple</beer_style>
     <beer_abv>10%</beer_abv>
@@ -10893,6 +10842,6 @@
     <date_canned>2025-03-03</date_canned>
     <untappd_id>6180169</untappd_id>
   </item>
-  <timestamp>1797241516</timestamp>
-  <gen_date>14/12/14 10:45:05</gen_date>
+  <timestamp>1797245118</timestamp>
+  <gen_date>14/12/14 11:45:05</gen_date>
 </feed>
