@@ -1,4 +1,4 @@
-/* HopInCraftbier custom css v4.68 */
+/* HopInCraftbier custom css v4.69 */
 /** start homepage **/
 body {
     margin: auto;
@@ -72,7 +72,11 @@ a.ins-control--outline div.ins-control__button {
         margin: 20px 7% 10px 7%;
         min-width: 86%;
         max-width: 86%;
-        padding: 0;
+        border-image: linear-gradient(to bottom, #009879, #c6d763, #009879) 1 100%;
+        padding: 0 0 0 10px;
+        border-right: 0;
+        border-left: 2px;
+        border-style: solid;
         div.section__content {
             width: 100%;
         }
@@ -196,7 +200,11 @@ div.ins-tile__product-image div.ins-tile__product-label {
         margin: 20px 7% 10px 7%;
         min-width: 86%;
         max-width: 86%;
-        padding: 0;
+        border-image: linear-gradient(to bottom, #009879, #c6d763, #009879) 1 100%;
+        padding: 0 0 0 10px;
+        border-right: 0;
+        border-left: 2px;
+        border-style: solid;
         div.section__content {
             width: 100%;
         }
@@ -623,7 +631,11 @@ footer.ins-tile--footer .section__content {
         margin: 20px 7% 10px 7%;
         min-width: 86%;
         max-width: 86%;
-        padding: 0;
+        border-image: linear-gradient(to bottom, #009879, #c6d763, #009879) 1 100%;
+        padding: 0 0 0 10px;
+        border-right: 0;
+        border-left: 2px;
+        border-style: solid;
         div.ins-tile__image {
             border-radius: 8px;
             box-shadow: 0 0 1rem rgba(0, 0, 0, 0.5);
@@ -758,6 +770,11 @@ div.ins-tile__copyright.ins-tile__format p:last-child:before {
         grid-template-columns: 33% 67%;
         width: 86%;
         margin: 40px 7%;
+        border-image: linear-gradient(to bottom, #009879, #c6d763, #009879) 1 100%;
+        padding: 0 0 0 10px;
+        border-right: 0;
+        border-left: 2px;
+        border-style: solid;
     }
 
     .box {
