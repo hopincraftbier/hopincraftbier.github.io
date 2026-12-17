@@ -878,22 +878,6 @@
     <bundle_skus>6653102,6623327,6638463</bundle_skus>
   </item>
   <item>
-    <id>7616881</id>
-    <ecommerce_id>877499633</ecommerce_id>
-    <title>Ekstra God Jul (2026)</title>
-    <url>https://hopincraftbier.be/products/nogne-o-ekstra-god-jul-2026</url>
-    <brewery_name>Nøgne Ø</brewery_name>
-    <price>8.91</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/877499633/6403810991.png</image>
-    <beer_description>Nøgne Ø Ekstra God Jul is an ale within the broad style Belgian Strong Ale. It offers notes of coffee, brown sugar, almonds and dried fruit.</beer_description>
-    <beer_style>Belgian Strong Dark Ale</beer_style>
-    <beer_abv>15.5%</beer_abv>
-    <beer_volume>500 ml</beer_volume>
-    <beer_package>bottle</beer_package>
-    <brewery_country>Norway</brewery_country>
-    <untappd_id>7616881</untappd_id>
-  </item>
-  <item>
     <id>9000000077</id>
     <ecommerce_id>877458029</ecommerce_id>
     <title>Ziemia Obiecana - Quintet #1</title>
@@ -985,26 +969,6 @@
     <beer_package>bottle</beer_package>
     <brewery_country>Spain</brewery_country>
     <untappd_id>7694273</untappd_id>
-  </item>
-  <item>
-    <id>9000000068</id>
-    <ecommerce_id>876957972</ecommerce_id>
-    <title>Fauve - Quartet #1</title>
-    <url>https://hopincraftbier.be/products/fauve-quartet-1</url>
-    <brewery_name>Fauve</brewery_name>
-    <price>20.62</price>
-    <regular_price>29.45</regular_price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/876957972/6397077134.png</image>
-    <beer_description>The Fauve - Quartet #1 contains: - Hommage aux Cent PontsIPA - Imperial / Double New England / Hazy | 7,5% | 440 ml - Quelque Chose Qui Danse En ToiIPA - Imperial / Double | 7,7% | 440 ml - L'Éveil Des GéantsIPA - Imperial / Double | 8% | 440 ml - Où Chante Une RivièreStout - Imperial / Double Pastry | 12% | 330 ml</beer_description>
-    <beer_style>Stout - IPA</beer_style>
-    <beer_abv>7 - 12%</beer_abv>
-    <beer_volume>Mix</beer_volume>
-    <beer_package>can</beer_package>
-    <brewery_country>France</brewery_country>
-    <date_best_before>2026-11-17</date_best_before>
-    <beer_package_count>4</beer_package_count>
-    <beer_bundle>1</beer_bundle>
-    <bundle_skus>6622277,6622304,6591597,6596594</bundle_skus>
   </item>
   <item>
     <id>9000000067</id>
@@ -1491,27 +1455,6 @@
     <brewery_country>Latvia</brewery_country>
     <date_best_before>2027-11-30</date_best_before>
     <untappd_id>7672613</untappd_id>
-  </item>
-  <item>
-    <id>9000000054</id>
-    <ecommerce_id>871517518</ecommerce_id>
-    <title>Belgian Beer Pack</title>
-    <url>https://hopincraftbier.be/products/placeholder-voor-productnaam-871517518</url>
-    <brewery_name>Galea Craft Beers, Dok Brewing Companу, Kuhul Brewing Co., Norm Brewing</brewery_name>
-    <price>17.97</price>
-    <regular_price>19.97</regular_price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/871517518/6324527208.png</image>
-    <beer_description>The null contains: - Kuhul - FalakIPA - New England / Hazy | 6,6% | 330 ml - Dok Brewing Companу - We Hebben Op Wat Knopjes GeduwdIPA - Imperial / Double | 7,1% | 330 ml - Norm - DualityIPA - Imperial / Double New England / Hazy | 8% | 440 ml - Galea - The Mind of Annapurna Bourbon Barrel AgedStout - Imperial / Double Milk | 12,5% | 330 ml</beer_description>
-    <beer_style>Stout - IPA</beer_style>
-    <beer_abv>6 - 12%</beer_abv>
-    <beer_volume>Mix</beer_volume>
-    <beer_package>mix</beer_package>
-    <brewery_country>Belgium</brewery_country>
-    <date_best_before>2027-05-24</date_best_before>
-    <date_canned>2025-01-25</date_canned>
-    <beer_package_count>4</beer_package_count>
-    <beer_bundle>1</beer_bundle>
-    <bundle_skus>6414860,6757124,6856227,6164819</bundle_skus>
   </item>
   <item>
     <id>7614885</id>
@@ -2977,22 +2920,6 @@
     <date_best_before>2027-02-07</date_best_before>
     <date_canned>2026-08-07</date_canned>
     <untappd_id>6820587</untappd_id>
-  </item>
-  <item>
-    <id>6844956</id>
-    <ecommerce_id>862582237</ecommerce_id>
-    <title>8th Anniversary</title>
-    <url>https://hopincraftbier.be/products/funky-fluid-8th-anniversary</url>
-    <brewery_name>Funky Fluid</brewery_name>
-    <price>20.99</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/862582237/6218687002.png</image>
-    <beer_description>Time for our anniversary beer! We carefully selected the finest bourbon and cognac barrels filled with Imperial Stouts and Barley Wines, then blended them together and infused the result with generous amounts of coconut, cacao nibs, pecans, maple syrup, and vanilla. 36blg</beer_description>
-    <beer_style>Strong Ale - Other</beer_style>
-    <beer_abv>15%</beer_abv>
-    <beer_volume>375 ml</beer_volume>
-    <beer_package>bottle</beer_package>
-    <brewery_country>Poland</brewery_country>
-    <untappd_id>6844956</untappd_id>
   </item>
   <item>
     <id>6843925</id>
@@ -5627,25 +5554,6 @@
     <brewery_country>Canada</brewery_country>
     <date_canned>06/2026</date_canned>
     <untappd_id>6755351</untappd_id>
-  </item>
-  <item>
-    <id>6725271</id>
-    <ecommerce_id>840369781</ecommerce_id>
-    <title>Juice</title>
-    <url>https://hopincraftbier.be/products/soma-beer-juice</url>
-    <brewery_name>SOMA Beer</brewery_name>
-    <price>3.58</price>
-    <regular_price>7.16</regular_price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/840369781/5810037284.png</image>
-    <beer_description>Rakau, Citra &amp; Idaho 7</beer_description>
-    <beer_style>IPA - New England / Hazy</beer_style>
-    <beer_abv>6%</beer_abv>
-    <beer_volume>440 ml</beer_volume>
-    <beer_package>can</beer_package>
-    <brewery_country>Spain</brewery_country>
-    <date_best_before>2026-11-25</date_best_before>
-    <date_canned>2026-05-25</date_canned>
-    <untappd_id>6725271</untappd_id>
   </item>
   <item>
     <id>6756041</id>
@@ -9460,24 +9368,6 @@
     <bundle_skus>6489634,6489573,6569053,6569059</bundle_skus>
   </item>
   <item>
-    <id>6489573</id>
-    <ecommerce_id>811857028</ecommerce_id>
-    <title>IUPAC (collab GROSS)</title>
-    <url>https://hopincraftbier.be/products/prizm-iupac</url>
-    <brewery_name>Prizm Brewing Co.</brewery_name>
-    <price>3.34</price>
-    <regular_price>6.68</regular_price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/811857028/5551432759.png</image>
-    <beer_description>With this NEIPA we wanted to go beyond the dank side of our favorite hops so we called our friends from Gross in Spain and together we made a super terpene charged NEIPA full of weedy flavours. NO THC ;)</beer_description>
-    <beer_style>IPA - New England / Hazy</beer_style>
-    <beer_abv>6%</beer_abv>
-    <beer_volume>440 ml</beer_volume>
-    <beer_package>can</beer_package>
-    <brewery_country>France</brewery_country>
-    <date_best_before>12/2026</date_best_before>
-    <untappd_id>6489573</untappd_id>
-  </item>
-  <item>
     <id>6457990</id>
     <ecommerce_id>811857027</ecommerce_id>
     <title>Peadair</title>
@@ -9872,23 +9762,6 @@
     <beer_package>bottle</beer_package>
     <brewery_country>United States</brewery_country>
     <untappd_id>6250105</untappd_id>
-  </item>
-  <item>
-    <id>6516548</id>
-    <ecommerce_id>801936315</ecommerce_id>
-    <title>Gasping Dust</title>
-    <url>https://hopincraftbier.be/products/autodidact-beer-gasping-dust</url>
-    <brewery_name>Autodidact Beer</brewery_name>
-    <price>5.12</price>
-    <regular_price>10.25</regular_price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/5447266765.png</image>
-    <beer_description>A bed of white wheat and oats lay a lush foundation for two of our favorite hops to coalesce and intensify. Motueka and Nelson deliver waves of lime zest, tropical fruit mélange, and ambrosial orange sorbet.</beer_description>
-    <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
-    <beer_abv>8.5%</beer_abv>
-    <beer_volume>473 ml</beer_volume>
-    <beer_package>can</beer_package>
-    <brewery_country>United States</brewery_country>
-    <untappd_id>6516548</untappd_id>
   </item>
   <item>
     <id>6501889</id>
@@ -10923,6 +10796,6 @@
     <date_canned>2025-03-03</date_canned>
     <untappd_id>6180169</untappd_id>
   </item>
-  <timestamp>1797335769</timestamp>
-  <gen_date>15/12/15 12:55:56</gen_date>
+  <timestamp>1797495316</timestamp>
+  <gen_date>17/12/17 09:15:05</gen_date>
 </feed>
