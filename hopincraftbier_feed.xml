@@ -1390,23 +1390,6 @@
     <bundle_skus>6743791,6743787</bundle_skus>
   </item>
   <item>
-    <id>7672621</id>
-    <ecommerce_id>871545630</ecommerce_id>
-    <title>9 Year Anniversary 20-Month Bourbon Barrel Aged Vanilla X Coffee Imperial Stout</title>
-    <url>https://hopincraftbier.be/products/arpus-9-year-anniversary-20-month-bourbon-barrel-aged-vanilla-x-coffee-imperial-stout</url>
-    <brewery_name>Ārpus Brewing Co.</brewery_name>
-    <price>10.1</price>
-    <regular_price>10.10</regular_price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/871545630/6411991378.png</image>
-    <beer_style>Stout - Imperial / Double</beer_style>
-    <beer_abv>13.5%</beer_abv>
-    <beer_volume>440 ml</beer_volume>
-    <beer_package>can</beer_package>
-    <brewery_country>Latvia</brewery_country>
-    <date_best_before>2027-11-30</date_best_before>
-    <untappd_id>7672621</untappd_id>
-  </item>
-  <item>
     <id>7672619</id>
     <ecommerce_id>871565288</ecommerce_id>
     <title>9 Year Anniversary 12-Month Cognac Barrel Aged Imperial Stout</title>
@@ -10325,23 +10308,6 @@
     <untappd_id>6320572</untappd_id>
   </item>
   <item>
-    <id>6415833</id>
-    <ecommerce_id>784594126</ecommerce_id>
-    <title>D-Tonacja 9th Edition</title>
-    <url>https://hopincraftbier.be/products/nepo-d-tonacja-9th-edition</url>
-    <brewery_name>Nepo Brewing</brewery_name>
-    <price>7.45</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/5242208267.webp</image>
-    <beer_description>9th edition of their cyclical, annual beer. A strong Imperial Stout with deep and intense aromas of dark chocolate, coffee and roasted malt which creates a truly decadent taste experience.</beer_description>
-    <beer_style>Stout - Imperial / Double</beer_style>
-    <beer_abv>12.5%</beer_abv>
-    <beer_volume>500 ml</beer_volume>
-    <beer_package>can</beer_package>
-    <brewery_country>Poland</brewery_country>
-    <date_best_before>2027-06-04</date_best_before>
-    <untappd_id>6415833</untappd_id>
-  </item>
-  <item>
     <id>6416326</id>
     <ecommerce_id>784467356</ecommerce_id>
     <title>Space Rocket</title>
@@ -10796,6 +10762,6 @@
     <date_canned>2025-03-03</date_canned>
     <untappd_id>6180169</untappd_id>
   </item>
-  <timestamp>1797527719</timestamp>
-  <gen_date>17/12/17 18:15:06</gen_date>
+  <timestamp>1797535819</timestamp>
+  <gen_date>17/12/17 20:30:06</gen_date>
 </feed>
