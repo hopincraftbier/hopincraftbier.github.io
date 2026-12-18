@@ -19,6 +19,7 @@
     <beer_volume>375 ml</beer_volume>
     <beer_package>bottle</beer_package>
     <brewery_country>Norway</brewery_country>
+    <date_best_before>01/2036</date_best_before>
     <untappd_id>7176292</untappd_id>
   </item>
   <item>
@@ -230,6 +231,7 @@
     <beer_volume>330 ml</beer_volume>
     <beer_package>bottle</beer_package>
     <brewery_country>The Netherlands</brewery_country>
+    <date_best_before>11/2031</date_best_before>
     <untappd_id>7703304</untappd_id>
   </item>
   <item>
@@ -352,7 +354,25 @@
     <beer_volume>440 ml</beer_volume>
     <beer_package>can</beer_package>
     <brewery_country>The Netherlands</brewery_country>
+    <date_best_before>11/2027</date_best_before>
     <untappd_id>7707878</untappd_id>
+  </item>
+  <item>
+    <id>7722671</id>
+    <ecommerce_id>879334964</ecommerce_id>
+    <title>Exit North</title>
+    <url>https://hopincraftbier.be/products/van-moll-exit-north</url>
+    <brewery_name>Van Moll</brewery_name>
+    <price>9.73</price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/879334964/6440204968.png</image>
+    <beer_description>VAN MOLL BREWER'S RESERVE #3 Royal Brackla, Dailuaine, Balblair and Strathmill whisky barrel-aged Quadrupel</beer_description>
+    <beer_style>Belgian Quadrupel</beer_style>
+    <beer_abv>10.5%</beer_abv>
+    <beer_volume>330 ml</beer_volume>
+    <beer_package>bottle</beer_package>
+    <brewery_country>The Netherlands</brewery_country>
+    <date_canned>11/2026</date_canned>
+    <untappd_id>7722671</untappd_id>
   </item>
   <item>
     <id>7697298</id>
@@ -10762,6 +10782,6 @@
     <date_canned>2025-03-03</date_canned>
     <untappd_id>6180169</untappd_id>
   </item>
-  <timestamp>1797535819</timestamp>
-  <gen_date>17/12/17 20:30:06</gen_date>
+  <timestamp>1797592409</timestamp>
+  <gen_date>18/12/18 12:13:13</gen_date>
 </feed>
