@@ -120,6 +120,7 @@
     <beer_abv>6.5%</beer_abv>
     <beer_volume>440 ml</beer_volume>
     <beer_package>can</beer_package>
+    <brewery_country>Spain</brewery_country>
     <date_best_before>10/2027</date_best_before>
     <date_canned>10/2026</date_canned>
     <untappd_id>7614539</untappd_id>
@@ -137,6 +138,7 @@
     <beer_abv>10%</beer_abv>
     <beer_volume>440 ml</beer_volume>
     <beer_package>can</beer_package>
+    <brewery_country>Spain</brewery_country>
     <date_best_before>10/2027</date_best_before>
     <date_canned>10/2026</date_canned>
     <untappd_id>6960071</untappd_id>
@@ -154,6 +156,7 @@
     <beer_abv>6.5%</beer_abv>
     <beer_volume>440 ml</beer_volume>
     <beer_package>can</beer_package>
+    <brewery_country>Spain</brewery_country>
     <untappd_id>7660583</untappd_id>
   </item>
   <item>
@@ -10756,6 +10759,6 @@
     <date_canned>2025-03-03</date_canned>
     <untappd_id>6180169</untappd_id>
   </item>
-  <timestamp>1797597019</timestamp>
-  <gen_date>18/12/18 13:30:06</gen_date>
+  <timestamp>1797666320</timestamp>
+  <gen_date>19/12/19 08:45:06</gen_date>
 </feed>
