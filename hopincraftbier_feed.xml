@@ -157,6 +157,8 @@
     <beer_volume>440 ml</beer_volume>
     <beer_package>can</beer_package>
     <brewery_country>Spain</brewery_country>
+    <date_best_before>11/2027</date_best_before>
+    <date_canned>10/2026</date_canned>
     <untappd_id>7660583</untappd_id>
   </item>
   <item>
@@ -3340,6 +3342,7 @@
     <beer_volume>473 ml</beer_volume>
     <beer_package>can</beer_package>
     <brewery_country>Brazil</brewery_country>
+    <date_best_before>2027-09-20</date_best_before>
     <untappd_id>7611007</untappd_id>
   </item>
   <item>
@@ -3357,6 +3360,7 @@
     <beer_volume>473 ml</beer_volume>
     <beer_package>can</beer_package>
     <brewery_country>Brazil</brewery_country>
+    <date_best_before>2027-09-20</date_best_before>
     <untappd_id>6897646</untappd_id>
   </item>
   <item>
@@ -3720,6 +3724,7 @@
     <beer_volume>473 ml</beer_volume>
     <beer_package>can</beer_package>
     <brewery_country>Brazil</brewery_country>
+    <date_canned>09//2026</date_canned>
     <untappd_id>6864459</untappd_id>
   </item>
   <item>
@@ -3782,6 +3787,7 @@
     <beer_volume>473 ml</beer_volume>
     <beer_package>can</beer_package>
     <brewery_country>Brazil</brewery_country>
+    <date_best_before>12/2027</date_best_before>
     <untappd_id>6676518</untappd_id>
   </item>
   <item>
@@ -3798,6 +3804,7 @@
     <beer_volume>473 ml</beer_volume>
     <beer_package>can</beer_package>
     <brewery_country>Brazil</brewery_country>
+    <date_canned>09/2026</date_canned>
     <untappd_id>6820065</untappd_id>
   </item>
   <item>
@@ -3814,6 +3821,7 @@
     <beer_volume>350 ml</beer_volume>
     <beer_package>can</beer_package>
     <brewery_country>Brazil</brewery_country>
+    <date_canned>08/2026</date_canned>
     <untappd_id>2908960</untappd_id>
   </item>
   <item>
@@ -10759,6 +10767,6 @@
     <date_canned>2025-03-03</date_canned>
     <untappd_id>6180169</untappd_id>
   </item>
-  <timestamp>1797666320</timestamp>
-  <gen_date>19/12/19 08:45:06</gen_date>
+  <timestamp>1797758119</timestamp>
+  <gen_date>20/12/20 10:15:05</gen_date>
 </feed>
