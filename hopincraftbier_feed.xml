@@ -105,6 +105,7 @@
     <beer_volume>330 ml</beer_volume>
     <beer_package>bottle</beer_package>
     <brewery_country>Spain</brewery_country>
+    <date_best_before>11/2032</date_best_before>
     <untappd_id>7636041</untappd_id>
   </item>
   <item>
@@ -968,6 +969,7 @@
     <beer_volume>330 ml</beer_volume>
     <beer_package>bottle</beer_package>
     <brewery_country>Spain</brewery_country>
+    <date_best_before>12/2032</date_best_before>
     <untappd_id>7694274</untappd_id>
   </item>
   <item>
@@ -984,6 +986,7 @@
     <beer_volume>330 ml</beer_volume>
     <beer_package>bottle</beer_package>
     <brewery_country>Spain</brewery_country>
+    <date_best_before>12/2032</date_best_before>
     <untappd_id>7694273</untappd_id>
   </item>
   <item>
@@ -1486,6 +1489,7 @@
     <beer_volume>500 ml</beer_volume>
     <beer_package>bottle</beer_package>
     <brewery_country>United States</brewery_country>
+    <date_canned>03/2024</date_canned>
     <untappd_id>5737771</untappd_id>
   </item>
   <item>
@@ -10793,6 +10797,6 @@
     <date_canned>2025-03-03</date_canned>
     <untappd_id>6180169</untappd_id>
   </item>
-  <timestamp>1797759919</timestamp>
-  <gen_date>20/12/20 10:45:05</gen_date>
+  <timestamp>1797760819</timestamp>
+  <gen_date>20/12/20 11:00:05</gen_date>
 </feed>
