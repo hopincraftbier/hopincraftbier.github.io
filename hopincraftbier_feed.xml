@@ -1506,6 +1506,7 @@
     <beer_abv>8.5%</beer_abv>
     <beer_volume>473 ml</beer_volume>
     <beer_package>can</beer_package>
+    <brewery_country>United States</brewery_country>
     <untappd_id>7200115</untappd_id>
   </item>
   <item>
@@ -10797,6 +10798,6 @@
     <date_canned>2025-03-03</date_canned>
     <untappd_id>6180169</untappd_id>
   </item>
-  <timestamp>1797760819</timestamp>
-  <gen_date>20/12/20 11:00:05</gen_date>
+  <timestamp>1797761719</timestamp>
+  <gen_date>20/12/20 11:15:05</gen_date>
 </feed>
