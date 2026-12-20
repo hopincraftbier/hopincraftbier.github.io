@@ -1637,6 +1637,7 @@
     <beer_volume>355 ml</beer_volume>
     <beer_package>can</beer_package>
     <brewery_country>United States</brewery_country>
+    <date_canned>2026-10-20</date_canned>
     <untappd_id>7649288</untappd_id>
   </item>
   <item>
@@ -1653,6 +1654,7 @@
     <beer_volume>473 ml</beer_volume>
     <beer_package>can</beer_package>
     <brewery_country>United States</brewery_country>
+    <date_canned>2026-10-23</date_canned>
     <untappd_id>3532236</untappd_id>
   </item>
   <item>
@@ -2079,6 +2081,7 @@
     <beer_volume>473 ml</beer_volume>
     <beer_package>can</beer_package>
     <brewery_country>United States</brewery_country>
+    <date_canned>2026-10-06</date_canned>
     <untappd_id>6920666</untappd_id>
   </item>
   <item>
@@ -2095,6 +2098,7 @@
     <beer_volume>473 ml</beer_volume>
     <beer_package>can</beer_package>
     <brewery_country>Canada</brewery_country>
+    <date_canned>2026-10-21</date_canned>
     <untappd_id>6490154</untappd_id>
   </item>
   <item>
@@ -2207,6 +2211,7 @@
     <beer_volume>473 ml</beer_volume>
     <beer_package>can</beer_package>
     <brewery_country>Canada</brewery_country>
+    <date_canned>2026-10-21</date_canned>
     <untappd_id>7628661</untappd_id>
   </item>
   <item>
@@ -2223,6 +2228,7 @@
     <beer_volume>473 ml</beer_volume>
     <beer_package>can</beer_package>
     <brewery_country>Canada</brewery_country>
+    <date_canned>2026-10-20</date_canned>
     <untappd_id>7615265</untappd_id>
   </item>
   <item>
@@ -2537,6 +2543,7 @@
     <beer_volume>355 ml</beer_volume>
     <beer_package>can</beer_package>
     <brewery_country>United States</brewery_country>
+    <date_canned>2026-10-23</date_canned>
     <untappd_id>6710362</untappd_id>
   </item>
   <item>
@@ -3740,6 +3747,7 @@
     <beer_volume>473 ml</beer_volume>
     <beer_package>can</beer_package>
     <brewery_country>Brazil</brewery_country>
+    <date_best_before>07/2027</date_best_before>
     <untappd_id>6861424</untappd_id>
   </item>
   <item>
@@ -3755,6 +3763,7 @@
     <beer_volume>473 ml</beer_volume>
     <beer_package>can</beer_package>
     <brewery_country>Brazil</brewery_country>
+    <date_best_before>07/2027</date_best_before>
     <untappd_id>6861428</untappd_id>
   </item>
   <item>
@@ -3771,6 +3780,7 @@
     <beer_volume>473 ml</beer_volume>
     <beer_package>can</beer_package>
     <brewery_country>Brazil</brewery_country>
+    <date_best_before>2027-06-20</date_best_before>
     <untappd_id>6731254</untappd_id>
   </item>
   <item>
@@ -4482,6 +4492,7 @@
     <beer_volume>473 ml</beer_volume>
     <beer_package>can</beer_package>
     <brewery_country>Brazil</brewery_country>
+    <date_canned>2026-09-08</date_canned>
     <untappd_id>6727259</untappd_id>
   </item>
   <item>
@@ -4498,6 +4509,7 @@
     <beer_volume>473 ml</beer_volume>
     <beer_package>can</beer_package>
     <brewery_country>Brazil</brewery_country>
+    <date_canned>2026-09-08</date_canned>
     <untappd_id>6830095</untappd_id>
   </item>
   <item>
@@ -10767,6 +10779,6 @@
     <date_canned>2025-03-03</date_canned>
     <untappd_id>6180169</untappd_id>
   </item>
-  <timestamp>1797758119</timestamp>
-  <gen_date>20/12/20 10:15:05</gen_date>
+  <timestamp>1797759020</timestamp>
+  <gen_date>20/12/20 10:30:06</gen_date>
 </feed>
