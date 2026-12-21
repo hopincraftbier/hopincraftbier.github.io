@@ -5,6 +5,205 @@
   <link>https://hopincraftbier.be</link>
   <description>Hop In Craftbier Products feed</description>
   <item>
+    <id>9000000109</id>
+    <ecommerce_id>884334295</ecommerce_id>
+    <title>Tuletorn Brewing - Sour Pair</title>
+    <url>https://hopincraftbier.be/products/tuletorn-brewing-sour-pair</url>
+    <brewery_name>Tuletorn Brewing</brewery_name>
+    <price>14.6</price>
+    <regular_price>15.37</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/884334295/6556536270.png</image>
+    <beer_description>The Tuletorn Brewing - Pair contains: - Tuletorn - Memme MusiSour - Smoothie / Pastry | 5,3% | 440 ml - Tuletorn - Cuckoo SunshineSour - Smoothie / Pastry | 5,5% | 440 ml</beer_description>
+    <beer_style>Sour</beer_style>
+    <beer_abv>5%</beer_abv>
+    <beer_volume>2x440 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Estonia</brewery_country>
+    <date_best_before>2027-03-19</date_best_before>
+    <beer_package_count>2</beer_package_count>
+    <beer_bundle>1</beer_bundle>
+    <bundle_skus>6615715,6615705</bundle_skus>
+  </item>
+  <item>
+    <id>9000000108</id>
+    <ecommerce_id>884334544</ecommerce_id>
+    <title>Tuletorn Brewing - Stout Pair</title>
+    <url>https://hopincraftbier.be/products/tuletorn-brewing-stout-pair</url>
+    <brewery_name>Tuletorn Brewing</brewery_name>
+    <price>14.92</price>
+    <regular_price>15.7</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/884334544/6556535773.png</image>
+    <beer_description>The Tuletorn Brewing - Stout Pair contains: - Tuletorn - Give the People What They Really WantStout - Imperial / Double Pastry | 10% | 440 ml - Tuletorn - TORTAStout - Other | 10,5% | 440 ml</beer_description>
+    <beer_style>Stout</beer_style>
+    <beer_abv>10%</beer_abv>
+    <beer_volume>2x440 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Estonia</brewery_country>
+    <date_best_before>2028-03-18</date_best_before>
+    <beer_package_count>2</beer_package_count>
+    <beer_bundle>1</beer_bundle>
+    <bundle_skus>6637252,6599719</bundle_skus>
+  </item>
+  <item>
+    <id>9000000107</id>
+    <ecommerce_id>884334543</ecommerce_id>
+    <title>Norm Brewing - Quartet</title>
+    <url>https://hopincraftbier.be/products/norm-brewing-quartet</url>
+    <brewery_name>Norm Brewing</brewery_name>
+    <price>21.87</price>
+    <regular_price>23.02</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/884334543/6556543131.png</image>
+    <beer_description>The Norm Brewing - Quartet contains: - Norm - RecurringIPA - New England / Hazy | 6,8% | 440 ml - Norm - Inner SunIPA - New England / Hazy | 6,8% | 440 ml - Norm - DualityIPA - Imperial / Double New England / Hazy | 8% | 440 ml - Norm - LOOPEDIPA - Imperial / Double New England / Hazy | 8% | 440 ml</beer_description>
+    <beer_style>IPA</beer_style>
+    <beer_abv>6 - 8%</beer_abv>
+    <beer_volume>4x440 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Belgium</brewery_country>
+    <date_best_before>2027-05-21</date_best_before>
+    <beer_package_count>4</beer_package_count>
+    <beer_bundle>1</beer_bundle>
+    <bundle_skus>7218609,6856231,6856227,7218603</bundle_skus>
+  </item>
+  <item>
+    <id>9000000106</id>
+    <ecommerce_id>884334294</ecommerce_id>
+    <title>Trillium Brewing Company - Pair</title>
+    <url>https://hopincraftbier.be/products/trillium-brewing-company-pair</url>
+    <brewery_name>Trillium Brewing Company</brewery_name>
+    <price>19.31</price>
+    <regular_price>20.33</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/884334294/6556556586.png</image>
+    <beer_description>The Trillium Brewing Company - Pair contains: - Trillium - Congress StreetIPA - New England / Hazy | 7,2% | 473 ml - Trillium - Big BirdIPA - Imperial / Double New England / Hazy | 8,5% | 473 ml</beer_description>
+    <beer_style>IPA</beer_style>
+    <beer_abv>7 - 8%</beer_abv>
+    <beer_volume>2x473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>United States</brewery_country>
+    <beer_package_count>2</beer_package_count>
+    <beer_bundle>1</beer_bundle>
+    <bundle_skus>467174,2168144</bundle_skus>
+  </item>
+  <item>
+    <id>9000000105</id>
+    <ecommerce_id>884334293</ecommerce_id>
+    <title>RYGR Brygghús - Pair</title>
+    <url>https://hopincraftbier.be/products/rygr-brygghus-pair</url>
+    <brewery_name>RYGR Brygghús</brewery_name>
+    <price>31.88</price>
+    <regular_price>33.56</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/884334293/6556556580.png</image>
+    <beer_description>The RYGR Brygghús - Pair contains: - Valhall Hiernagla Whisky CaskBarleywine - American | 16% | 330 ml - Valhall Hiernagla Peated Whisky CaskBarleywine - American | 16% | 330 ml</beer_description>
+    <beer_style>Barleywine</beer_style>
+    <beer_abv>16%</beer_abv>
+    <beer_volume>2x330 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Norway</brewery_country>
+    <date_best_before>2035-12-02</date_best_before>
+    <beer_package_count>2</beer_package_count>
+    <beer_bundle>1</beer_bundle>
+    <bundle_skus>6515342,6515346</bundle_skus>
+  </item>
+  <item>
+    <id>9000000104</id>
+    <ecommerce_id>884334542</ecommerce_id>
+    <title>BreWskey - Triplet</title>
+    <url>https://hopincraftbier.be/products/brewskey-triplet</url>
+    <brewery_name>BreWskey</brewery_name>
+    <price>29.71</price>
+    <regular_price>31.27</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/884334542/6556571012.png</image>
+    <beer_description>The BreWskey - Triplet contains: - EL LUPULOIPA - New England / Hazy | 7,2% | 473 ml - ÉMERGENCEIPA - Triple | 10% | 473 ml - AMPLINOVAIPA - Quadruple | 11,9% | 473 ml</beer_description>
+    <beer_style>IPA</beer_style>
+    <beer_abv>7 - 11%</beer_abv>
+    <beer_volume>3x473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Canada</brewery_country>
+    <date_canned>2026-02-13</date_canned>
+    <beer_package_count>3</beer_package_count>
+    <beer_bundle>1</beer_bundle>
+    <bundle_skus>6600096,6605916,6611133</bundle_skus>
+  </item>
+  <item>
+    <id>9000000103</id>
+    <ecommerce_id>884311852</ecommerce_id>
+    <title>Siren Craft Brew - Triplet</title>
+    <url>https://hopincraftbier.be/products/siren-craft-brew-triplet</url>
+    <brewery_name>Siren Craft Brew</brewery_name>
+    <price>23.61</price>
+    <regular_price>24.85</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/884311852/6556542210.png</image>
+    <beer_description>The Siren Craft Brew - Triplet contains: - CinderStout - Imperial / Double | 8,4% | 330 ml - ChasmStout - Imperial / Double | 9% | 330 ml - CrucibleStout - Imperial / Double | 10% | 330 ml</beer_description>
+    <beer_style>Stout</beer_style>
+    <beer_abv>8 - 10%</beer_abv>
+    <beer_volume>3x330 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>England</brewery_country>
+    <date_best_before>2027-11-02</date_best_before>
+    <beer_package_count>3</beer_package_count>
+    <beer_bundle>1</beer_bundle>
+    <bundle_skus>7669486,7669494,7669489</bundle_skus>
+  </item>
+  <item>
+    <id>9000000102</id>
+    <ecommerce_id>884334539</ecommerce_id>
+    <title>Maktoob Brewing - Quartet</title>
+    <url>https://hopincraftbier.be/products/maktoob-brewing-quartet</url>
+    <brewery_name>Maktoob Brewing</brewery_name>
+    <price>28.02</price>
+    <regular_price>29.49</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/884334539/6556571005.png</image>
+    <beer_description>The Maktoob Brewing - Quartet contains: - Maktoob - Good Morning Pineapple (Looking Very Good, Very Nice)Sour - Smoothie / Pastry | 6% | 500 ml - Maktoob - A Day at the BeachIPA - Imperial / Double New England / Hazy | 8% | 440 ml - Maktoob - Blind DateIPA - Imperial / Double New England / Hazy | 8% | 440 ml - Maktoob - Double Happiness (V8) Water PigIPA - Imperial / Double New England / Hazy | 8,2% | 440 ml</beer_description>
+    <beer_style>IPA - Sour</beer_style>
+    <beer_abv>6 - 8%</beer_abv>
+    <beer_volume>Mix</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Romania</brewery_country>
+    <date_best_before>2027-03-30</date_best_before>
+    <beer_package_count>4</beer_package_count>
+    <beer_bundle>1</beer_bundle>
+    <bundle_skus>6611811,6727261,6727077,6744275</bundle_skus>
+  </item>
+  <item>
+    <id>9000000101</id>
+    <ecommerce_id>884311846</ecommerce_id>
+    <title>Mogwaï Beer Company - Triplet</title>
+    <url>https://hopincraftbier.be/products/mogwai-beer-company-triplet</url>
+    <brewery_name>Mogwaï Beer Company</brewery_name>
+    <price>17.45</price>
+    <regular_price>19.39</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/884311846/6556497677.png</image>
+    <beer_description>The Mogwaï Beer Company - Triplet contains: - Mogwaï - Yes But Not TodayIPA - New England / Hazy | 6% | 440 ml - Mogwaï - Pretty Stable ChaosIPA - Brown | 7,3% | 440 ml - Mogwaï - Sauce Du Chef Series - Pinch of TabascoIPA - Imperial / Double New England / Hazy | 8,7% | 440 ml</beer_description>
+    <beer_style>IPA</beer_style>
+    <beer_abv>6 - 8%</beer_abv>
+    <beer_volume>3x440 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>France</brewery_country>
+    <date_best_before>2027-01-15</date_best_before>
+    <beer_package_count>3</beer_package_count>
+    <beer_bundle>1</beer_bundle>
+    <bundle_skus>6598385,6543423,6573966</bundle_skus>
+  </item>
+  <item>
+    <id>9000000100</id>
+    <ecommerce_id>884334277</ecommerce_id>
+    <title>LERVIG - Quartet</title>
+    <url>https://hopincraftbier.be/products/lervig-quartet</url>
+    <brewery_name>LERVIG</brewery_name>
+    <price>76.36</price>
+    <regular_price>80.38</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/884334277/6556474003.png</image>
+    <beer_description>The LERVIG - Quartet contains: - Fable By RackhouseStout - Imperial / Double | 13,1% | 375 ml - Paragon 2024/2025 By RackhouseBarleywine - English | 13,6% | 375 ml - Paragon Chocolate &amp; VanillaBarleywine - Other | 14,2% | 375 ml - Fine Art By RackhouseStout - Imperial / Double | 16% | 375 ml</beer_description>
+    <beer_style>Stout - Barleywine</beer_style>
+    <beer_abv>13 - 16%</beer_abv>
+    <beer_volume>4x375 ml</beer_volume>
+    <beer_package>bottle</beer_package>
+    <brewery_country>Norway</brewery_country>
+    <date_best_before>2031-03-01</date_best_before>
+    <beer_package_count>4</beer_package_count>
+    <beer_bundle>1</beer_bundle>
+    <bundle_skus>6620448,6919403,7684467,6809168</bundle_skus>
+  </item>
+  <item>
     <id>7176292</id>
     <ecommerce_id>883254508</ecommerce_id>
     <title>Demon Box 2026</title>
@@ -646,7 +845,7 @@
     <title>Cloudwater Brew Co. - DIPA Triplet</title>
     <url>https://hopincraftbier.be/products/cloudwater-brew-co-dipa-triplet</url>
     <brewery_name>Cloudwater Brew Co.</brewery_name>
-    <price>21.25</price>
+    <price>19.73</price>
     <regular_price>30.36</regular_price>
     <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/878549501/6417188574.png</image>
     <beer_description>The Cloudwater Brew Co. - DIPA Triplet contains: - Cloudwater - VolandoIPA - Imperial / Double New England / Hazy | 8% | 440 ml - Cloudwater - InnocenceIPA - Imperial / Double | 8% | 440 ml - Cloudwater - HauntedIPA - Imperial / Double | 8% | 440 ml</beer_description>
@@ -741,7 +940,7 @@
     <title>Nano Cinco - Triplet #1</title>
     <url>https://hopincraftbier.be/products/nano-cinco-triplet-1</url>
     <brewery_name>Nano Cinco</brewery_name>
-    <price>22.45</price>
+    <price>20.85</price>
     <regular_price>32.07</regular_price>
     <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/877724550/6405454365.png</image>
     <beer_description>The Nano Cinco - Triplet #1 contains: - Robert Le ChatIPA - Imperial / Double | 8,5% | 473 ml - Didier Le ChihuahaIPA - Triple New England / Hazy | 9,6% | 473 ml - George Le CrapaudStout - Imperial / Double Pastry | 10,5% | 473 ml</beer_description>
@@ -800,7 +999,7 @@
     <title>Fine Balance Brewing - Quartet #1</title>
     <url>https://hopincraftbier.be/products/fine-balance-brewing-quartet-1</url>
     <brewery_name>Fine Balance Brewing</brewery_name>
-    <price>32.3</price>
+    <price>28.27</price>
     <regular_price>40.38</regular_price>
     <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/877718751/6405311184.png</image>
     <beer_description>The Fine Balance Brewing - Quartet #1 contains: - Fine Balance - QuestIPA - New England / Hazy | 6,5% | 473 ml - Fine Balance - Waypoint (2026)IPA - Imperial / Double New England / Hazy | 8% | 473 ml - Fine Balance - Field Trip TIPA with Superdelic, Nectaron &amp; Southern Cross HopsIPA - Triple New England / Hazy | 10% | 473 ml - Fine Balance - Expedition (2026)IPA - Quadruple | 11,9% | 473 ml</beer_description>
@@ -1448,7 +1647,7 @@
     <url>https://hopincraftbier.be/products/tuletorn-snuffbox</url>
     <brewery_name>Tuletorn Brewing</brewery_name>
     <price>7.79</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/871242527/6321358227.png</image>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/871242527/6556536486.png</image>
     <beer_description>A hazy triple IPA dry hopped with Freestyle Nectaron, Citra, and Kohia Nelson. Brewed with our friends at Third Moon Contains barley, oats, wheat</beer_description>
     <beer_style>IPA - Triple New England / Hazy</beer_style>
     <beer_abv>10.5%</beer_abv>
@@ -3629,23 +3828,6 @@
     <untappd_id>6757124</untappd_id>
   </item>
   <item>
-    <id>6793624</id>
-    <ecommerce_id>857207754</ecommerce_id>
-    <title>Missing Peace :(</title>
-    <url>https://hopincraftbier.be/products/bereta-missing-peace</url>
-    <brewery_name>Bereta Brewing Co.</brewery_name>
-    <price>6.34</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/857207754/6128923276.png</image>
-    <beer_description>Heavily Hopped IPA with Nelson Sauvin &amp; Riwaka.</beer_description>
-    <beer_style>IPA - New England / Hazy</beer_style>
-    <beer_abv>6.1%</beer_abv>
-    <beer_volume>440 ml</beer_volume>
-    <beer_package>can</beer_package>
-    <brewery_country>Romania</brewery_country>
-    <date_best_before>2027-04-25</date_best_before>
-    <untappd_id>6793624</untappd_id>
-  </item>
-  <item>
     <id>6745151</id>
     <ecommerce_id>857213502</ecommerce_id>
     <title>Done With Everything (collab Klere Boght)</title>
@@ -3746,7 +3928,7 @@
     <beer_volume>473 ml</beer_volume>
     <beer_package>can</beer_package>
     <brewery_country>Brazil</brewery_country>
-    <date_canned>09//2026</date_canned>
+    <date_canned>09/2026</date_canned>
     <untappd_id>6864459</untappd_id>
   </item>
   <item>
@@ -4203,23 +4385,6 @@
     <untappd_id>6714351</untappd_id>
   </item>
   <item>
-    <id>6793741</id>
-    <ecommerce_id>854141017</ecommerce_id>
-    <title>Under the Thunder</title>
-    <url>https://hopincraftbier.be/products/fraugruber-under-the-thunder</url>
-    <brewery_name>FrauGruber Brewing</brewery_name>
-    <price>5.79</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/854141017/6051712273.png</image>
-    <beer_description>Hops: Citra T90, Citra Cryo, El Dorado Cryo</beer_description>
-    <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
-    <beer_abv>7.9%</beer_abv>
-    <beer_volume>440 ml</beer_volume>
-    <beer_package>can</beer_package>
-    <brewery_country>Germany</brewery_country>
-    <date_best_before>04/2027</date_best_before>
-    <untappd_id>6793741</untappd_id>
-  </item>
-  <item>
     <id>6793762</id>
     <ecommerce_id>854141016</ecommerce_id>
     <title>Bikini Bottom</title>
@@ -4345,24 +4510,6 @@
     <date_best_before>2027-05-03</date_best_before>
     <date_canned>2027-08-03</date_canned>
     <untappd_id>6817132</untappd_id>
-  </item>
-  <item>
-    <id>6798314</id>
-    <ecommerce_id>853662298</ecommerce_id>
-    <title>Gone Native</title>
-    <url>https://hopincraftbier.be/products/fuerst-wiacek-berlin-gone-native</url>
-    <brewery_name>FUERST WIACEK Berlin</brewery_name>
-    <price>6.32</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/853662298/6038293630.png</image>
-    <beer_description>DDH IPA – Dry hopped with Nectaron, Idaho 7 &amp; Sabro.</beer_description>
-    <beer_style>IPA - New England / Hazy</beer_style>
-    <beer_abv>6.8%</beer_abv>
-    <beer_volume>440 ml</beer_volume>
-    <beer_package>can</beer_package>
-    <brewery_country>Germany</brewery_country>
-    <date_best_before>2027-04-20</date_best_before>
-    <date_canned>2026-07-20</date_canned>
-    <untappd_id>6798314</untappd_id>
   </item>
   <item>
     <id>6798399</id>
@@ -5090,24 +5237,6 @@
     <untappd_id>6735893</untappd_id>
   </item>
   <item>
-    <id>6752627</id>
-    <ecommerce_id>846555879</ecommerce_id>
-    <title>Lord of the Horde (2026)</title>
-    <url>https://hopincraftbier.be/products/sudden-death-lord-of-the-horde-2026</url>
-    <brewery_name>Sudden Death Brewing Co.</brewery_name>
-    <price>7.06</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/846555879/5874972823.png</image>
-    <beer_description>The twice-amplified counterpart to Once Upon a Time in Eternia , Lord Hordak holds his own even more three years on from his first appearance. This year's version has been reworked, with Mosaic and Ekuanot taking the lead and Simcoe rounding out the edges. A 100% certified banger 💥😵🥊</beer_description>
-    <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
-    <beer_abv>8%</beer_abv>
-    <beer_volume>440 ml</beer_volume>
-    <beer_package>can</beer_package>
-    <brewery_country>Germany</brewery_country>
-    <date_best_before>2027-06-09</date_best_before>
-    <date_canned>2026-06-09</date_canned>
-    <untappd_id>6752627</untappd_id>
-  </item>
-  <item>
     <id>6807385</id>
     <ecommerce_id>845905253</ecommerce_id>
     <title>Hydra Vs. Hounds (collab Tripping Animals)</title>
@@ -5361,6 +5490,25 @@
     <brewery_country>Sweden</brewery_country>
     <date_best_before>2028-05-29</date_best_before>
     <untappd_id>6725274</untappd_id>
+  </item>
+  <item>
+    <id>6729656</id>
+    <ecommerce_id>841647951</ecommerce_id>
+    <title>Volando (collab Tripping Animals)</title>
+    <url>https://hopincraftbier.be/products/cloudwater-volando</url>
+    <brewery_name>Cloudwater Brew Co.</brewery_name>
+    <price>5.35</price>
+    <regular_price>10.7</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/841647951/6417188316.png</image>
+    <beer_description>We welcomed our friends Tripping Animals all the way from Miami into the brewery to collaborate on a style we both know and love, a big fruit-forward DIPA. The inspiration? To capture the sun-drenched spirit of Miami’s white beaches and tropical landscape. We’ve selected a blend of Motueka Cryo, Nelson Cryo and Strata T90 for luscious flavours of ripe guava, fresh strawberries, all complemented by refined hints of lychee and green grapes.</beer_description>
+    <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
+    <beer_abv>8%</beer_abv>
+    <beer_volume>440 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>England</brewery_country>
+    <date_best_before>2026-12-17</date_best_before>
+    <date_canned>2026-06-17</date_canned>
+    <untappd_id>6729656</untappd_id>
   </item>
   <item>
     <id>6729664</id>
@@ -6837,6 +6985,24 @@
     <untappd_id>6629618</untappd_id>
   </item>
   <item>
+    <id>6681644</id>
+    <ecommerce_id>832174029</ecommerce_id>
+    <title>Riwaka Focus</title>
+    <url>https://hopincraftbier.be/products/norm-riwaka-focus</url>
+    <brewery_name>Norm Brewing</brewery_name>
+    <price>5.01</price>
+    <regular_price>5.89</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/832174029/5732870465.png</image>
+    <beer_description>Double New England IPA brewed only with Riwaka (Late harvest Eggers hops)</beer_description>
+    <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
+    <beer_abv>8%</beer_abv>
+    <beer_volume>440 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Belgium</brewery_country>
+    <date_best_before>2027-01-15</date_best_before>
+    <untappd_id>6681644</untappd_id>
+  </item>
+  <item>
     <id>6711616</id>
     <ecommerce_id>830559479</ecommerce_id>
     <title>Over Seas (collab Messorem)</title>
@@ -7075,13 +7241,31 @@
     <untappd_id>6614048</untappd_id>
   </item>
   <item>
+    <id>6657936</id>
+    <ecommerce_id>830479101</ecommerce_id>
+    <title>Moonline</title>
+    <url>https://hopincraftbier.be/products/outer-range-moonline</url>
+    <brewery_name>Outer Range Brewing Co.</brewery_name>
+    <price>6.15</price>
+    <regular_price>7.24</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/830479101/5716019229.png</image>
+    <beer_description>Moonline - Hazy DIPA - In Collaboration with Barthaas Hops: Luna • Galaxy Prisma • Vic Secret Tasting Notes: Mango • Passion Fruits • Pine</beer_description>
+    <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
+    <beer_abv>7.7%</beer_abv>
+    <beer_volume>440 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>France</brewery_country>
+    <date_best_before>2027-01-13</date_best_before>
+    <untappd_id>6657936</untappd_id>
+  </item>
+  <item>
     <id>6599719</id>
     <ecommerce_id>829909418</ecommerce_id>
     <title>TORTA</title>
     <url>https://hopincraftbier.be/products/tuletorn-torta</url>
     <brewery_name>Tuletorn Brewing</brewery_name>
     <price>7.74</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/829909418/5712077424.png</image>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/829909418/6556528301.png</image>
     <beer_description>A chocolate-almond stout, inspired by the famous Italian Torta Caprese rich flourless cake.</beer_description>
     <beer_style>Stout - Other</beer_style>
     <beer_abv>10.5%</beer_abv>
@@ -7098,7 +7282,7 @@
     <url>https://hopincraftbier.be/products/tuletorn-memme-musi</url>
     <brewery_name>Tuletorn Brewing</brewery_name>
     <price>7.84</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/829909417/5712077195.png</image>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/829909417/6556497231.png</image>
     <beer_description>Apple-rhubarb pie inspired smoothie sour, brewed to celebrate Tuletorn's second birthday. Name means 'grandma's kiss' in Estonian</beer_description>
     <beer_style>Sour - Smoothie / Pastry</beer_style>
     <beer_abv>5.3%</beer_abv>
@@ -7115,7 +7299,7 @@
     <url>https://hopincraftbier.be/products/tuletorn-give-the-people-what-they-really-want</url>
     <brewery_name>Tuletorn Brewing</brewery_name>
     <price>7.96</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/829911373/5712077394.png</image>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/829911373/6556528313.png</image>
     <beer_description>We love making stouts and we love making smoothies, come on, it was only a matter of time. Brewed to celebrate our second birthday.</beer_description>
     <beer_style>Stout - Imperial / Double Pastry</beer_style>
     <beer_abv>10%</beer_abv>
@@ -7132,7 +7316,7 @@
     <url>https://hopincraftbier.be/products/tuletorn-cuckoo-sunshine</url>
     <brewery_name>Tuletorn Brewing</brewery_name>
     <price>7.53</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/829911372/5712077201.png</image>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/829911372/6556504418.png</image>
     <beer_description>Mango-pineapple smoothie sour</beer_description>
     <beer_style>Sour - Smoothie / Pastry</beer_style>
     <beer_abv>5.5%</beer_abv>
@@ -7612,7 +7796,7 @@
     <brewery_name>Trillium Brewing Company</brewery_name>
     <price>11</price>
     <regular_price>11.00</regular_price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/827778092/5693115650.png</image>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/827778092/6556571024.png</image>
     <beer_description>Our 'small birds' are a series of pale ales experimenting with combinations of adjunct grains and hop varieties to create seasonal, sessionable pale ales. Big Bird is a continuation of some of these experiments in an amped-up Double IPA form. One of the hoppiest beers we've made to date, Big Bird is featuring a new signature hop. This new hop gives Big Bird an intense nose that zaps the senses with aromas of lime, overripe papaya, and pithy citrus. Flavors of pineapple and tangy grapefruit are balanced by a light body and dank, resinous finish. Pumped up with hop forward flavor... there's a new bird in town, and this clucker is big!</beer_description>
     <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
     <beer_abv>8.5%</beer_abv>
@@ -8917,7 +9101,7 @@
     <url>https://hopincraftbier.be/products/brewskey-emergence-817629202</url>
     <brewery_name>BreWskey</brewery_name>
     <price>10.67</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/817629202/5599705294.png</image>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/817629202/6556571042.png</image>
     <beer_description>TIPA Citra, Nelson Sauvin, Eggers Special, Galaxy From the very first sip, it's an explosion of pineapple and mango right in your face 🥭🍍 Then comes a light vanilla almond in the background, followed by a beautiful, resinous, hoppy sap with a touch of spice 🌿✨. All supported by a massive, textured, enveloping body. It's a real aromatic assault.</beer_description>
     <beer_style>IPA - Triple</beer_style>
     <beer_abv>10%</beer_abv>
@@ -8960,6 +9144,24 @@
     <brewery_country>France</brewery_country>
     <date_best_before>2027-01-28</date_best_before>
     <untappd_id>6573966</untappd_id>
+  </item>
+  <item>
+    <id>6543423</id>
+    <ecommerce_id>816173126</ecommerce_id>
+    <title>Pretty Stable Chaos</title>
+    <url>https://hopincraftbier.be/products/mogwai-pretty-stable-chaos</url>
+    <brewery_name>Mogwaï Beer Company</brewery_name>
+    <price>5.06</price>
+    <regular_price>5.95</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/816173126/5584456749.png</image>
+    <beer_description>Brown IPA Sabro/Talus. Just like Red IPAs, the Brown IPA style isn't the easiest to sell, and therefore, it's not easy to get your hands on it. So, all the more reason for us to make one, by Jove! On a base of caramelized and chocolatey malts, we've enhanced the aromatic richness with Sabro and Talus hops, each contributing notes of coconut. As expected from a Mogwai IPA, the bitterness is quite pronounced and adds a resinous touch to the overall flavor. In short, yet another brew whose sole purpose is to complete our Pokédex of beer styles to brew!</beer_description>
+    <beer_style>IPA - Brown</beer_style>
+    <beer_abv>7.3%</beer_abv>
+    <beer_volume>440 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>France</brewery_country>
+    <date_best_before>2027-01-15</date_best_before>
+    <untappd_id>6543423</untappd_id>
   </item>
   <item>
     <id>6577155</id>
@@ -9063,6 +9265,24 @@
     <brewery_country>United States</brewery_country>
     <date_canned>2026-02-23</date_canned>
     <untappd_id>5689684</untappd_id>
+  </item>
+  <item>
+    <id>6568894</id>
+    <ecommerce_id>815706502</ecommerce_id>
+    <title>Welcome Back, Freaks (2026)</title>
+    <url>https://hopincraftbier.be/products/sudden-death-welcome-back-freaks-2026</url>
+    <brewery_name>Sudden Death Brewing Co.</brewery_name>
+    <price>5.79</price>
+    <regular_price>6.81</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/815706502/5580061937.png</image>
+    <beer_description>Hazy IPA with Citra, Enigma. Contains barley, wheat, oats.</beer_description>
+    <beer_style>IPA - New England / Hazy</beer_style>
+    <beer_abv>6%</beer_abv>
+    <beer_volume>440 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Germany</brewery_country>
+    <date_best_before>2027-01-16</date_best_before>
+    <untappd_id>6568894</untappd_id>
   </item>
   <item>
     <id>14</id>
@@ -9199,7 +9419,7 @@
     <url>https://hopincraftbier.be/products/brewskey-el-lupulo</url>
     <brewery_name>BreWskey</brewery_name>
     <price>9.67</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/812539589/5588146151.png</image>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/812539589/6556556650.png</image>
     <beer_description>IPA New England with Citra, Cashmere &amp; Anchovy hops</beer_description>
     <beer_style>IPA - New England / Hazy</beer_style>
     <beer_abv>7.2%</beer_abv>
@@ -9216,7 +9436,7 @@
     <url>https://hopincraftbier.be/products/brewskey-amplinova</url>
     <brewery_name>BreWskey</brewery_name>
     <price>10.93</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/812520817/5608262012.png</image>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/812520817/6556574544.png</image>
     <beer_description>IPA Quadruple with Citra T90 + Dynaboost, Nelson Sauvin T90 + Amplifire &amp; Motueka T90 + Amplifire hops</beer_description>
     <beer_style>IPA - Quadruple</beer_style>
     <beer_abv>11.9%</beer_abv>
@@ -9227,12 +9447,66 @@
     <untappd_id>6611133</untappd_id>
   </item>
   <item>
+    <id>6580747</id>
+    <ecommerce_id>812270061</ecommerce_id>
+    <title>Waypoint (2026) (collab Badlands)</title>
+    <url>https://hopincraftbier.be/products/fine-balance-waypoint-2026</url>
+    <brewery_name>Fine Balance Brewing</brewery_name>
+    <price>7.45</price>
+    <regular_price>9.93</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/812270061/6405319758.png</image>
+    <beer_description>Waypoint DIPA, brewed in collaboration with Badlands Brewing, was treated with a massive dry-hop featuring two of their favourite hops from 2025: New Zealand Cascade and Nectaron, both from Freestyle Hops. Bright and expressive, this beer has notes of juicy berry and tropical citrus, with a touch of dank pine on the finish.</beer_description>
+    <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
+    <beer_abv>8%</beer_abv>
+    <beer_volume>473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Canada</brewery_country>
+    <date_canned>01/2026</date_canned>
+    <untappd_id>6580747</untappd_id>
+  </item>
+  <item>
+    <id>6580743</id>
+    <ecommerce_id>812270062</ecommerce_id>
+    <title>Expedition (2026) (collab Counterpart)</title>
+    <url>https://hopincraftbier.be/products/fine-balance-expedition-2026</url>
+    <brewery_name>Fine Balance Brewing</brewery_name>
+    <price>7.94</price>
+    <regular_price>10.59</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/812270062/6405311220.png</image>
+    <beer_description>Brewed with our friends at Counterpart Brewing in Niagara Falls, ON, Expedition Quad IPA is a big beer with bold flavour. Dry-hopped exclusively with Freestyle Hops—Rakau, Motueka, Nelson Sauvin, and Riwaka—it has notes of tropical fruit salad, guava, papaya, and lime zest. Bright and fresh, this beer finishes with a punch.</beer_description>
+    <beer_style>IPA - Quadruple</beer_style>
+    <beer_abv>11.9%</beer_abv>
+    <beer_volume>473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Canada</brewery_country>
+    <date_canned>01/2026</date_canned>
+    <untappd_id>6580743</untappd_id>
+  </item>
+  <item>
+    <id>6578107</id>
+    <ecommerce_id>812273779</ecommerce_id>
+    <title>Quest (collab All My Friends)</title>
+    <url>https://hopincraftbier.be/products/fine-balance-quest</url>
+    <brewery_name>Fine Balance Brewing</brewery_name>
+    <price>7.2</price>
+    <regular_price>9.6</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/812273779/6405311214.png</image>
+    <beer_description>The first stop on our IPA Tour Vol. 2 brings us to Bloomfield, PEC, home of All My Friends Beer Co. Quest IPA is a bright and sunny hazy IPA, with notes of pithy grapefruit, passionfruit, and white wine grape. At 6.5% ABV, it’s easy-drinking yet packed with flavour.</beer_description>
+    <beer_style>IPA - New England / Hazy</beer_style>
+    <beer_abv>6.5%</beer_abv>
+    <beer_volume>473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Canada</brewery_country>
+    <date_canned>01/2026</date_canned>
+    <untappd_id>6578107</untappd_id>
+  </item>
+  <item>
     <id>9000000061</id>
     <ecommerce_id>811899518</ecommerce_id>
     <title>Prizm Brewing Co. - Quartet #1</title>
     <url>https://hopincraftbier.be/products/prizm-brewing-co-quartet-1</url>
     <brewery_name>Prizm Brewing Co.</brewery_name>
-    <price>21.28</price>
+    <price>19.86</price>
     <regular_price>28.37</regular_price>
     <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/811899518/5551624314.png</image>
     <beer_description>Prizm Brewing Co. - Quartet #1 contains: - More PressureSour - Smoothie / Pastry | 6% | 440 ml - IUPACIPA - New England / Hazy | 6% | 440 ml - Please The CrowdsIPA - Imperial / Double New England / Hazy | 8% | 440 ml - Sunken ShipIPA - Triple New England / Hazy | 9% | 440 ml</beer_description>
@@ -9261,6 +9535,60 @@
     <brewery_country>Poland</brewery_country>
     <date_best_before>2030-12-31</date_best_before>
     <untappd_id>6457990</untappd_id>
+  </item>
+  <item>
+    <id>6569053</id>
+    <ecommerce_id>811861791</ecommerce_id>
+    <title>Please The Crowds (collab SOMA)</title>
+    <url>https://hopincraftbier.be/products/prizm-please-the-crowds</url>
+    <brewery_name>Prizm Brewing Co.</brewery_name>
+    <price>5.4</price>
+    <regular_price>7.2</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/811861791/5551425958.png</image>
+    <beer_description>FEATURING – Please the crowds DDH Double NEIPA – 8 % Houblons : Citra / Galaxy / Mosaic / Sabro Collab : SOMA (??)</beer_description>
+    <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
+    <beer_abv>8%</beer_abv>
+    <beer_volume>440 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>France</brewery_country>
+    <date_best_before>01/2027</date_best_before>
+    <untappd_id>6569053</untappd_id>
+  </item>
+  <item>
+    <id>6569059</id>
+    <ecommerce_id>811856563</ecommerce_id>
+    <title>Sunken Ship (collab Stu Mostów)</title>
+    <url>https://hopincraftbier.be/products/prizm-sunken-ship</url>
+    <brewery_name>Prizm Brewing Co.</brewery_name>
+    <price>5.63</price>
+    <regular_price>7.51</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/811856563/5551424383.png</image>
+    <beer_description>FEATURING – Sunken Ship DDH Triple NEIPA – 9% Houblons : Citra / Strata / Nectaron Collab : Browar Stu Mostów (??)</beer_description>
+    <beer_style>IPA - Triple New England / Hazy</beer_style>
+    <beer_abv>9%</beer_abv>
+    <beer_volume>440 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>France</brewery_country>
+    <date_best_before>01/2027</date_best_before>
+    <untappd_id>6569059</untappd_id>
+  </item>
+  <item>
+    <id>6580745</id>
+    <ecommerce_id>810442517</ecommerce_id>
+    <title>Field Trip TIPA with Superdelic, Nectaron &amp; Southern Cross Hops (collab Willibald)</title>
+    <url>https://hopincraftbier.be/products/fine-balance-field-trip-tipa-with-superdelic-nectaron--southern-cross-hops</url>
+    <brewery_name>Fine Balance Brewing</brewery_name>
+    <price>7.7</price>
+    <regular_price>10.26</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/810442517/6405312932.png</image>
+    <beer_description>Third in our IPA Tour is Field Trip TIPA, brewed with our pals at Willibald Farm Distillery &amp; Brewery. We're excited to bring this favourite back, this time with a big dry-hop of Superdelic, Nectaron, and Freestyle Southern Cross hops. Field Trip is big, yet extremely drinkable, with a creamy mouthfeel and a quick finish. We get delicious sweet tropical fruit, orange citrus, and candy-like flavours.</beer_description>
+    <beer_style>IPA - Triple New England / Hazy</beer_style>
+    <beer_abv>10%</beer_abv>
+    <beer_volume>473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Canada</brewery_country>
+    <date_canned>01/2026</date_canned>
+    <untappd_id>6580745</untappd_id>
   </item>
   <item>
     <id>6315867</id>
@@ -9486,6 +9814,24 @@
     <untappd_id>6526650</untappd_id>
   </item>
   <item>
+    <id>6528223</id>
+    <ecommerce_id>803521752</ecommerce_id>
+    <title>Side Eye</title>
+    <url>https://hopincraftbier.be/products/finback-side-eye</url>
+    <brewery_name>Finback Brewery</brewery_name>
+    <price>7.18</price>
+    <regular_price>9.58</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/803521752/6405280823.png</image>
+    <beer_description>Dry hopped with Mosaic, Lorien, Enigma, Anchovy and HS 13459</beer_description>
+    <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
+    <beer_abv>8.4%</beer_abv>
+    <beer_volume>473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>United States</brewery_country>
+    <date_canned>2026-01-02</date_canned>
+    <untappd_id>6528223</untappd_id>
+  </item>
+  <item>
     <id>6479597</id>
     <ecommerce_id>803475768</ecommerce_id>
     <title>All I Want For Christmas 2025 By Rackhouse</title>
@@ -9501,23 +9847,6 @@
     <brewery_country>Norway</brewery_country>
     <date_best_before>2030-10-31</date_best_before>
     <untappd_id>6479597</untappd_id>
-  </item>
-  <item>
-    <id>6523930</id>
-    <ecommerce_id>801936388</ecommerce_id>
-    <title>Robert Le Chat (collab Bad Bones)</title>
-    <url>https://hopincraftbier.be/products/nano-cinco-robert-le-chat</url>
-    <brewery_name>Nano Cinco</brewery_name>
-    <price>5.12</price>
-    <regular_price>10.25</regular_price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/801936388/6405460032.png</image>
-    <beer_description>Robert Le Chat (Robert the Cat) is a New England Double IPA brewed with Southern Cross and Riwaka hops (T90 and SubZero Hop Kief) from Freestyle Hops in New Zealand. An ultra-silky and ultra-aromatic beer with pronounced notes of lemon zest, lime, and kumquat. An extra hoppy ale...?</beer_description>
-    <beer_style>IPA - Imperial / Double</beer_style>
-    <beer_abv>8.5%</beer_abv>
-    <beer_volume>473 ml</beer_volume>
-    <beer_package>can</beer_package>
-    <brewery_country>Canada</brewery_country>
-    <untappd_id>6523930</untappd_id>
   </item>
   <item>
     <id>5609464</id>
@@ -9707,23 +10036,6 @@
     <beer_package>can</beer_package>
     <brewery_country>Canada</brewery_country>
     <untappd_id>6497366</untappd_id>
-  </item>
-  <item>
-    <id>6497368</id>
-    <ecommerce_id>797997267</ecommerce_id>
-    <title>Surprise</title>
-    <url>https://hopincraftbier.be/products/all-my-friends-surprise</url>
-    <brewery_name>All My Friends Beer Co.</brewery_name>
-    <price>5.29</price>
-    <regular_price>10.58</regular_price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/5409084218.png</image>
-    <beer_description>Surprise pours a light straw yellow with tight, lingering bubbles. Dank, overripe fruit hits the nose as soon as you crack the can, with hints of white wine and pineapple. Nectaron has been impressing us this year, and in this beer it doesn’t disappoint. Combined with Nelson Sauvin from Freestyle hop farms and a Mosaic that brings that classic berry note, we get huge flavours of peach, blueberry, passionfruit, and guava. All of it coasting on a wonderfully soft and creamy mouthfeel that finishes super clean. Another banger in our books.</beer_description>
-    <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
-    <beer_abv>8.4%</beer_abv>
-    <beer_volume>473 ml</beer_volume>
-    <beer_package>can</beer_package>
-    <brewery_country>Canada</brewery_country>
-    <untappd_id>6497368</untappd_id>
   </item>
   <item>
     <id>6399165</id>
@@ -9925,40 +10237,22 @@
     <untappd_id>6430291</untappd_id>
   </item>
   <item>
-    <id>6517160</id>
-    <ecommerce_id>793369570</ecommerce_id>
-    <title>TDH Eviscerated Pathway of Beauty</title>
-    <url>https://hopincraftbier.be/products/tired-hands-tdh-eviscerated-pathway-of-beauty</url>
-    <brewery_name>Tired Hands Brewing Company</brewery_name>
-    <price>6.12</price>
-    <regular_price>12.24</regular_price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/793369570/5557294558.png</image>
-    <beer_description>Triple Dry Hopped Eviscerated Pathway of Beauty is a new take on one of our favorite Double IPAs. Like classic Eviscerated, this one starts with a base of 2 row, oat malt, and flaked oats. Hopped in the kettle with Citra, and then dry hopped again, and again, and AGAIN with EVEN MORE Citra for a bright and zesty flavor experience! Notes of tangerine gummies, lychee sorbet, and overripe honeydew.</beer_description>
-    <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
-    <beer_abv>8.5%</beer_abv>
+    <id>6531336</id>
+    <ecommerce_id>793373326</ecommerce_id>
+    <title>Evolve Or Die (2025)</title>
+    <url>https://hopincraftbier.be/products/badlands-evolve-or-die-2025</url>
+    <brewery_name>Badlands Brewing Company</brewery_name>
+    <price>5.79</price>
+    <regular_price>11.58</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/793373326/5330948949.png</image>
+    <beer_description>Our annual triple IPA where we push the hopping rates to their illogical extreme. The goal of this beer is to implement everything we’ve learned through our Dora and monthly DIPA series’. Each one is a different experiment that pushes our hoppy beer into distinctly different directions, always with the intent of making a more densely layered, and intense hop experience while still remaining soft, and endlessly drinkable. Stagnation, complacency and comfort are the enemy of progress and innovation. This is the culmination of everything we’ve learned over the past year about hoppy beer. Evolve, or die. Hopped with Citra, Mosaic, Motueka and Galaxy, this is a deeply hop saturated beer that is as undeniably cost prohibitive as it is delectably drinkable. We taste intense notes of pineapple, mango, tangerine, mojito lime, peach and tropical fruit. The hopping rate of this beer is approximately 26lbs/bbl (101g/L). Fun fact: there’s about $2.91 of hops in every can!!!</beer_description>
+    <beer_style>IPA - Triple</beer_style>
+    <beer_abv>10%</beer_abv>
     <beer_volume>473 ml</beer_volume>
     <beer_package>can</beer_package>
-    <brewery_country>United States</brewery_country>
-    <date_canned>2025-11-13</date_canned>
-    <untappd_id>6517160</untappd_id>
-  </item>
-  <item>
-    <id>1029314</id>
-    <ecommerce_id>793369356</ecommerce_id>
-    <title>Eviscerated Pathway of Beauty</title>
-    <url>https://hopincraftbier.be/products/tired-hands-eviscerated-pathway-of-beauty</url>
-    <brewery_name>Tired Hands Brewing Company</brewery_name>
-    <price>5.46</price>
-    <regular_price>10.91</regular_price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/5330853713.png</image>
-    <beer_description>Citra Double IPA. Brewed with oats. Hopped intensely and singularly with Citra.</beer_description>
-    <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
-    <beer_abv>8.6%</beer_abv>
-    <beer_volume>473 ml</beer_volume>
-    <beer_package>can</beer_package>
-    <brewery_country>United States</brewery_country>
-    <date_canned>2025-12-02</date_canned>
-    <untappd_id>1029314</untappd_id>
+    <brewery_country>Canada</brewery_country>
+    <date_canned>2025-12-13</date_canned>
+    <untappd_id>6531336</untappd_id>
   </item>
   <item>
     <id>6423947</id>
@@ -10567,6 +10861,6 @@
     <date_canned>2025-03-03</date_canned>
     <untappd_id>6180169</untappd_id>
   </item>
-  <timestamp>1797784465</timestamp>
-  <gen_date>20/12/20 17:34:12</gen_date>
+  <timestamp>1797844366</timestamp>
+  <gen_date>21/12/21 10:12:37</gen_date>
 </feed>
