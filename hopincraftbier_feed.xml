@@ -7,8 +7,8 @@
   <item>
     <id>9000000109</id>
     <ecommerce_id>884334295</ecommerce_id>
-    <title>Tuletorn Brewing - Sour Pair</title>
-    <url>https://hopincraftbier.be/products/tuletorn-brewing-sour-pair</url>
+    <title>Tuletorn - Sour Pair</title>
+    <url>https://hopincraftbier.be/products/tuletorn-sour-pair</url>
     <brewery_name>Tuletorn Brewing</brewery_name>
     <price>14.6</price>
     <regular_price>15.37</regular_price>
@@ -27,8 +27,8 @@
   <item>
     <id>9000000108</id>
     <ecommerce_id>884334544</ecommerce_id>
-    <title>Tuletorn Brewing - Stout Pair</title>
-    <url>https://hopincraftbier.be/products/tuletorn-brewing-stout-pair</url>
+    <title>Tuletorn - Stout Pair</title>
+    <url>https://hopincraftbier.be/products/tuletorn-stout-pair</url>
     <brewery_name>Tuletorn Brewing</brewery_name>
     <price>14.92</price>
     <regular_price>15.7</regular_price>
@@ -47,8 +47,8 @@
   <item>
     <id>9000000107</id>
     <ecommerce_id>884334543</ecommerce_id>
-    <title>Norm Brewing - Quartet</title>
-    <url>https://hopincraftbier.be/products/norm-brewing-quartet</url>
+    <title>Norm - Quartet</title>
+    <url>https://hopincraftbier.be/products/norm-quartet</url>
     <brewery_name>Norm Brewing</brewery_name>
     <price>21.87</price>
     <regular_price>23.02</regular_price>
@@ -67,13 +67,13 @@
   <item>
     <id>9000000106</id>
     <ecommerce_id>884334294</ecommerce_id>
-    <title>Trillium Brewing Company - Pair</title>
-    <url>https://hopincraftbier.be/products/trillium-brewing-company-pair</url>
+    <title>Trillium - Pair</title>
+    <url>https://hopincraftbier.be/products/trillium-pair</url>
     <brewery_name>Trillium Brewing Company</brewery_name>
     <price>19.31</price>
     <regular_price>20.33</regular_price>
     <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/884334294/6556556586.png</image>
-    <beer_description>The Trillium Brewing Company - Pair contains: - Trillium - Congress StreetIPA - New England / Hazy | 7,2% | 473 ml - Trillium - Big BirdIPA - Imperial / Double New England / Hazy | 8,5% | 473 ml</beer_description>
+    <beer_description>The Trillium - Pair contains: - Trillium - Congress StreetIPA - New England / Hazy | 7,2% | 473 ml - Trillium - Big BirdIPA - Imperial / Double New England / Hazy | 8,5% | 473 ml</beer_description>
     <beer_style>IPA</beer_style>
     <beer_abv>7 - 8%</beer_abv>
     <beer_volume>2x473 ml</beer_volume>
@@ -126,8 +126,8 @@
   <item>
     <id>9000000103</id>
     <ecommerce_id>884311852</ecommerce_id>
-    <title>Siren Craft Brew - Triplet</title>
-    <url>https://hopincraftbier.be/products/siren-craft-brew-triplet</url>
+    <title>Siren - Triplet</title>
+    <url>https://hopincraftbier.be/products/siren-triplet</url>
     <brewery_name>Siren Craft Brew</brewery_name>
     <price>23.61</price>
     <regular_price>24.85</regular_price>
@@ -146,13 +146,13 @@
   <item>
     <id>9000000102</id>
     <ecommerce_id>884334539</ecommerce_id>
-    <title>Maktoob Brewing - Quartet</title>
-    <url>https://hopincraftbier.be/products/maktoob-brewing-quartet</url>
+    <title>Maktoob - Quartet</title>
+    <url>https://hopincraftbier.be/products/maktoob-quartet</url>
     <brewery_name>Maktoob Brewing</brewery_name>
     <price>28.02</price>
     <regular_price>29.49</regular_price>
     <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/884334539/6556571005.png</image>
-    <beer_description>The Maktoob Brewing - Quartet contains: - Maktoob - Good Morning Pineapple (Looking Very Good, Very Nice)Sour - Smoothie / Pastry | 6% | 500 ml - Maktoob - A Day at the BeachIPA - Imperial / Double New England / Hazy | 8% | 440 ml - Maktoob - Blind DateIPA - Imperial / Double New England / Hazy | 8% | 440 ml - Maktoob - Double Happiness (V8) Water PigIPA - Imperial / Double New England / Hazy | 8,2% | 440 ml</beer_description>
+    <beer_description>The Maktoob - Quartet contains: - Maktoob - Good Morning Pineapple (Looking Very Good, Very Nice)Sour - Smoothie / Pastry | 6% | 500 ml - Maktoob - A Day at the BeachIPA - Imperial / Double New England / Hazy | 8% | 440 ml - Maktoob - Blind DateIPA - Imperial / Double New England / Hazy | 8% | 440 ml - Maktoob - Double Happiness (V8) Water PigIPA - Imperial / Double New England / Hazy | 8,2% | 440 ml</beer_description>
     <beer_style>IPA - Sour</beer_style>
     <beer_abv>6 - 8%</beer_abv>
     <beer_volume>Mix</beer_volume>
@@ -166,13 +166,13 @@
   <item>
     <id>9000000101</id>
     <ecommerce_id>884311846</ecommerce_id>
-    <title>Mogwaï Beer Company - Triplet</title>
-    <url>https://hopincraftbier.be/products/mogwai-beer-company-triplet</url>
+    <title>Mogwaï - Triplet</title>
+    <url>https://hopincraftbier.be/products/mogwai-triplet</url>
     <brewery_name>Mogwaï Beer Company</brewery_name>
     <price>17.45</price>
     <regular_price>19.39</regular_price>
     <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/884311846/6556497677.png</image>
-    <beer_description>The Mogwaï Beer Company - Triplet contains: - Mogwaï - Yes But Not TodayIPA - New England / Hazy | 6% | 440 ml - Mogwaï - Pretty Stable ChaosIPA - Brown | 7,3% | 440 ml - Mogwaï - Sauce Du Chef Series - Pinch of TabascoIPA - Imperial / Double New England / Hazy | 8,7% | 440 ml</beer_description>
+    <beer_description>The Mogwaï - Triplet contains: - Mogwaï - Yes But Not TodayIPA - New England / Hazy | 6% | 440 ml - Mogwaï - Pretty Stable ChaosIPA - Brown | 7,3% | 440 ml - Mogwaï - Sauce Du Chef Series - Pinch of TabascoIPA - Imperial / Double New England / Hazy | 8,7% | 440 ml</beer_description>
     <beer_style>IPA</beer_style>
     <beer_abv>6 - 8%</beer_abv>
     <beer_volume>3x440 ml</beer_volume>
@@ -10861,6 +10861,6 @@
     <date_canned>2025-03-03</date_canned>
     <untappd_id>6180169</untappd_id>
   </item>
-  <timestamp>1797844366</timestamp>
-  <gen_date>21/12/21 10:12:37</gen_date>
+  <timestamp>1797849019</timestamp>
+  <gen_date>21/12/21 11:30:06</gen_date>
 </feed>
