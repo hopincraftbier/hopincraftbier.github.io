@@ -9267,24 +9267,6 @@
     <untappd_id>5689684</untappd_id>
   </item>
   <item>
-    <id>6568894</id>
-    <ecommerce_id>815706502</ecommerce_id>
-    <title>Welcome Back, Freaks (2026)</title>
-    <url>https://hopincraftbier.be/products/sudden-death-welcome-back-freaks-2026</url>
-    <brewery_name>Sudden Death Brewing Co.</brewery_name>
-    <price>5.79</price>
-    <regular_price>6.81</regular_price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/815706502/5580061937.png</image>
-    <beer_description>Hazy IPA with Citra, Enigma. Contains barley, wheat, oats.</beer_description>
-    <beer_style>IPA - New England / Hazy</beer_style>
-    <beer_abv>6%</beer_abv>
-    <beer_volume>440 ml</beer_volume>
-    <beer_package>can</beer_package>
-    <brewery_country>Germany</brewery_country>
-    <date_best_before>2027-01-16</date_best_before>
-    <untappd_id>6568894</untappd_id>
-  </item>
-  <item>
     <id>14</id>
     <ecommerce_id>815008781</ecommerce_id>
     <title>Herbruikbare blikjes clip (4 blikjes)</title>
@@ -9553,24 +9535,6 @@
     <brewery_country>France</brewery_country>
     <date_best_before>01/2027</date_best_before>
     <untappd_id>6569053</untappd_id>
-  </item>
-  <item>
-    <id>6569059</id>
-    <ecommerce_id>811856563</ecommerce_id>
-    <title>Sunken Ship (collab Stu Mostów)</title>
-    <url>https://hopincraftbier.be/products/prizm-sunken-ship</url>
-    <brewery_name>Prizm Brewing Co.</brewery_name>
-    <price>5.63</price>
-    <regular_price>7.51</regular_price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/811856563/5551424383.png</image>
-    <beer_description>FEATURING – Sunken Ship DDH Triple NEIPA – 9% Houblons : Citra / Strata / Nectaron Collab : Browar Stu Mostów (??)</beer_description>
-    <beer_style>IPA - Triple New England / Hazy</beer_style>
-    <beer_abv>9%</beer_abv>
-    <beer_volume>440 ml</beer_volume>
-    <beer_package>can</beer_package>
-    <brewery_country>France</brewery_country>
-    <date_best_before>01/2027</date_best_before>
-    <untappd_id>6569059</untappd_id>
   </item>
   <item>
     <id>6580745</id>
@@ -10019,23 +9983,6 @@
     <beer_package>can</beer_package>
     <brewery_country>United States</brewery_country>
     <untappd_id>6222183</untappd_id>
-  </item>
-  <item>
-    <id>6497366</id>
-    <ecommerce_id>797998003</ecommerce_id>
-    <title>Towers</title>
-    <url>https://hopincraftbier.be/products/all-my-friends-towers</url>
-    <brewery_name>All My Friends Beer Co.</brewery_name>
-    <price>4.79</price>
-    <regular_price>9.58</regular_price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/5409074477.png</image>
-    <beer_description>Towers pours a hazy golden yellow with a light cap of fluffy foam. The nose hits with sticky tropical fruit and fresh strawberries. Strata, a hop variety we have rarely used in the past is quickly becoming one of our favourites. We get delicious flavours of cotton candy, fresh berries, pithy oranges, and mild pine. The sip is zippy and refreshing, with a clean bitterness that keeps everything balanced and easy to drink.</beer_description>
-    <beer_style>IPA - New England / Hazy</beer_style>
-    <beer_abv>6.5%</beer_abv>
-    <beer_volume>473 ml</beer_volume>
-    <beer_package>can</beer_package>
-    <brewery_country>Canada</brewery_country>
-    <untappd_id>6497366</untappd_id>
   </item>
   <item>
     <id>6399165</id>
@@ -10861,6 +10808,6 @@
     <date_canned>2025-03-03</date_canned>
     <untappd_id>6180169</untappd_id>
   </item>
-  <timestamp>1797849019</timestamp>
-  <gen_date>21/12/21 11:30:06</gen_date>
+  <timestamp>1797871516</timestamp>
+  <gen_date>21/12/21 17:45:05</gen_date>
 </feed>
