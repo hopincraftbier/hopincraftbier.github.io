@@ -25,6 +25,26 @@
     <bundle_skus>3618484,3891338,3948753</bundle_skus>
   </item>
   <item>
+    <id>9000000114</id>
+    <ecommerce_id>884334583</ecommerce_id>
+    <title>Emporium Microbrasserie - Triplet</title>
+    <url>https://hopincraftbier.be/products/emporium-microbrasserie-triplet</url>
+    <brewery_name>Emporium Microbrasserie</brewery_name>
+    <price>29.69</price>
+    <regular_price>31.25</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/884334583/6559650216.png</image>
+    <beer_description>The Emporium Microbrasserie - Triplet contains: - Emporium - NEIPA DE RIZIPA - New England / Hazy | 6,4% | 473 ml - Emporium - NZ NEIPAIPA - New England / Hazy | 6,8% | 473 ml - Emporium - À Fleur De NuitStout - Imperial / Double Coffee | 10% | 355 ml</beer_description>
+    <beer_style>Stout - IPA</beer_style>
+    <beer_abv>6 - 10%</beer_abv>
+    <beer_volume>Mix</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Canada</brewery_country>
+    <date_canned>2026-04-09</date_canned>
+    <beer_package_count>3</beer_package_count>
+    <beer_bundle>1</beer_bundle>
+    <bundle_skus>6684390,6684400,6684412</bundle_skus>
+  </item>
+  <item>
     <id>9000000113</id>
     <ecommerce_id>884334332</ecommerce_id>
     <title>District 96 Beer Factory - Pair</title>
@@ -6746,7 +6766,7 @@
     <url>https://hopincraftbier.be/products/messorem-demoliri-0030</url>
     <brewery_name>Messorem</brewery_name>
     <price>10.33</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/833229743/5742446746.png</image>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/833229743/6559667551.png</image>
     <beer_description>New England IPA with Riwaka, Idaho 7 &amp; Nelson Sauvin hops</beer_description>
     <beer_style>IPA - New England / Hazy</beer_style>
     <beer_abv>7%</beer_abv>
@@ -6764,7 +6784,7 @@
     <url>https://hopincraftbier.be/products/messorem-demoliri-0029</url>
     <brewery_name>Messorem</brewery_name>
     <price>10.33</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/833229742/5742461295.png</image>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/833229742/6559667330.png</image>
     <beer_description>IPA New England with Anchovy, Citra &amp; Citra Hyperboost hops</beer_description>
     <beer_style>IPA - New England / Hazy</beer_style>
     <beer_abv>7%</beer_abv>
@@ -7125,7 +7145,7 @@
     <url>https://hopincraftbier.be/products/emporium-neipa-de-riz</url>
     <brewery_name>Emporium Microbrasserie</brewery_name>
     <price>10.33</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/830574384/5717561395.png</image>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/830574384/6559655411.png</image>
     <beer_description>New England IPA with Boldness, Lorien, Strata, Strata CGX &amp; Luminous hops Oat and wheat flakes replaced with rice in a flavorful and drinkable NEIPA. Notes of citrus and passion fruit, floral and dank.</beer_description>
     <beer_style>IPA - New England / Hazy</beer_style>
     <beer_abv>6.4%</beer_abv>
@@ -7142,7 +7162,7 @@
     <url>https://hopincraftbier.be/products/emporium-nz-neipa</url>
     <brewery_name>Emporium Microbrasserie</brewery_name>
     <price>10.33</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/830574381/5717570265.png</image>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/830574381/6559667258.png</image>
     <beer_description>Anniversary release. IPA New England with Tropical Fusion, Peacharine &amp; Peacharine Hop Kief hops Big, juicy and saturated NEIPA. Explosion of peach, nectarine and lime zest, punchy finish.</beer_description>
     <beer_style>IPA - New England / Hazy</beer_style>
     <beer_abv>6.8%</beer_abv>
@@ -7176,7 +7196,7 @@
     <url>https://hopincraftbier.be/products/emporium-a-fleur-de-nuit</url>
     <brewery_name>Emporium Microbrasserie</brewery_name>
     <price>10.59</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/830574380/5717560946.png</image>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/830574380/6559655405.png</image>
     <beer_description>Anniversary release. Inspired by the classic Deadly Sin. Hot brewed with a generous amount of coffee, then recirculated over an obscene amount of Colombian Café des Femmes. More digestible and streamlined than the other BAs in the release</beer_description>
     <beer_style>Stout - Imperial / Double Coffee</beer_style>
     <beer_abv>10%</beer_abv>
@@ -7470,7 +7490,7 @@
     <url>https://hopincraftbier.be/products/district-96-political-flow</url>
     <brewery_name>District 96 Beer Factory</brewery_name>
     <price>10.67</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/828543684/5698773451.png</image>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/828543684/6559667318.png</image>
     <beer_description>Our first collab with Obercreek and super excited how it came out. We too More Flow ipa and Political Juice and mashed them togeather and this monster was born. Notes of Pineapple, Mango, Papaya, And Cream, (No Lactose Added)</beer_description>
     <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
     <beer_abv>8%</beer_abv>
@@ -9305,7 +9325,7 @@
     <url>https://hopincraftbier.be/products/district-96-snakes-in-the-park</url>
     <brewery_name>District 96 Beer Factory</brewery_name>
     <price>11.67</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/815726279/5588298965.png</image>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/815726279/6559667324.png</image>
     <beer_description>Binary arid hopped with Nelson, Moteuka, and Wakatu, Notes of dank peach rings, ripe pineapple, stone fruits. Super thick and creamy with a well balanced SNAKEFRUIT finish</beer_description>
     <beer_style>IPA - Quadruple</beer_style>
     <beer_abv>14%</beer_abv>
@@ -10836,6 +10856,6 @@
     <date_canned>2025-03-03</date_canned>
     <untappd_id>6180169</untappd_id>
   </item>
-  <timestamp>1798025417</timestamp>
-  <gen_date>23/12/23 12:30:05</gen_date>
+  <timestamp>1798026319</timestamp>
+  <gen_date>23/12/23 12:45:05</gen_date>
 </feed>
