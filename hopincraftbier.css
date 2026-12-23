@@ -1,4 +1,4 @@
-/* HopInCraftbier custom css v4.72 */
+/* HopInCraftbier custom css v4.73 */
 /** start homepage **/
 body {
     margin: auto;
@@ -380,11 +380,11 @@ div.ins-tile__product-image div.ins-tile__product-label {
     #tile-call-to-action-S4XLJn {
         div.my-12 {
             div.grid-layout-with-bleed div.grid-container-item:first-child {
-                grid-column: span 4 / span 4 !important;
+                grid-column: 1 / span 3 !important;
             }
 
             div.grid-layout-with-bleed div.grid-container-item:nth-child(2) {
-                grid-column: span 7 / span 5 !important;
+                grid-column: 7 / span 5 !important;
             }
         }
     }
