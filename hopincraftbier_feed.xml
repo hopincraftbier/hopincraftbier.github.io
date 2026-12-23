@@ -5,6 +5,48 @@
   <link>https://hopincraftbier.be</link>
   <description>Hop In Craftbier Products feed</description>
   <item>
+    <id>9000000111</id>
+    <ecommerce_id>884334580</ecommerce_id>
+    <title>Messorem Destructio - Quintet #1</title>
+    <url>https://hopincraftbier.be/products/messorem-quintet</url>
+    <brewery_name>Messorem</brewery_name>
+    <price>53.86</price>
+    <regular_price>56.7</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/884334580/6559539850.png</image>
+    <beer_description>The Messorem Destructio - Quintet #1 contains: - Destructio 0010IPA - Imperial / Double New England / Hazy | 8,5% | 473 ml - Destructio 0011IPA - Imperial / Double New England / Hazy | 8,5% | 473 ml - Destructio 0012IPA - Imperial / Double New England / Hazy | 8,5% | 473 ml - Destructio 0013IPA - Imperial / Double New England / Hazy | 8,5% | 473 ml - Destructio 0014IPA - Imperial / Double New England / Hazy | 8,5% | 473 ml</beer_description>
+    <beer_style>IPA</beer_style>
+    <beer_abv>8%</beer_abv>
+    <beer_volume>5x473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Canada</brewery_country>
+    <date_best_before>2027-06-16</date_best_before>
+    <date_canned>2026-06-16</date_canned>
+    <beer_package_count>5</beer_package_count>
+    <beer_bundle>1</beer_bundle>
+    <bundle_skus>6756729,6792527,6792529,6756725,6792526</bundle_skus>
+  </item>
+  <item>
+    <id>9000000110</id>
+    <ecommerce_id>884311880</ecommerce_id>
+    <title>Messorem Destructio - Quartet #1</title>
+    <url>https://hopincraftbier.be/products/messorem-destructio-quartet-1</url>
+    <brewery_name>Messorem</brewery_name>
+    <price>40.33</price>
+    <regular_price>43.6</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/884311880/6559515229.png</image>
+    <beer_description>The Messorem Destructio - Quartet #1 contains: - Destructio 0005IPA - Imperial / Double New England / Hazy | 8,5% | 473 ml - Destructio 0006IPA - Imperial / Double New England / Hazy | 8,5% | 473 ml - Destructio 0007IPA - Imperial / Double New England / Hazy | 8,5% | 473 ml - Destructio 0008IPA - Imperial / Double New England / Hazy | 8,5% | 473 ml</beer_description>
+    <beer_style>IPA</beer_style>
+    <beer_abv>8%</beer_abv>
+    <beer_volume>4x473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Canada</brewery_country>
+    <date_best_before>2027-02-17</date_best_before>
+    <date_canned>2026-03-18</date_canned>
+    <beer_package_count>4</beer_package_count>
+    <beer_bundle>1</beer_bundle>
+    <bundle_skus>6639386,6608082,6711674,6674731</bundle_skus>
+  </item>
+  <item>
     <id>9000000109</id>
     <ecommerce_id>884334295</ecommerce_id>
     <title>Tuletorn - Sour Pair</title>
@@ -4945,7 +4987,7 @@
     <url>https://hopincraftbier.be/products/messorem-destructio-0014</url>
     <brewery_name>Messorem</brewery_name>
     <price>11.34</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/847936099/5886765054.png</image>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/847936099/6559550795.png</image>
     <beer_description>Double IPA - Freestyle Southern Cross, Eclipse Liquid Lupulin, Nelson Sauvin</beer_description>
     <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
     <beer_abv>8.5%</beer_abv>
@@ -4963,7 +5005,7 @@
     <url>https://hopincraftbier.be/products/messorem-destructio-0013</url>
     <brewery_name>Messorem</brewery_name>
     <price>11.34</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/847937602/5886765078.png</image>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/847937602/6559550577.png</image>
     <beer_description>IPA Double New Engand with Motueka Quantum, Motueka Hyperboost, Motueka &amp; Citra hops</beer_description>
     <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
     <beer_abv>8.5%</beer_abv>
@@ -4981,7 +5023,7 @@
     <url>https://hopincraftbier.be/products/messorem-destructio-0012</url>
     <brewery_name>Messorem</brewery_name>
     <price>11.34</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/847937355/5886767288.png</image>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/847937355/6559550595.png</image>
     <beer_description>IPA Double New Engand with Citra, NZ Cascade, Waimea &amp; Cold Pressed Hop Juice hops</beer_description>
     <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
     <beer_abv>8.5%</beer_abv>
@@ -6043,7 +6085,7 @@
     <url>https://hopincraftbier.be/products/messorem-destructio-0011</url>
     <brewery_name>Messorem</brewery_name>
     <price>11.34</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/838634156/5794974170.png</image>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/838634156/6559539868.png</image>
     <beer_description>Double IPA - Riwaka, Galaxy, Motueka, Motueka Hop Kief</beer_description>
     <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
     <beer_abv>8.5%</beer_abv>
@@ -6061,7 +6103,7 @@
     <url>https://hopincraftbier.be/products/messorem-destructio-0010</url>
     <brewery_name>Messorem</brewery_name>
     <price>11.34</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/838640682/5794974158.png</image>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/838640682/6559539880.png</image>
     <beer_description>Double IPA - Motueka, Peacharine, Citra, Citra Hyperboost</beer_description>
     <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
     <beer_abv>8.5%</beer_abv>
@@ -6698,7 +6740,7 @@
     <url>https://hopincraftbier.be/products/messorem-destructio-0008</url>
     <brewery_name>Messorem</brewery_name>
     <price>11.34</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/833229225/5742461319.png</image>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/833229225/6559550631.png</image>
     <beer_description>Double IPA - Citra, Simcoe, Motueka, Motueka Hyperboost</beer_description>
     <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
     <beer_abv>8.5%</beer_abv>
@@ -7690,7 +7732,7 @@
     <brewery_name>Messorem</brewery_name>
     <price>11</price>
     <regular_price>11.00</regular_price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/827797478/5693339345.png</image>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/827797478/6559550619.png</image>
     <beer_description>IPA Double New England with Riwaka, Nelson Sauvin &amp; Kohia Nelson Hop Kief hops</beer_description>
     <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
     <beer_abv>8.5%</beer_abv>
@@ -8488,7 +8530,7 @@
     <url>https://hopincraftbier.be/products/messorem-destructio-0006</url>
     <brewery_name>Messorem</brewery_name>
     <price>10.67</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/822026769/5654607692.png</image>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/822026769/6559550837.png</image>
     <beer_description>IPA Double New England with Peacharine Hop Kief, Peacharine, Citra, Nelson Sauvin</beer_description>
     <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
     <beer_abv>8.5%</beer_abv>
@@ -9365,7 +9407,7 @@
     <url>https://hopincraftbier.be/products/messorem-destructio-0005</url>
     <brewery_name>Messorem</brewery_name>
     <price>10.59</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/812539862/5599673501.png</image>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/812539862/6559539886.png</image>
     <beer_description>IPA Double New England with Peacharine Hop Kief, Peacharine, Citra &amp; Nelson Sauvin hops</beer_description>
     <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
     <beer_abv>8.5%</beer_abv>
@@ -10734,6 +10776,6 @@
     <date_canned>2025-03-03</date_canned>
     <untappd_id>6180169</untappd_id>
   </item>
-  <timestamp>1798010119</timestamp>
-  <gen_date>23/12/23 08:15:06</gen_date>
+  <timestamp>1798020919</timestamp>
+  <gen_date>23/12/23 11:15:06</gen_date>
 </feed>
