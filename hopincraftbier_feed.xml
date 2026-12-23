@@ -5,6 +5,66 @@
   <link>https://hopincraftbier.be</link>
   <description>Hop In Craftbier Products feed</description>
   <item>
+    <id>9000000115</id>
+    <ecommerce_id>884311885</ecommerce_id>
+    <title>Phase Three Brewing - Triplet</title>
+    <url>https://hopincraftbier.be/products/phase-three-brewing-triplet</url>
+    <brewery_name>Phase Three Brewing</brewery_name>
+    <price>29.46</price>
+    <regular_price>31.01</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/884311885/6559655369.png</image>
+    <beer_description>The Phase Three Brewing - Triplet contains: - Phase Three - PixelIPA - New England / Hazy | 6,5% | 473 ml - Phase Three - Double PixelIPA - Imperial / Double New England / Hazy | 8% | 473 ml - Phase Three - Triple PixelIPA - Triple New England / Hazy | 10% | 473 ml</beer_description>
+    <beer_style>IPA</beer_style>
+    <beer_abv>6 - 10%</beer_abv>
+    <beer_volume>3x473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>United States</brewery_country>
+    <date_canned>2026-04-07</date_canned>
+    <beer_package_count>3</beer_package_count>
+    <beer_bundle>1</beer_bundle>
+    <bundle_skus>3618484,3891338,3948753</bundle_skus>
+  </item>
+  <item>
+    <id>9000000113</id>
+    <ecommerce_id>884334332</ecommerce_id>
+    <title>District 96 Beer Factory - Pair</title>
+    <url>https://hopincraftbier.be/products/district-96-beer-factory-pair</url>
+    <brewery_name>District 96 Beer Factory</brewery_name>
+    <price>21.22</price>
+    <regular_price>22.34</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/884334332/6559650204.png</image>
+    <beer_description>The District 96 Beer Factory - Pair contains: - District 96 - Political FlowIPA - Imperial / Double New England / Hazy | 8% | 473 ml - District 96 - Snakes In the ParkIPA - Quadruple | 14% | 473 ml</beer_description>
+    <beer_style>IPA</beer_style>
+    <beer_abv>8 - 14%</beer_abv>
+    <beer_volume>2x473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>United States</brewery_country>
+    <beer_package_count>2</beer_package_count>
+    <beer_bundle>1</beer_bundle>
+    <bundle_skus>3683189,4606731</bundle_skus>
+  </item>
+  <item>
+    <id>9000000112</id>
+    <ecommerce_id>884311883</ecommerce_id>
+    <title>Messorem Demoliri - Pair #1</title>
+    <url>https://hopincraftbier.be/products/messorem-demoliri-pair-1</url>
+    <brewery_name>Messorem</brewery_name>
+    <price>19.63</price>
+    <regular_price>20.66</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/884311883/6559648699.png</image>
+    <beer_description>The Messorem Demoliri - Pair #1 contains: - Demoliri 0029IPA - New England / Hazy | 7% | 473 ml - Demoliri 0030IPA - New England / Hazy | 7% | 473 ml</beer_description>
+    <beer_style>IPA</beer_style>
+    <beer_abv>7%</beer_abv>
+    <beer_volume>2x473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Canada</brewery_country>
+    <date_best_before>2027-05-19</date_best_before>
+    <date_canned>2026-05-19</date_canned>
+    <beer_package_count>2</beer_package_count>
+    <beer_bundle>1</beer_bundle>
+    <bundle_skus>6723559,6723560</bundle_skus>
+  </item>
+  <item>
     <id>9000000111</id>
     <ecommerce_id>884334580</ecommerce_id>
     <title>Messorem Destructio - Quintet #1</title>
@@ -10776,6 +10836,6 @@
     <date_canned>2025-03-03</date_canned>
     <untappd_id>6180169</untappd_id>
   </item>
-  <timestamp>1798020919</timestamp>
-  <gen_date>23/12/23 11:15:06</gen_date>
+  <timestamp>1798025417</timestamp>
+  <gen_date>23/12/23 12:30:05</gen_date>
 </feed>
