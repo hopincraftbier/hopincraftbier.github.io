@@ -3743,24 +3743,6 @@
     <untappd_id>6780372</untappd_id>
   </item>
   <item>
-    <id>6808030</id>
-    <ecommerce_id>859911351</ecommerce_id>
-    <title>Simulation</title>
-    <url>https://hopincraftbier.be/products/track-simulation</url>
-    <brewery_name>Track Brewing Company</brewery_name>
-    <price>7.79</price>
-    <regular_price>9.17</regular_price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/859911351/6191174268.png</image>
-    <beer_description>A Citra trifecta is supported by Simcoe and a smattering of Galaxy, bringing bucketloads of lime, passionfruit, grapefruit and pine to this DIPA, with delicate grassy notes and a satisfying allium quality that tempers the fruitiness and brings everything into balance.</beer_description>
-    <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
-    <beer_abv>8%</beer_abv>
-    <beer_volume>440 ml</beer_volume>
-    <beer_package>can</beer_package>
-    <brewery_country>England</brewery_country>
-    <date_best_before>2027-01-07</date_best_before>
-    <untappd_id>6808030</untappd_id>
-  </item>
-  <item>
     <id>6834542</id>
     <ecommerce_id>859911583</ecommerce_id>
     <title>Repertoire</title>
@@ -5614,44 +5596,6 @@
     <untappd_id>6729656</untappd_id>
   </item>
   <item>
-    <id>6729664</id>
-    <ecommerce_id>841645950</ecommerce_id>
-    <title>Innocence</title>
-    <url>https://hopincraftbier.be/products/cloudwater-innocence</url>
-    <brewery_name>Cloudwater Brew Co.</brewery_name>
-    <price>7.36</price>
-    <regular_price>9.82</regular_price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/841645950/6417188556.png</image>
-    <beer_description>An exploration in elevated classics &amp; refined dankness. For this split batch West Coast DIPA, we’ve gone down a fruitier route, introducing luscious peach and tropical notes. By using Nectaron, a New Zealand hop that delivers vibrant, fruit-forward flavours, we have paired these sweeter notes with the traditional resinous and crisp characteristics of the style. A touch of Centennial is also added for a floral and earthy balance, creating a unique fusion of classic and modern.</beer_description>
-    <beer_style>IPA - Imperial / Double</beer_style>
-    <beer_abv>8%</beer_abv>
-    <beer_volume>440 ml</beer_volume>
-    <beer_package>can</beer_package>
-    <brewery_country>England</brewery_country>
-    <date_best_before>2026-12-22</date_best_before>
-    <date_canned>2026-06-22</date_canned>
-    <untappd_id>6729664</untappd_id>
-  </item>
-  <item>
-    <id>6729660</id>
-    <ecommerce_id>841644679</ecommerce_id>
-    <title>Haunted</title>
-    <url>https://hopincraftbier.be/products/cloudwater-haunted</url>
-    <brewery_name>Cloudwater Brew Co.</brewery_name>
-    <price>7.38</price>
-    <regular_price>9.84</regular_price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/841644679/6417188310.png</image>
-    <beer_description>An exploration in elevated classics &amp; refined dankness. Taking cues from one of our favourite hop pairings, we’ve explored how dank, resinous varieties can be elevated within pine-forward profiles. In this split batch West Coast DIPA, we've leaned into a different fruit-forward expression, highlighting the delicate white wine and crushed gooseberry characteristics of Nelson Sauvin. These are then perfectly complemented by the soft mango, blueberry, and earthy pine notes of Mosaic</beer_description>
-    <beer_style>IPA - Imperial / Double</beer_style>
-    <beer_abv>8%</beer_abv>
-    <beer_volume>440 ml</beer_volume>
-    <beer_package>can</beer_package>
-    <brewery_country>England</brewery_country>
-    <date_best_before>2026-12-24</date_best_before>
-    <date_canned>2026-06-24</date_canned>
-    <untappd_id>6729660</untappd_id>
-  </item>
-  <item>
     <id>6681759</id>
     <ecommerce_id>841647945</ecommerce_id>
     <title>Essence</title>
@@ -6704,24 +6648,6 @@
     <date_best_before>2027-02-07</date_best_before>
     <date_canned>2027-02-07</date_canned>
     <untappd_id>6689037</untappd_id>
-  </item>
-  <item>
-    <id>6655592</id>
-    <ecommerce_id>834468036</ecommerce_id>
-    <title>Fear and Ego (collab Ārpus)</title>
-    <url>https://hopincraftbier.be/products/rivington-fear-and-ego</url>
-    <brewery_name>Rivington Brewing Co</brewery_name>
-    <price>11.35</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/834468036/5766069184.png</image>
-    <beer_description>A Triple IPA brewed with our mates from Arpus Brewing in Latvia. Hopped with Mosaic, Citra, Mosaic Cryo, Citra Cryo, Mosaic Dynaboost &amp; Citra Hyperboost</beer_description>
-    <beer_style>IPA - Triple</beer_style>
-    <beer_abv>10%</beer_abv>
-    <beer_volume>500 ml</beer_volume>
-    <beer_package>can</beer_package>
-    <brewery_country>England</brewery_country>
-    <date_best_before>2027-01-23</date_best_before>
-    <date_canned>2026-04-23</date_canned>
-    <untappd_id>6655592</untappd_id>
   </item>
   <item>
     <id>5721027</id>
@@ -9267,24 +9193,6 @@
     <untappd_id>6543423</untappd_id>
   </item>
   <item>
-    <id>6577155</id>
-    <ecommerce_id>816187535</ecommerce_id>
-    <title>Cronos And the Infinite Hoppiness (collab Mogwaï&amp; Les Danaïdes &amp; Hôp[i])</title>
-    <url>https://hopincraftbier.be/products/independent-cronos-and-the-infinite-hoppiness</url>
-    <brewery_name>Independent Beer Company</brewery_name>
-    <price>6.49</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/816187535/5584457432.png</image>
-    <beer_description>After the insane brew produced by our friends at L’Instant (a Triple NEIPA with 20 hops) and the 90-minute IPA we brewed with our buddies at Hôp[i], we definitely needed a 120-minute Imperial West Coast IPA to stand up to the comparison. Brewed in Dijon, without mustard, this is nothing less than a massive combination of Columbus, Centennial, Amarillo, Chinook, Simcoe, and Warrior hops that have been dabbled in this heavy West Coast IPA. The bitterness is incredibly smooth with a beautiful aromatic attack from the Simcoe and Centennial, then it develops into resin and hoppy notes, finishing with a bitter orange-resin aftertaste! It's warming without being boozy, and with just the right amount of malt structure to support the hoppy intensity.</beer_description>
-    <beer_style>IPA - Imperial / Double</beer_style>
-    <beer_abv>9%</beer_abv>
-    <beer_volume>440 ml</beer_volume>
-    <beer_package>can</beer_package>
-    <brewery_country>France</brewery_country>
-    <date_best_before>2027-01-20</date_best_before>
-    <date_canned>2026-01-20</date_canned>
-    <untappd_id>6577155</untappd_id>
-  </item>
-  <item>
     <id>6593999</id>
     <ecommerce_id>815716997</ecommerce_id>
     <title>Orange Blaster</title>
@@ -9742,23 +9650,6 @@
     <untappd_id>6552171</untappd_id>
   </item>
   <item>
-    <id>3039829</id>
-    <ecommerce_id>806411460</ecommerce_id>
-    <title>Hydra | Raspberry + Strawberry + Pink Guava</title>
-    <url>https://hopincraftbier.be/products/mortalis-hydra-raspberry-strawberry-pink-guava</url>
-    <brewery_name>Mortalis Brewing Company</brewery_name>
-    <price>10.69</price>
-    <regular_price>12.58</regular_price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/5501239745.png</image>
-    <beer_description>This Fruited Smoothie Sour blends raspberries, strawberry and pink guava together to form just one of this monster’s many heads. Keep your eyes peeled for even more flavor combinations.</beer_description>
-    <beer_style>Sour - Smoothie / Pastry</beer_style>
-    <beer_abv>7%</beer_abv>
-    <beer_volume>473 ml</beer_volume>
-    <beer_package>can</beer_package>
-    <brewery_country>United States</brewery_country>
-    <untappd_id>3039829</untappd_id>
-  </item>
-  <item>
     <id>1802264</id>
     <ecommerce_id>806411459</ecommerce_id>
     <title>whiteferrari</title>
@@ -9895,24 +9786,6 @@
     <untappd_id>5609464</untappd_id>
   </item>
   <item>
-    <id>4313222</id>
-    <ecommerce_id>801936385</ecommerce_id>
-    <title>Citadelle</title>
-    <url>https://hopincraftbier.be/products/brasserie-du-bas-canada-citadelle</url>
-    <brewery_name>Brasserie du Bas-Canada</brewery_name>
-    <price>8.43</price>
-    <regular_price>11.24</regular_price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/5450245031.png</image>
-    <beer_description>DIPA with houblons Nectaron, Galaxy, Mosaic and Simcoe</beer_description>
-    <beer_style>IPA - Imperial / Double</beer_style>
-    <beer_abv>8%</beer_abv>
-    <beer_volume>473 ml</beer_volume>
-    <beer_package>can</beer_package>
-    <brewery_country>Canada</brewery_country>
-    <date_canned>2025-12-23</date_canned>
-    <untappd_id>4313222</untappd_id>
-  </item>
-  <item>
     <id>6250105</id>
     <ecommerce_id>801935103</ecommerce_id>
     <title>BBA Twice As Lonely (2025)</title>
@@ -9945,24 +9818,6 @@
     <brewery_country>Canada</brewery_country>
     <date_canned>2025-11-19</date_canned>
     <untappd_id>6501889</untappd_id>
-  </item>
-  <item>
-    <id>6558377</id>
-    <ecommerce_id>798972867</ecommerce_id>
-    <title>Kiwi (2026)</title>
-    <url>https://hopincraftbier.be/products/badlands-kiwi-2026</url>
-    <brewery_name>Badlands Brewing Company</brewery_name>
-    <price>8.99</price>
-    <regular_price>10.58</regular_price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/5409421850.png</image>
-    <beer_description>New Zealand produces some of the finest hops in the world. Their growing region has a character unlike any other in the hop world and we are exceptionally smitten by it. Some of our favorite varieties to blend with come from the region, which is why we wanted to brew a beer that was aggressively hopped with some of our favy mcfavorites, and the results are sublime. Dry hopped with the holy New Zealand trifecta of Nelson Sauvin, Riwaka, and Motueka all hand selected from our friends at Freestyle hops. We taste heaven… but also gooseberry, lime, tropical fruit and dank berries. Perennially one of our favorite beers of the year.</beer_description>
-    <beer_style>IPA - New Zealand</beer_style>
-    <beer_abv>6.5%</beer_abv>
-    <beer_volume>473 ml</beer_volume>
-    <beer_package>can</beer_package>
-    <brewery_country>Canada</brewery_country>
-    <date_canned>2026-01-07</date_canned>
-    <untappd_id>6558377</untappd_id>
   </item>
   <item>
     <id>6497918</id>
@@ -10856,6 +10711,6 @@
     <date_canned>2025-03-03</date_canned>
     <untappd_id>6180169</untappd_id>
   </item>
-  <timestamp>1798026319</timestamp>
-  <gen_date>23/12/23 12:45:05</gen_date>
+  <timestamp>1798186471</timestamp>
+  <gen_date>25/12/25 09:14:17</gen_date>
 </feed>
