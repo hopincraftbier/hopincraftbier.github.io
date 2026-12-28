@@ -5,6 +5,126 @@
   <link>https://hopincraftbier.be</link>
   <description>Hop In Craftbier Products feed</description>
   <item>
+    <id>9000000121</id>
+    <ecommerce_id>884604919</ecommerce_id>
+    <title>Counterpart Brewing - Triplet</title>
+    <url>https://hopincraftbier.be/products/counterpart-brewing-triplet</url>
+    <brewery_name>Counterpart Brewing</brewery_name>
+    <price>32.01</price>
+    <regular_price>33.69</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/884604919/6566497782.png</image>
+    <beer_description>The Counterpart Brewing - Triplet contains: - Counterpart - Dead Sea 2IPA - New England / Hazy | 6,5% | 473 ml - Counterpart - Dream TakerIPA - Imperial / Double New England / Hazy | 8,2% | 473 ml - Counterpart - Strange BeastIPA - Triple New England / Hazy | 10% | 473 ml</beer_description>
+    <beer_style>IPA</beer_style>
+    <beer_abv>6 - 10%</beer_abv>
+    <beer_volume>3x473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Canada</brewery_country>
+    <date_canned>2026-03-03</date_canned>
+    <beer_package_count>3</beer_package_count>
+    <beer_bundle>1</beer_bundle>
+    <bundle_skus>6623282,6614574,6623284</bundle_skus>
+  </item>
+  <item>
+    <id>9000000120</id>
+    <ecommerce_id>884612531</ecommerce_id>
+    <title>Brasserie du Bas-Canada - Quartet #3</title>
+    <url>https://hopincraftbier.be/products/brasserie-du-bas-canada-quartet-3</url>
+    <brewery_name>Brasserie du Bas-Canada</brewery_name>
+    <price>45.31</price>
+    <regular_price>47.69</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/884612531/6566506012.png</image>
+    <beer_description>The Brasserie du Bas-Canada - Quartet #3 contains: - HYPA #9IPA - American | 6,5% | 473 ml - Voyage Au Centre De La TerreIPA - Imperial / Double | 8,2% | 473 ml - TempestasIPA - Triple | 10% | 473 ml - CassiopéeIPA - Quadruple | 11,3% | 473 ml</beer_description>
+    <beer_style>IPA</beer_style>
+    <beer_abv>6 - 11%</beer_abv>
+    <beer_volume>4x473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Canada</brewery_country>
+    <date_canned>2026-04-07</date_canned>
+    <beer_package_count>4</beer_package_count>
+    <beer_bundle>1</beer_bundle>
+    <bundle_skus>2939170,5608212,6006236,6689862</bundle_skus>
+  </item>
+  <item>
+    <id>9000000119</id>
+    <ecommerce_id>884612528</ecommerce_id>
+    <title>Brasserie du Bas-Canada - Quartet #2</title>
+    <url>https://hopincraftbier.be/products/brasserie-du-bas-canada-quartet-2</url>
+    <brewery_name>Brasserie du Bas-Canada</brewery_name>
+    <price>43.41</price>
+    <regular_price>45.69</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/884612528/6566479696.png</image>
+    <beer_description>The Brasserie du Bas-Canada - Quartet #2 contains: - HYPA #6IPA - American | 6,5% | 473 ml - MirageIPA - Imperial / Double | 8% | 473 ml - Double Dry Hopped #GatineauIsTrendingIPA - Triple | 10% | 473 ml - Néréide #2IPA - Triple New England / Hazy | 10% | 473 ml</beer_description>
+    <beer_style>IPA</beer_style>
+    <beer_abv>6 - 10%</beer_abv>
+    <beer_volume>4x473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Canada</brewery_country>
+    <date_canned>2026-03-05</date_canned>
+    <beer_package_count>4</beer_package_count>
+    <beer_bundle>1</beer_bundle>
+    <bundle_skus>2818499,3527021,5364961,6656962</bundle_skus>
+  </item>
+  <item>
+    <id>9000000118</id>
+    <ecommerce_id>884604905</ecommerce_id>
+    <title>Brasserie du Bas-Canada - Quartet #1</title>
+    <url>https://hopincraftbier.be/products/brasserie-du-bas-canada-quartet-1</url>
+    <brewery_name>Brasserie du Bas-Canada</brewery_name>
+    <price>42.65</price>
+    <regular_price>46.36</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/884604905/6566479670.png</image>
+    <beer_description>The Brasserie du Bas-Canada - Quartet #1 contains: - HYPA #5IPA - American | 6,5% | 473 ml - CrépusculeIPA - Imperial / Double | 8,2% | 473 ml - Brisa AltaIPA - Triple | 10% | 473 ml - AquilonIPA - Quadruple | 11,3% | 473 ml</beer_description>
+    <beer_style>IPA</beer_style>
+    <beer_abv>6 - 11%</beer_abv>
+    <beer_volume>4x473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Canada</brewery_country>
+    <date_canned>2026-01-29</date_canned>
+    <beer_package_count>4</beer_package_count>
+    <beer_bundle>1</beer_bundle>
+    <bundle_skus>2684455,6583617,6600139,6600111</bundle_skus>
+  </item>
+  <item>
+    <id>9000000117</id>
+    <ecommerce_id>884604886</ecommerce_id>
+    <title>Amager Bryghus - Pair</title>
+    <url>https://hopincraftbier.be/products/amager-bryghus-pair</url>
+    <brewery_name>Amager Bryghus</brewery_name>
+    <price>23.79</price>
+    <regular_price>24.53</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/884604886/6566506054.png</image>
+    <beer_description>The Amager Bryghus - Pair contains: - Double Black Mash (2026) OriginalStout - Imperial / Double | 12% | 440 ml - Double Black Mash (2026) Maple Syrup Barrel Aged EditionStout - Imperial / Double | 12,5% | 440 ml</beer_description>
+    <beer_style>Stout</beer_style>
+    <beer_abv>12%</beer_abv>
+    <beer_volume>2x440 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Denmark</brewery_country>
+    <date_best_before>2031-04-01</date_best_before>
+    <beer_package_count>2</beer_package_count>
+    <beer_bundle>1</beer_bundle>
+    <bundle_skus>6632091,6632097</bundle_skus>
+  </item>
+  <item>
+    <id>9000000116</id>
+    <ecommerce_id>884601726</ecommerce_id>
+    <title>Outer Range Brewing Co. - Triplet</title>
+    <url>https://hopincraftbier.be/products/outer-range-brewing-co-triplet</url>
+    <brewery_name>Outer Range Brewing Co.</brewery_name>
+    <price>19.34</price>
+    <regular_price>21.49</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/884601726/6566506038.png</image>
+    <beer_description>The Outer Range Brewing Co. - Triplet contains: - Outer Range - Over SeasIPA - Hazy | 7% | 440 ml - Outer Range - MoonlineIPA - Imperial / Double New England / Hazy | 7,7% | 440 ml - Outer Range - Super SendyIPA - Imperial / Double New England / Hazy | 8% | 440 ml</beer_description>
+    <beer_style>IPA</beer_style>
+    <beer_abv>7 - 8%</beer_abv>
+    <beer_volume>3x440 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>France</brewery_country>
+    <date_best_before>2027-01-13</date_best_before>
+    <beer_package_count>3</beer_package_count>
+    <beer_bundle>1</beer_bundle>
+    <bundle_skus>6711616,6657936,6614048</bundle_skus>
+  </item>
+  <item>
     <id>9000000115</id>
     <ecommerce_id>884311885</ecommerce_id>
     <title>Phase Three Brewing - Triplet</title>
@@ -7025,7 +7145,7 @@
     <url>https://hopincraftbier.be/products/outer-range-over-seas-collab-messorem</url>
     <brewery_name>Outer Range Brewing Co.</brewery_name>
     <price>7.01</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/830559479/5815302423.png</image>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/830559479/6566517768.png</image>
     <beer_description>Collab with Messorem Hops: Citra • Motueka • Riwaka Tasting Notes: Pineapple • Orange Zest • Mango ABV: 7.0%</beer_description>
     <beer_style>IPA - Hazy</beer_style>
     <beer_abv>7%</beer_abv>
@@ -7246,7 +7366,7 @@
     <url>https://hopincraftbier.be/products/outer-range-super-sendy</url>
     <brewery_name>Outer Range Brewing Co.</brewery_name>
     <price>7.24</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/830479102/5716018204.png</image>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/830479102/6566517756.png</image>
     <beer_description>Hops: Citra • Mosaic • Nelson Tasting Notes: Huell Melon • Pineapple • Dragon Fruit</beer_description>
     <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
     <beer_abv>8%</beer_abv>
@@ -7264,7 +7384,7 @@
     <brewery_name>Outer Range Brewing Co.</brewery_name>
     <price>6.15</price>
     <regular_price>7.24</regular_price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/830479101/5716019229.png</image>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/830479101/6566506078.png</image>
     <beer_description>Moonline - Hazy DIPA - In Collaboration with Barthaas Hops: Luna • Galaxy Prisma • Vic Secret Tasting Notes: Mango • Passion Fruits • Pine</beer_description>
     <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
     <beer_abv>7.7%</beer_abv>
@@ -7928,7 +8048,7 @@
     <url>https://hopincraftbier.be/products/brasserie-du-bas-canada-voyage-au-centre-de-la-terre</url>
     <brewery_name>Brasserie du Bas-Canada</brewery_name>
     <price>11.34</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/827776231/5693297287.png</image>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/827776231/6566517786.png</image>
     <beer_description>Double India Pale with Peachrine, Citra &amp; Galaxy hops</beer_description>
     <beer_style>IPA - Imperial / Double</beer_style>
     <beer_abv>8.2%</beer_abv>
@@ -7945,7 +8065,7 @@
     <url>https://hopincraftbier.be/products/brasserie-du-bas-canada-tempestas</url>
     <brewery_name>Brasserie du Bas-Canada</brewery_name>
     <price>12.34</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/827778285/5693296082.png</image>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/827778285/6566517780.png</image>
     <beer_description>Triple IPA with Citra, Southern Cross, Ella &amp; Citra Incognito hops</beer_description>
     <beer_style>IPA - Triple</beer_style>
     <beer_abv>10%</beer_abv>
@@ -8745,7 +8865,7 @@
     <url>https://hopincraftbier.be/products/counterpart-dream-taker</url>
     <brewery_name>Counterpart Brewing</brewery_name>
     <price>11.34</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/821991287/5654651916.png</image>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/821991287/6566479732.png</image>
     <beer_description>Hazy Double IPA w/ Peacharine, Southern Cross, Riwaka &amp; Maui Nelson Hop Kief brewed in collaboration w/ Sir John Bright and punchy, brimming with flavours of ripe papaya, peach, cantaloupe, lychee and passionfruit with a silky mouthfeel.</beer_description>
     <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
     <beer_abv>8.2%</beer_abv>
@@ -8914,7 +9034,7 @@
     <url>https://hopincraftbier.be/products/counterpart-strange-beast-820758582</url>
     <brewery_name>Counterpart Brewing</brewery_name>
     <price>12.01</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/820758582/5629374783.png</image>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/820758582/6566479744.png</image>
     <beer_description>Hazy Triple IPA w/ Nelson Bliss, Superdelic &amp; Southern Cross brewed in collaboration w/ Nano Cinco Tropical nectar, chock full of juicy cantaloupe, peach, lychee, sauv blanc and passionfruit with an ultra lush, creamy mouthfeel.</beer_description>
     <beer_style>IPA - Triple New England / Hazy</beer_style>
     <beer_abv>10%</beer_abv>
@@ -8931,7 +9051,7 @@
     <url>https://hopincraftbier.be/products/counterpart-dead-sea-2</url>
     <brewery_name>Counterpart Brewing</brewery_name>
     <price>10.34</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/820758581/5629360993.png</image>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/820758581/6566479738.png</image>
     <beer_description>Hazy IPA w/ Nelson Sauvin, Peacharine, Motueka &amp; Peacharine Hop Kief brewed in collaboration w/ Le Ketch Full and creamy, bursting with fresh nectarine and peach, white grape, lemon-lime candy, passionfruit and pineapple juice.</beer_description>
     <beer_style>IPA - New England / Hazy</beer_style>
     <beer_abv>6.5%</beer_abv>
@@ -10752,6 +10872,6 @@
     <date_canned>2025-03-03</date_canned>
     <untappd_id>6180169</untappd_id>
   </item>
-  <timestamp>1798395319</timestamp>
-  <gen_date>27/12/27 19:15:05</gen_date>
+  <timestamp>1798453817</timestamp>
+  <gen_date>28/12/28 11:30:05</gen_date>
 </feed>
