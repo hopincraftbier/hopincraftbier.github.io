@@ -10217,23 +10217,6 @@
     <untappd_id>6441702</untappd_id>
   </item>
   <item>
-    <id>40890</id>
-    <ecommerce_id>793369572</ecommerce_id>
-    <title>Barrel-Aged Ten FIDY®</title>
-    <url>https://hopincraftbier.be/products/oskar-blues-r-barrel-aged-ten-fidy-r</url>
-    <brewery_name>Oskar Blues Brewery®</brewery_name>
-    <price>9.18</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/5330804306.png</image>
-    <beer_description>Aged through four seasons and from a blend of the top Bourbons around, this Ten Fidy has morphed into a monster of cranked up flavor. Espresso, burnt sugar, rich chocolate, caramel notes are now driving alongside the vanilla, oak, bourbon from the barrel and been smoothed out during maturation. Even at 12.9% (75 IBUs) it is cool and drinkable, letting each sip add more and more complexity.</beer_description>
-    <beer_style>Stout - Imperial / Double</beer_style>
-    <beer_abv>12.5%</beer_abv>
-    <beer_volume>355 ml</beer_volume>
-    <beer_package>can</beer_package>
-    <brewery_country>United States</brewery_country>
-    <date_canned>2025-08-25</date_canned>
-    <untappd_id>40890</untappd_id>
-  </item>
-  <item>
     <id>3485002</id>
     <ecommerce_id>793369571</ecommerce_id>
     <title>Imperial Smells Like Bean Spirit - Pecan Pie</title>
@@ -10418,22 +10401,6 @@
     <beer_package>bottle</beer_package>
     <brewery_country>United States</brewery_country>
     <untappd_id>6379068</untappd_id>
-  </item>
-  <item>
-    <id>6320572</id>
-    <ecommerce_id>786917091</ecommerce_id>
-    <title>Cold Woods (Ghost COLD WOODS)</title>
-    <url>https://hopincraftbier.be/products/adroit-theory-cold-woods-ghost-cold-woods</url>
-    <brewery_name>Adroit Theory</brewery_name>
-    <price>11.62</price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/5236602374.webp</image>
-    <beer_description>We decided that this barleywine was worth a re-brew, especially since it has such a badass label. The brew team has gone to great lengths to take this beer to the next level, and we KNOW you're all going to love it! Think you're not a barleywine fan? Think again! Full, semi-sweet, and chewy body with a sticky texture offering malt driven notes of honey, toffee, and stone fruit with just enough bitterness for balance.</beer_description>
-    <beer_style>Barleywine - English</beer_style>
-    <beer_abv>12%</beer_abv>
-    <beer_volume>473 ml</beer_volume>
-    <beer_package>can</beer_package>
-    <brewery_country>United States</brewery_country>
-    <untappd_id>6320572</untappd_id>
   </item>
   <item>
     <id>6416326</id>
@@ -10802,24 +10769,6 @@
     <untappd_id>6194337</untappd_id>
   </item>
   <item>
-    <id>6194343</id>
-    <ecommerce_id>751543257</ecommerce_id>
-    <title>Vanilla Coffee Bourbon Barrel Dark Apparition (2025)</title>
-    <url>https://hopincraftbier.be/products/jackie-os-vanilla-coffee-bourbon-barrel-dark-apparition-2025</url>
-    <brewery_name>Jackie O’s Brewery</brewery_name>
-    <price>15.57</price>
-    <regular_price>18.32</regular_price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/751543257/4930059442.png</image>
-    <beer_description>Seven malts were used to create deep flavors of coffee, chocolate, caramel, and molasses. A hint of bitterness and herbal character from carefully selected European and American hops help support the monolithic maltiness. This special batch was aged in bourbon barrels and conditioned on Malagasy vanilla beans and whole Thunderkiss espresso beans. This year’s vintage of Vanilla Coffee Bourbon Barrel Dark Apparition was aged in select Wild Turkey, Knob Creek and Willett barrels ranging from 13 to 26 months and conditioned on the Thuderkiss Espresso Blend and a blend of Tahitian and Madagascar vanilla beans.</beer_description>
-    <beer_style>Stout - Russian Imperial</beer_style>
-    <beer_abv>14.6%</beer_abv>
-    <beer_volume>355 ml</beer_volume>
-    <beer_package>can</beer_package>
-    <brewery_country>United States</brewery_country>
-    <date_canned>2025-02-27</date_canned>
-    <untappd_id>6194343</untappd_id>
-  </item>
-  <item>
     <id>5342038</id>
     <ecommerce_id>751543256</ecommerce_id>
     <title>Churro Puffs</title>
@@ -10872,6 +10821,6 @@
     <date_canned>2025-03-03</date_canned>
     <untappd_id>6180169</untappd_id>
   </item>
-  <timestamp>1798453817</timestamp>
-  <gen_date>28/12/28 11:30:05</gen_date>
+  <timestamp>1798490719</timestamp>
+  <gen_date>28/12/28 21:45:05</gen_date>
 </feed>
