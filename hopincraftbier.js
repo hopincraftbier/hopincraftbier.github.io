@@ -1,4 +1,4 @@
-const version = 'v8.25';
+const version = 'v8.26';
 let currentLanguage;
 
 const txtNl1 = '<div class="dtooltip"><p class="hover question">Kortingscoupon</p><p class="dtooltiptext">Afhankelijk van de gekozen betaling en levering, kunt u een kortingscoupon krijgen die te gebruiken is bij een volgende bestelling. Voor dit bier ziet u de bedragen in deze tabel</p></div><table class="discount-table"><thead><tr class="first_header"><th></th><th colspan="2">Manier van levering</th></tr><tr><th>Manier van betaling</th><th>Afhaling</th><th>Levering</th></tr></thead><tbody><tr><td class="header">Betalen bij afhaling</td><td>€ ';
@@ -1169,11 +1169,11 @@ function setServicePointWarning(cls, txt) {
     if (x) {
         let pEl = x.querySelector(selector + ' div.ec-radiogroup__text div div span');
         if (pEl) {
-            if (x.classList.contains('ec-radiogroup__item--checked') && pEl.style.color !== '#eb5454') {
-                pEl.style.color = '#eb5454';
+            if (x.classList.contains('ec-radiogroup__item--checked') && pEl.parent.style.color !== '#eb5454') {
+                pEl.parent.style.color = '#eb5454';
             }
-            if (!x.classList.contains('ec-radiogroup__item--checked') && pEl.style.color !== 'rgb(111, 111, 111)') {
-                pEl.style.color = 'rgb(111, 111, 111)';
+            if (!x.classList.contains('ec-radiogroup__item--checked') && pEl.parent.style.color !== 'rgb(111, 111, 111)') {
+                pEl.parent.style.color = 'rgb(111, 111, 111)';
             }
             return;
         }
