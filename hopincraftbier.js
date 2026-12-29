@@ -1,4 +1,4 @@
-const version = 'v8.22';
+const version = 'v8.23';
 let currentLanguage;
 
 const txtNl1 = '<div class="dtooltip"><p class="hover question">Kortingscoupon</p><p class="dtooltiptext">Afhankelijk van de gekozen betaling en levering, kunt u een kortingscoupon krijgen die te gebruiken is bij een volgende bestelling. Voor dit bier ziet u de bedragen in deze tabel</p></div><table class="discount-table"><thead><tr class="first_header"><th></th><th colspan="2">Manier van levering</th></tr><tr><th>Manier van betaling</th><th>Afhaling</th><th>Levering</th></tr></thead><tbody><tr><td class="header">Betalen bij afhaling</td><td>€ ';
@@ -1152,9 +1152,9 @@ function setServicePointWarnings() {
     }
     document.querySelectorAll('div.ec-cart-step__section label.ec-radiogroup__item div.ec-radiogroup__title').forEach(function(it) {
         let origTitleTxt = it.innerHTML;
-        let titleTxt = origTitleTxt.replace('BPost ', '<img src="https://hopincraftbier.github.io/bpost.svg" height="40px" width="40px" style="margin:0;">&nbsp;')
-            .replace('PostNL ', '<img src="https://hopincraftbier.github.io/postnl.svg" height="25px" width="25px" style="margin:0;">&nbsp;')
-            .replace('DPD ', '<img src="https://hopincraftbier.github.io/DPD.png" height="25px" width="56px" style="margin:0;">&nbsp;');
+        let titleTxt = origTitleTxt.replace('BPost ', '<img src="https://hopincraftbier.github.io/bpost.svg" height="40px" width="40px" style="margin:0;max-height:40px;max-width:40px;display:inline;">&nbsp;')
+            .replace('PostNL ', '<img src="https://hopincraftbier.github.io/postnl.svg" height="25px" width="25px" style="margin:0;max-height:25px;max-width:25px;display:inline;">&nbsp;')
+            .replace('DPD ', '<img src="https://hopincraftbier.github.io/DPD.png" height="25px" width="56px" style="margin:0;max-height:25px;max-width:56px;display:inline;">&nbsp;');
 
         if (origTitleTxt !== titleTxt) {
             it.innerHTML = titleTxt;
@@ -1179,7 +1179,7 @@ function setServicePointWarning(cls, txt) {
         }
         log('x ' + x);
         pEl = document.createElement('div');
-        pEl.setAttribute('style', 'display: inline-flex !important; font-size: 14px !important; margin-bottom: 0 !important;');
+        pEl.setAttribute('style', 'font-size: 14px !important; margin-bottom: 0 !important;');
         log('classList' + x.classList);
         if (x.classList.contains('ec-radiogroup__item--checked')) {
             pEl.style.color = '#eb5454';
