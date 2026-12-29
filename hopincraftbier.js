@@ -1,4 +1,4 @@
-const version = 'v8.16';
+const version = 'v8.17';
 let currentLanguage;
 
 const txtNl1 = '<div class="dtooltip"><p class="hover question">Kortingscoupon</p><p class="dtooltiptext">Afhankelijk van de gekozen betaling en levering, kunt u een kortingscoupon krijgen die te gebruiken is bij een volgende bestelling. Voor dit bier ziet u de bedragen in deze tabel</p></div><table class="discount-table"><thead><tr class="first_header"><th></th><th colspan="2">Manier van levering</th></tr><tr><th>Manier van betaling</th><th>Afhaling</th><th>Levering</th></tr></thead><tbody><tr><td class="header">Betalen bij afhaling</td><td>€ ';
@@ -13,7 +13,7 @@ const txtEn3 = '</td><td>€ ';
 const txtEn4 = '</td></tr><tr><td class="header">Online payment</td><td>€ ';
 const txtEn5 = '</td><td>€ 0</td></tr></tbody></table></div>';
 
-const countries = ['BE','NL','FR','DE','LU','ES','FI','IT','AT','LV','LT','EE','IE','PT','SE','PL','GR','RO','CZ','HU','HR', 'DK', 'SI', 'SK'];
+const countries = ['BE','NL','FR','DE','LU','ES','FI','IT','AT','LV','LT','EE','IE','PT','SE','PL','CZ','HU','HR', 'DK', 'SI', 'SK'];
 
 const FREE_SHIPPING_THRESHOLD = {
     BE: 75,
@@ -1185,7 +1185,10 @@ function setServicePointWarning(cls, txt, lng) {
 function filterCountry(value) {
     countries.forEach(function(it) {
         let c = "tbody:has(span.fi-"+it.toLowerCase()+")";
-        document.querySelector(c).setAttribute('style', 'display: table-row-group !important');
+        let i = document.querySelector(c);
+        if (i) {
+            i.setAttribute('style', 'display: table-row-group !important');
+        }
     });
     document.querySelector("div.del_info_table.belned").setAttribute('style', 'display: block !important');
     document.querySelector("#tile-custom-code-kkLSia").setAttribute('style', 'display: block !important');
