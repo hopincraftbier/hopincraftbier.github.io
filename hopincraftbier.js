@@ -1,4 +1,4 @@
-const version = 'v8.17';
+const version = 'v8.20';
 let currentLanguage;
 
 const txtNl1 = '<div class="dtooltip"><p class="hover question">Kortingscoupon</p><p class="dtooltiptext">Afhankelijk van de gekozen betaling en levering, kunt u een kortingscoupon krijgen die te gebruiken is bij een volgende bestelling. Voor dit bier ziet u de bedragen in deze tabel</p></div><table class="discount-table"><thead><tr class="first_header"><th></th><th colspan="2">Manier van levering</th></tr><tr><th>Manier van betaling</th><th>Afhaling</th><th>Levering</th></tr></thead><tbody><tr><td class="header">Betalen bij afhaling</td><td>€ ';
@@ -1150,9 +1150,20 @@ function setServicePointWarnings() {
         setServicePointWarning('PostNL-postpunt-levering002fpostal-point-delivery', '!! Zorg ervoor dat u een <img src="https://hopincraftbier.github.io/postnl.svg" height="25px" width="25px" style="margin:0 5px;"><strong>PostNL-servicepunt</strong>&nbsp;selecteert, anders kan de levering vertraging oplopen !!')
         setServicePointWarning('DPD-postpunt-levering002fpostal-point-delivery', '!! Zorg ervoor dat u een <img src="https://hopincraftbier.github.io/DPD.png" height="25px" width="56px" style="margin:0 5px;"><strong>&nbsp;service point</strong>&nbsp;selecteert, anders kan de levering vertraging oplopen !!')
     }
+    document.querySelectorAll('div.ec-cart-step__section label.ec-radiogroup__item div.ec-radiogroup__title').forEach(function(it) {
+        let origTitleTxt = it.innerHTML;
+        let titleTxt = origTitleTxt.replace('BPost ', '<img src="https://hopincraftbier.github.io/bpost.svg" height="40px" width="40px" style="margin:0 5px;">&nbsp;')
+            .replace('PostNL ', '<img src="https://hopincraftbier.github.io/postnl.svg" height="25px" width="25px" style="margin:0 5px;">&nbsp;')
+            .replace('DPD ', '<img src="https://hopincraftbier.github.io/DPD.png" height="25px" width="56px" style="margin:0 5px;">&nbsp;');
+
+        if (origTitleTxt !== titleTxt) {
+            it.innerHTML = titleTxt;
+            it.setAttribute('style', 'display: flex !important');
+        }
+    });
 }
 
-function setServicePointWarning(cls, txt, lng) {
+function setServicePointWarning(cls, txt) {
     const selector = 'div.ec-cart-step--delivery label.ec-radiogroup__item--' + cls + ':not(.ec-radiogroup__item--disabled)';
     const x = document.querySelector(selector);
     if (x) {
