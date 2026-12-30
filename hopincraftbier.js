@@ -1,4 +1,4 @@
-const version = 'v8.30';
+const version = 'v8.31';
 let currentLanguage;
 
 const txtNl1 = '<div class="dtooltip"><p class="hover question">Kortingscoupon</p><p class="dtooltiptext">Afhankelijk van de gekozen betaling en levering, kunt u een kortingscoupon krijgen die te gebruiken is bij een volgende bestelling. Voor dit bier ziet u de bedragen in deze tabel</p></div><table class="discount-table"><thead><tr class="first_header"><th></th><th colspan="2">Manier van levering</th></tr><tr><th>Manier van betaling</th><th>Afhaling</th><th>Levering</th></tr></thead><tbody><tr><td class="header">Betalen bij afhaling</td><td>€ ';
@@ -1201,11 +1201,13 @@ function setServicePointWarning(cls, txt) {
 
 function filterCountry(value) {
     countries.forEach(function(it) {
-        let c = "tbody:has(span.fi-"+it.toLowerCase()+")";
-        let i = document.querySelector(c);
+        let i = document.querySelector("tbody:has(span.fi-"+it.toLowerCase()+")");
         if (i) {
             i.setAttribute('style', 'display: table-row-group !important');
         }
+        document.querySelectorAll("div.dpd_info span.dpd-"+it.toLowerCase()).forEach(function(it2) {
+            it2.setAttribute('style', 'display: inline !important');
+        });
     });
     document.querySelector("div.del_info_table.belned").setAttribute('style', 'display: block !important');
     document.querySelector("#tile-custom-code-kkLSia").setAttribute('style', 'display: block !important');
@@ -1237,7 +1239,13 @@ function filterCountry(value) {
             if (value.toLowerCase() !== it.toLowerCase()) {
                 let c = "tbody:has(span.fi-"+it.toLowerCase()+")";
                 document.querySelector(c).setAttribute('style', 'display: none !important');
+                document.querySelectorAll("div.dpd_info span.dpd-"+it.toLowerCase()).forEach(function(it2) {
+                    it2.setAttribute('style', 'display: none !important');
+                });
             }
+        });
+        document.querySelectorAll("div.dpd_info span."+getCustomerLng().toLowerCase()+".dpd-"+value.toLowerCase()).forEach(function(it2) {
+            it2.setAttribute('style', 'display: inline !important');
         });
 
         document.querySelector("div.del_info_table.belned").setAttribute('style', 'display: none !important');
