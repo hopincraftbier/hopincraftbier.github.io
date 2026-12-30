@@ -1,4 +1,4 @@
-const version = 'v8.29';
+const version = 'v8.30';
 let currentLanguage;
 
 const txtNl1 = '<div class="dtooltip"><p class="hover question">Kortingscoupon</p><p class="dtooltiptext">Afhankelijk van de gekozen betaling en levering, kunt u een kortingscoupon krijgen die te gebruiken is bij een volgende bestelling. Voor dit bier ziet u de bedragen in deze tabel</p></div><table class="discount-table"><thead><tr class="first_header"><th></th><th colspan="2">Manier van levering</th></tr><tr><th>Manier van betaling</th><th>Afhaling</th><th>Levering</th></tr></thead><tbody><tr><td class="header">Betalen bij afhaling</td><td>€ ';
@@ -13,34 +13,32 @@ const txtEn3 = '</td><td>€ ';
 const txtEn4 = '</td></tr><tr><td class="header">Online payment</td><td>€ ';
 const txtEn5 = '</td><td>€ 0</td></tr></tbody></table></div>';
 
-const countries = ['BE','NL','FR','DE','LU','ES','FI','IT','AT','LV','LT','EE','IE','PT','SE','PL','CZ','HU','HR', 'DK', 'SI', 'SK'];
-
 const FREE_SHIPPING_THRESHOLD = {
-    BE: 75,
-    NL: 75,
+    BE: 100,
+    NL: 100,
     FR: 200,
     DE: 200,
     LU: 200,
-    ES: 200,
-    IT: 200,
+    ES: 250,
+    FI: 250,
+    IT: 250,
     AT: 200,
     LV: 200,
     LT: 200,
+    EE: 250,
     IE: 200,
     PT: 200,
     SE: 200,
     PL: 200,
     CZ: 200,
+    HU: 200,
+    HR: 200,
     DK: 200,
-    FI: 200,
-    HU: 250,
-    HR: 250,
-    EE: 250,
-    GR: 250,
-    RO: 250,
-    SI: 250,
-    SK: 250,
+    SI: 200,
+    SK: 200,
 };
+
+const countries = Object.keys(FREE_SHIPPING_THRESHOLD);
 
 // let debug = false;
 // let prodMode = true;
