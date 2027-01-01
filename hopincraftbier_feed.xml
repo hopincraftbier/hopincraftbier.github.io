@@ -70,7 +70,7 @@
     <title>Brasserie du Bas-Canada - Quartet #1</title>
     <url>https://hopincraftbier.be/products/brasserie-du-bas-canada-quartet-1</url>
     <brewery_name>Brasserie du Bas-Canada</brewery_name>
-    <price>42.65</price>
+    <price>41.72</price>
     <regular_price>46.36</regular_price>
     <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/884604905/6566479670.png</image>
     <beer_description>The Brasserie du Bas-Canada - Quartet #1 contains: - HYPA #5IPA - American | 6,5% | 473 ml - CrépusculeIPA - Imperial / Double | 8,2% | 473 ml - Brisa AltaIPA - Triple | 10% | 473 ml - AquilonIPA - Quadruple | 11,3% | 473 ml</beer_description>
@@ -90,7 +90,7 @@
     <title>Amager Bryghus - Pair</title>
     <url>https://hopincraftbier.be/products/amager-bryghus-pair</url>
     <brewery_name>Amager Bryghus</brewery_name>
-    <price>23.79</price>
+    <price>23.3</price>
     <regular_price>24.53</regular_price>
     <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/884604886/6566506054.png</image>
     <beer_description>The Amager Bryghus - Pair contains: - Double Black Mash (2026) OriginalStout - Imperial / Double | 12% | 440 ml - Double Black Mash (2026) Maple Syrup Barrel Aged EditionStout - Imperial / Double | 12,5% | 440 ml</beer_description>
@@ -224,27 +224,6 @@
     <beer_package_count>5</beer_package_count>
     <beer_bundle>1</beer_bundle>
     <bundle_skus>6756729,6792527,6792529,6756725,6792526</bundle_skus>
-  </item>
-  <item>
-    <id>9000000110</id>
-    <ecommerce_id>884311880</ecommerce_id>
-    <title>Messorem Destructio - Quartet #1</title>
-    <url>https://hopincraftbier.be/products/messorem-destructio-quartet-1</url>
-    <brewery_name>Messorem</brewery_name>
-    <price>40.33</price>
-    <regular_price>43.6</regular_price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/884311880/6559515229.png</image>
-    <beer_description>The Messorem Destructio - Quartet #1 contains: - Destructio 0005IPA - Imperial / Double New England / Hazy | 8,5% | 473 ml - Destructio 0006IPA - Imperial / Double New England / Hazy | 8,5% | 473 ml - Destructio 0007IPA - Imperial / Double New England / Hazy | 8,5% | 473 ml - Destructio 0008IPA - Imperial / Double New England / Hazy | 8,5% | 473 ml</beer_description>
-    <beer_style>IPA</beer_style>
-    <beer_abv>8%</beer_abv>
-    <beer_volume>4x473 ml</beer_volume>
-    <beer_package>can</beer_package>
-    <brewery_country>Canada</brewery_country>
-    <date_best_before>2027-02-17</date_best_before>
-    <date_canned>2026-03-18</date_canned>
-    <beer_package_count>4</beer_package_count>
-    <beer_bundle>1</beer_bundle>
-    <bundle_skus>6639386,6608082,6711674,6674731</bundle_skus>
   </item>
   <item>
     <id>9000000109</id>
@@ -392,7 +371,7 @@
     <title>Mogwaï - Triplet</title>
     <url>https://hopincraftbier.be/products/mogwai-triplet</url>
     <brewery_name>Mogwaï Beer Company</brewery_name>
-    <price>17.45</price>
+    <price>16.48</price>
     <regular_price>19.39</regular_price>
     <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/884311846/6556497677.png</image>
     <beer_description>The Mogwaï - Triplet contains: - Mogwaï - Yes But Not TodayIPA - New England / Hazy | 6% | 440 ml - Mogwaï - Pretty Stable ChaosIPA - Brown | 7,3% | 440 ml - Mogwaï - Sauce Du Chef Series - Pinch of TabascoIPA - Imperial / Double New England / Hazy | 8,7% | 440 ml</beer_description>
@@ -1328,7 +1307,7 @@
     <title>Hoppy People - Triplet #1</title>
     <url>https://hopincraftbier.be/products/hoppy-people-triplet-1</url>
     <brewery_name>Hoppy People</brewery_name>
-    <price>21.99</price>
+    <price>19.68</price>
     <regular_price>23.15</regular_price>
     <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/876963501/6397066292.png</image>
     <beer_description>The Hoppy People - Triplet #1 contains: - Extratropical CycloneSour - Smoothie / Pastry | 5,3% | 440 ml - TNTIPA - Imperial / Double New England / Hazy | 8% | 440 ml - Hops With BenefitsIPA - Imperial / Double New England / Hazy | 8% | 440 ml</beer_description>
@@ -3735,6 +3714,24 @@
     <brewery_country>England</brewery_country>
     <date_best_before>2027-01-07</date_best_before>
     <untappd_id>6808030</untappd_id>
+  </item>
+  <item>
+    <id>6834542</id>
+    <ecommerce_id>859911583</ecommerce_id>
+    <title>Repertoire</title>
+    <url>https://hopincraftbier.be/products/track-repertoire</url>
+    <brewery_name>Track Brewing Company</brewery_name>
+    <price>7.79</price>
+    <regular_price>9.17</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/859911583/6191174018.png</image>
+    <beer_description>A medley of some of Freestyle Hops' freshest delectations come together in this unapologetically juicy DIPA. 2026 crop Nelson Sauvin, Motueka and Nectaron unleash plenty of white wine, lemon-lime and fuzzy white peach, green herbaciousness and ripe gooseberry zip.</beer_description>
+    <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
+    <beer_abv>8%</beer_abv>
+    <beer_volume>440 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>England</brewery_country>
+    <date_best_before>2027-01-26</date_best_before>
+    <untappd_id>6834542</untappd_id>
   </item>
   <item>
     <id>6841942</id>
@@ -7304,6 +7301,24 @@
     <untappd_id>6614048</untappd_id>
   </item>
   <item>
+    <id>6657936</id>
+    <ecommerce_id>830479101</ecommerce_id>
+    <title>Moonline</title>
+    <url>https://hopincraftbier.be/products/outer-range-moonline</url>
+    <brewery_name>Outer Range Brewing Co.</brewery_name>
+    <price>5.43</price>
+    <regular_price>7.24</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/830479101/6566506078.png</image>
+    <beer_description>Moonline - Hazy DIPA - In Collaboration with Barthaas Hops: Luna • Galaxy Prisma • Vic Secret Tasting Notes: Mango • Passion Fruits • Pine</beer_description>
+    <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
+    <beer_abv>7.7%</beer_abv>
+    <beer_volume>440 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>France</brewery_country>
+    <date_best_before>2027-01-13</date_best_before>
+    <untappd_id>6657936</untappd_id>
+  </item>
+  <item>
     <id>6599719</id>
     <ecommerce_id>829909418</ecommerce_id>
     <title>TORTA</title>
@@ -7372,6 +7387,63 @@
     <untappd_id>6615705</untappd_id>
   </item>
   <item>
+    <id>6655572</id>
+    <ecommerce_id>829909416</ecommerce_id>
+    <title>TNT (collab Xul)</title>
+    <url>https://hopincraftbier.be/products/hoppy-people-tnt</url>
+    <brewery_name>Hoppy People</brewery_name>
+    <price>6.31</price>
+    <regular_price>7.42</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/829909416/5712077231.png</image>
+    <beer_description>This beer was brewed in collaboration with Xül and dry hopped with Citra, Simcoe, Riwaka and Nelson Sauvin. Canned on the 27th of April 2026.</beer_description>
+    <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
+    <beer_abv>8%</beer_abv>
+    <beer_volume>440 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Switzerland</brewery_country>
+    <date_best_before>2027-01-27</date_best_before>
+    <date_canned>2026-04-27</date_canned>
+    <untappd_id>6655572</untappd_id>
+  </item>
+  <item>
+    <id>6655577</id>
+    <ecommerce_id>829908914</ecommerce_id>
+    <title>Hops With Benefits (collab Yakima Chief Hops)</title>
+    <url>https://hopincraftbier.be/products/hoppy-people-hops-with-benefits</url>
+    <brewery_name>Hoppy People</brewery_name>
+    <price>6.31</price>
+    <regular_price>7.42</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/829908914/5712077485.png</image>
+    <beer_description>This beer was brewed in collaboration with Yakima Chief Hops and dry hopped with Citra Cryo, Simcoe Cryo, Mosaic Cryo, Simcoe T90 and Citra Hyperboost. Canned on the 27th of April 2026.</beer_description>
+    <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
+    <beer_abv>8%</beer_abv>
+    <beer_volume>440 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Switzerland</brewery_country>
+    <date_best_before>2027-01-27</date_best_before>
+    <date_canned>2026-04-27</date_canned>
+    <untappd_id>6655577</untappd_id>
+  </item>
+  <item>
+    <id>6655567</id>
+    <ecommerce_id>829911370</ecommerce_id>
+    <title>Extratropical Cyclone (collab Elmeleven)</title>
+    <url>https://hopincraftbier.be/products/hoppy-people-extratropical-cyclone</url>
+    <brewery_name>Hoppy People</brewery_name>
+    <price>7.06</price>
+    <regular_price>8.31</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/829911370/5712093023.png</image>
+    <beer_description>This beer was made in collaboration with Elmeleven and contains huge addition of Coconut from Philippines, Mango, Passionfruit and Banana.</beer_description>
+    <beer_style>Sour - Smoothie / Pastry</beer_style>
+    <beer_abv>5.3%</beer_abv>
+    <beer_volume>440 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Switzerland</brewery_country>
+    <date_best_before>2027-01-27</date_best_before>
+    <date_canned>2026-04-27</date_canned>
+    <untappd_id>6655567</untappd_id>
+  </item>
+  <item>
     <id>3683189</id>
     <ecommerce_id>828543684</ecommerce_id>
     <title>Political Flow (collab Obercreek)</title>
@@ -7437,6 +7509,24 @@
     <brewery_country>Romania</brewery_country>
     <date_best_before>2027-12-03</date_best_before>
     <untappd_id>6647162</untappd_id>
+  </item>
+  <item>
+    <id>6634191</id>
+    <ecommerce_id>828426296</ecommerce_id>
+    <title>VII-DIPA</title>
+    <url>https://hopincraftbier.be/products/blackout-vii-dipa</url>
+    <brewery_name>Blackout Brewing</brewery_name>
+    <price>4.79</price>
+    <regular_price>6.39</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/828426296/5697652849.png</image>
+    <beer_description>Super Sauvin | Nelson Sauvin | Peacherine | Quantum Citra</beer_description>
+    <beer_style>IPA - Imperial / Double</beer_style>
+    <beer_abv>8%</beer_abv>
+    <beer_volume>440 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Romania</brewery_country>
+    <date_best_before>2027-01-12</date_best_before>
+    <untappd_id>6634191</untappd_id>
   </item>
   <item>
     <id>6613525</id>
@@ -8013,6 +8103,24 @@
     <brewery_country>France</brewery_country>
     <date_best_before>03/2027</date_best_before>
     <untappd_id>6611923</untappd_id>
+  </item>
+  <item>
+    <id>6622277</id>
+    <ecommerce_id>826600188</ecommerce_id>
+    <title>Hommage aux Cent Ponts (collab Stu Mostów)</title>
+    <url>https://hopincraftbier.be/products/fauve-hommage-aux-cent-ponts</url>
+    <brewery_name>Fauve</brewery_name>
+    <price>3.55</price>
+    <regular_price>7.1</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/826600188/5683888157.png</image>
+    <beer_description>This beer is the result of a collaboration with our Polish friends at Browar Stu Mostów. Its name, "Homage to the Hundred Bridges," is a nod to their city of Wrocław, the "Polish Venice." Brewed for the 2026 edition of Beer Geek Madness, this beer features three iconic hops: Nectaron, Galaxy, and Simcoe, which together develop delicious notes of juicy pineapple and passion fruit, with a wonderfully resinous finish.</beer_description>
+    <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
+    <beer_abv>7.5%</beer_abv>
+    <beer_volume>440 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>France</brewery_country>
+    <date_best_before>2026-12-25</date_best_before>
+    <untappd_id>6622277</untappd_id>
   </item>
   <item>
     <id>6632091</id>
@@ -9084,6 +9192,24 @@
     <untappd_id>6598385</untappd_id>
   </item>
   <item>
+    <id>6573966</id>
+    <ecommerce_id>816173127</ecommerce_id>
+    <title>Sauce Du Chef Series - Pinch of Tabasco</title>
+    <url>https://hopincraftbier.be/products/mogwai-sauce-du-chef-series-pinch-of-tabasco</url>
+    <brewery_name>Mogwaï Beer Company</brewery_name>
+    <price>5.8</price>
+    <regular_price>6.82</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/816173127/5584462824.png</image>
+    <beer_description>Double NEIPA with Tabasco. Hot! This Double NEIPA is hot! Since we were going to do some Tabasco magic, we went all out, using recent and/or experimental hop varieties that aren't yet fully established: Erebus and Alora from Hopsteiner, and HBC638 from Yakima. No need to beat around the bush, the combination delivers a big salad of yellow fruits (peach, apricot) aromatically, while the Tabasco heats things up and adds a touch of smoky chili. IT'S A BIG FIGHT IN YOUR THROAT!</beer_description>
+    <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
+    <beer_abv>8.7%</beer_abv>
+    <beer_volume>440 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>France</brewery_country>
+    <date_best_before>2027-01-28</date_best_before>
+    <untappd_id>6573966</untappd_id>
+  </item>
+  <item>
     <id>6543423</id>
     <ecommerce_id>816173126</ecommerce_id>
     <title>Pretty Stable Chaos</title>
@@ -9300,6 +9426,24 @@
     <untappd_id>2684455</untappd_id>
   </item>
   <item>
+    <id>6583617</id>
+    <ecommerce_id>814066317</ecommerce_id>
+    <title>Crépuscule (collab Off Script)</title>
+    <url>https://hopincraftbier.be/products/brasserie-du-bas-canada-crepuscule</url>
+    <brewery_name>Brasserie du Bas-Canada</brewery_name>
+    <price>9.64</price>
+    <regular_price>11.34</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/814066317/5568065475.png</image>
+    <beer_description>Collab with Off Script Brewing - Double IPA with Peacharine, Riwaka and Kohia Nelson hops</beer_description>
+    <beer_style>IPA - Imperial / Double</beer_style>
+    <beer_abv>8.2%</beer_abv>
+    <beer_volume>473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>Canada</brewery_country>
+    <date_canned>2026-01-29</date_canned>
+    <untappd_id>6583617</untappd_id>
+  </item>
+  <item>
     <id>6608082</id>
     <ecommerce_id>812539862</ecommerce_id>
     <title>Destructio 0005</title>
@@ -9441,24 +9585,6 @@
     <untappd_id>6569053</untappd_id>
   </item>
   <item>
-    <id>6580745</id>
-    <ecommerce_id>810442517</ecommerce_id>
-    <title>Field Trip TIPA with Superdelic, Nectaron &amp; Southern Cross Hops (collab Willibald)</title>
-    <url>https://hopincraftbier.be/products/fine-balance-field-trip-tipa-with-superdelic-nectaron--southern-cross-hops</url>
-    <brewery_name>Fine Balance Brewing</brewery_name>
-    <price>7.7</price>
-    <regular_price>10.26</regular_price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/810442517/6405312932.png</image>
-    <beer_description>Third in our IPA Tour is Field Trip TIPA, brewed with our pals at Willibald Farm Distillery &amp; Brewery. We're excited to bring this favourite back, this time with a big dry-hop of Superdelic, Nectaron, and Freestyle Southern Cross hops. Field Trip is big, yet extremely drinkable, with a creamy mouthfeel and a quick finish. We get delicious sweet tropical fruit, orange citrus, and candy-like flavours.</beer_description>
-    <beer_style>IPA - Triple New England / Hazy</beer_style>
-    <beer_abv>10%</beer_abv>
-    <beer_volume>473 ml</beer_volume>
-    <beer_package>can</beer_package>
-    <brewery_country>Canada</brewery_country>
-    <date_canned>01/2026</date_canned>
-    <untappd_id>6580745</untappd_id>
-  </item>
-  <item>
     <id>5513278</id>
     <ecommerce_id>810376220</ecommerce_id>
     <title>Serum: Blueberry / Pomegranate</title>
@@ -9558,6 +9684,24 @@
     <beer_package>can</beer_package>
     <brewery_country>United States</brewery_country>
     <untappd_id>3039829</untappd_id>
+  </item>
+  <item>
+    <id>1802264</id>
+    <ecommerce_id>806411459</ecommerce_id>
+    <title>whiteferrari</title>
+    <url>https://hopincraftbier.be/products/the-veil-whiteferrari</url>
+    <brewery_name>The Veil Brewing Co.</brewery_name>
+    <price>8.16</price>
+    <regular_price>9.6</regular_price>
+    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/5501293686.png</image>
+    <beer_description>whiteferrari is a beer that has been a long time in the making. We've been experimenting with different malt and hop combinations through other recipes, trying to find what we believe is the best of both worlds rolled into one DIPA. Clocking in at 8%, this luxuriously soft DIPA is hopped intensely with 50/50 Citra and Galaxy(and a ton of it!). We used the freshest crop available of each hop to give this DIPA the most expressive hop character possible.</beer_description>
+    <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
+    <beer_abv>8%</beer_abv>
+    <beer_volume>473 ml</beer_volume>
+    <beer_package>can</beer_package>
+    <brewery_country>United States</brewery_country>
+    <date_canned>2026-01-28</date_canned>
+    <untappd_id>1802264</untappd_id>
   </item>
   <item>
     <id>6527542</id>
@@ -10119,23 +10263,6 @@
     <untappd_id>6451740</untappd_id>
   </item>
   <item>
-    <id>6424109</id>
-    <ecommerce_id>788856433</ecommerce_id>
-    <title>Imposing Will</title>
-    <url>https://hopincraftbier.be/products/autodidact-beer-imposing-will</url>
-    <brewery_name>Autodidact Beer</brewery_name>
-    <price>7</price>
-    <regular_price>14</regular_price>
-    <image>https://d2j6dbq0eux0bg.cloudfront.net/images/112251271/products/788856433/5260880874.webp</image>
-    <beer_description>with Garston Hops Riwaka and Nelson Sauvin</beer_description>
-    <beer_style>IPA - Imperial / Double New England / Hazy</beer_style>
-    <beer_abv>8.1%</beer_abv>
-    <beer_volume>473 ml</beer_volume>
-    <beer_package>can</beer_package>
-    <brewery_country>United States</brewery_country>
-    <untappd_id>6424109</untappd_id>
-  </item>
-  <item>
     <id>6448002</id>
     <ecommerce_id>787872583</ecommerce_id>
     <title>The Way Is Shut</title>
@@ -10588,6 +10715,6 @@
     <date_canned>2025-03-03</date_canned>
     <untappd_id>6180169</untappd_id>
   </item>
-  <timestamp>1798714582</timestamp>
-  <gen_date>31/12/31 11:56:08</gen_date>
+  <timestamp>1798772417</timestamp>
+  <gen_date>01/01/01 04:00:05</gen_date>
 </feed>
